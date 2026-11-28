@@ -177,3 +177,5 @@ Preview any theme with `?theme=halloween|thanksgiving|christmas|newyear|winter|v
 | spring | Mar 2 – May 31 |
 | summer | Jun 1 – Aug 31 |
 | backtoschool | Sep 1 – Sep 30 |
+
+The christmas theme uses a photographic hero (`theme-assets/christmas-hero-*.webp|jpg`, Pexels license, see `theme-assets/CREDITS.md`) under a dark evergreen/burgundy overlay, gold accents and a few soft snow specks (hidden for `prefers-reduced-motion`).

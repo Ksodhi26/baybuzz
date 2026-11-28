@@ -93,15 +93,19 @@
   --hl: linear-gradient(90deg, #fde68a, #fff 55%, #fed7aa); --hero-btn-ink: #7f1d1d;
   --count-hl: rgba(245, 158, 11, .45);
 }
+/* Christmas: photographic hero (Pexels, see theme-assets/CREDITS.md) under an evergreen -> burgundy overlay,
+   gold accents, cream text. No clip-art; only a few soft snow specks. */
 :root[data-theme="christmas"] {
-  --sunset: linear-gradient(120deg, #7f1d1d 0%, #b91c1c 32%, #166534 70%, #14532d 100%);
-  --sunset-ink: linear-gradient(120deg, #991b1b 0%, #b91c1c 40%, #166534 100%);
-  --rainbow: linear-gradient(90deg, #dc2626 0 20%, #fff 20% 25%, #16a34a 25% 45%, #facc15 45% 55%, #7dd3fc 55% 75%, #fff 75% 80%, #dc2626 80%);
-  --hot: #dc2626; --orange: #16a34a; --brand: #b91c1c; --brand-ink: #991b1b;
-  --bg: #f5fbff; --bg-glow-1: rgba(220, 38, 38, .1); --bg-glow-2: rgba(22, 163, 74, .12); --bg-glow-3: rgba(125, 211, 252, .22);
-  --blob-1: #22c55e; --blob-2: #ef4444; --blob-3: #7dd3fc;
-  --hl: linear-gradient(90deg, #fef9c3, #fff 55%, #bae6fd); --hero-btn-ink: #991b1b;
-  --count-hl: rgba(125, 211, 252, .5);
+  --sunset: linear-gradient(120deg, #0f2a1f 0%, #14301f 45%, #5a1424 100%);
+  --sunset-ink: linear-gradient(120deg, #8e1c2d 0%, #6d1422 100%);
+  --rainbow: linear-gradient(90deg, rgba(20, 83, 45, .9), #c9a24b 50%, rgba(142, 28, 45, .9));
+  --hot: #a61e33; --orange: #b8862b; --brand: #8e1c2d; --brand-ink: #6d1422;
+  --bg: #faf6ee; --bg-glow-1: rgba(201, 162, 75, .16); --bg-glow-2: rgba(20, 83, 45, .08); --bg-glow-3: rgba(142, 28, 45, .08);
+  --text: #1c1917; --muted: #5a554c; --line: rgba(28, 25, 23, .13);
+  --shadow-hover: 0 2px 4px rgba(0, 0, 0, .08), 0 24px 44px -16px rgba(109, 20, 34, .35);
+  --blob-1: #14532d; --blob-2: #8e1c2d; --blob-3: #c9a24b;
+  --hl: linear-gradient(90deg, #f6dc9b, #e3b24b 55%, #f4d98f); --hero-btn-ink: #1b2a1f;
+  --count-hl: rgba(201, 162, 75, .42);
 }
 :root[data-theme="newyear"] {
   --sunset: linear-gradient(120deg, #0b1437 0%, #1e3a8a 45%, #312e81 75%, #0f172a 100%);
@@ -164,12 +168,79 @@
   --count-hl: rgba(250, 204, 21, .5);
 }
 
+/* ---------- Christmas hero + components ---------- */
+:root[data-theme="christmas"] .hero {
+  background-color: #0c1f17;
+  background-image:
+    radial-gradient(ellipse 38% 85% at 73% 52%, rgba(255, 176, 80, .1), transparent 70%), linear-gradient(100deg, rgba(7, 24, 18, .92) 0%, rgba(9, 28, 22, .72) 34%, rgba(38, 12, 22, .3) 68%, rgba(70, 14, 28, .26) 100%),
+    url("theme-assets/christmas-hero-desktop.jpg");
+  background-image:
+    radial-gradient(ellipse 38% 85% at 73% 52%, rgba(255, 176, 80, .1), transparent 70%), linear-gradient(100deg, rgba(7, 24, 18, .92) 0%, rgba(9, 28, 22, .72) 34%, rgba(38, 12, 22, .3) 68%, rgba(70, 14, 28, .26) 100%),
+    image-set(url("theme-assets/christmas-hero-desktop.webp") type("image/webp"), url("theme-assets/christmas-hero-desktop.jpg") type("image/jpeg"));
+  background-size: cover; background-position: 70% 28%; background-repeat: no-repeat;
+}
+:root[data-theme="christmas"] .hero::after { background: linear-gradient(180deg, rgba(5, 18, 13, 0) 55%, rgba(5, 18, 13, .45) 100%); }
+:root[data-theme="christmas"] .hero-blobs { display: none; }
+:root[data-theme="christmas"] .eyebrow { background: rgba(8, 24, 18, .5); border-color: rgba(240, 208, 138, .4); color: #fbf3df; }
+:root[data-theme="christmas"] .eyebrow::after { color: #f0d08a; }
+:root[data-theme="christmas"] .theme-tagline { color: #f7e1a8; font-size: .8rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; text-shadow: 0 1px 8px rgba(0, 0, 0, .55); }
+:root[data-theme="christmas"] .hero-title { text-shadow: none; filter: drop-shadow(0 2px 14px rgba(0, 0, 0, .55)); }
+:root[data-theme="christmas"] .sub { color: #fbf3df; text-shadow: 0 1px 10px rgba(0, 0, 0, .6); }
+:root[data-theme="christmas"] .hero-stats li { background: rgba(7, 22, 16, .55); border-color: rgba(240, 208, 138, .28); color: #fbf3df; }
+:root[data-theme="christmas"] .hero-stats strong { color: #fff; }
+:root[data-theme="christmas"] .btn-hero { background: linear-gradient(180deg, #f6dc9b, #dfae48); box-shadow: 0 10px 28px -10px rgba(0, 0, 0, .6); }
+:root[data-theme="christmas"] .btn-hero:hover { box-shadow: 0 14px 32px -10px rgba(0, 0, 0, .7); }
+:root[data-theme="christmas"] .btn-hero-ghost,
+:root[data-theme="christmas"] .social-row a { background: rgba(8, 24, 18, .35); border: 1.5px solid rgba(251, 243, 223, .75); color: #fbf3df; }
+:root[data-theme="christmas"] .btn-hero-ghost:hover,
+:root[data-theme="christmas"] .social-row a:hover, :root[data-theme="christmas"] .social-row a:focus-visible { background: rgba(251, 243, 223, .16); }
+:root[data-theme="christmas"] .social-row-footer a { background: transparent; border: 2px solid currentColor; color: inherit; }
+/* clean dividers: a thin gold line instead of the wavy rainbow and the multicolor filter underline */
+:root[data-theme="christmas"] .hero-wave { bottom: 0; height: 1px; opacity: .9; -webkit-mask: none; mask: none;
+  background: linear-gradient(90deg, transparent, #c9a24b 18%, #f3dc9c 50%, #c9a24b 82%, transparent); }
+:root[data-theme="christmas"] .filters::after { height: 1px; opacity: 1; background: linear-gradient(90deg, transparent, rgba(201, 162, 75, .85) 20%, rgba(201, 162, 75, .85) 80%, transparent); }
+:root[data-theme="christmas"] .site-footer { border-top-width: 2px; }
+:root[data-theme="christmas"] hr.rainbow { height: 2px; }
+:root[data-theme="christmas"] .search-box input:focus,
+:root[data-theme="christmas"] .field select:focus,
+:root[data-theme="christmas"] .signup-form input:focus { box-shadow: 0 0 0 4px rgba(166, 30, 51, .2); }
+/* soft snow: a few small blurred specks, slow */
+:root[data-theme="christmas"] .tp-dot { opacity: .6; filter: blur(.5px); }
+:root[data-theme="christmas"] .motion-snow .tp { --anim: td-snow; }
+@keyframes td-snow {
+  0% { transform: translate(0, -130px); opacity: 0; }
+  15%, 85% { opacity: .65; }
+  100% { transform: translate(30px, 300px); opacity: 0; }
+}
+@media (max-width: 1180px) and (min-width: 721px) {
+  :root[data-theme="christmas"] .hero {
+    background-image:
+      linear-gradient(100deg, rgba(6, 20, 15, .93) 0%, rgba(8, 24, 19, .86) 55%, rgba(34, 10, 20, .6) 100%),
+      url("theme-assets/christmas-hero-desktop.jpg");
+    background-image:
+      linear-gradient(100deg, rgba(6, 20, 15, .93) 0%, rgba(8, 24, 19, .86) 55%, rgba(34, 10, 20, .6) 100%),
+      image-set(url("theme-assets/christmas-hero-desktop.webp") type("image/webp"), url("theme-assets/christmas-hero-desktop.jpg") type("image/jpeg"));
+    background-position: 80% 28%;
+  }
+}
+@media (max-width: 720px) {
+  :root[data-theme="christmas"] .hero {
+    background-image:
+      linear-gradient(180deg, rgba(6, 20, 15, .84) 0%, rgba(8, 24, 19, .78) 50%, rgba(34, 10, 20, .8) 100%),
+      url("theme-assets/christmas-hero-mobile.jpg");
+    background-image:
+      linear-gradient(180deg, rgba(6, 20, 15, .84) 0%, rgba(8, 24, 19, .78) 50%, rgba(34, 10, 20, .8) 100%),
+      image-set(url("theme-assets/christmas-hero-mobile.webp") type("image/webp"), url("theme-assets/christmas-hero-mobile.jpg") type("image/jpeg"));
+    background-position: 50% 20%;
+  }
+}
+
 /* ---------- dark mode: deeper backgrounds, lighter link/brand colors ---------- */
 @media (prefers-color-scheme: dark) {
   :root[data-theme] { --count-hl: rgba(255, 255, 255, .16); }
   :root[data-theme="halloween"]    { --bg: #120a1c; --brand: #fdba74; --brand-ink: #fed7aa; --bg-glow-1: rgba(249, 115, 22, .16); --bg-glow-2: rgba(126, 34, 206, .22); --bg-glow-3: rgba(250, 204, 21, .06); --count-hl: rgba(249, 115, 22, .4); }
   :root[data-theme="thanksgiving"] { --bg: #170d08; --brand: #fdba74; --brand-ink: #fde68a; --bg-glow-1: rgba(220, 38, 38, .16); --bg-glow-2: rgba(245, 158, 11, .14); --bg-glow-3: rgba(101, 163, 13, .08); --count-hl: rgba(245, 158, 11, .35); }
-  :root[data-theme="christmas"]    { --bg: #07131f; --brand: #fca5a5; --brand-ink: #fecaca; --bg-glow-1: rgba(220, 38, 38, .16); --bg-glow-2: rgba(22, 163, 74, .16); --bg-glow-3: rgba(125, 211, 252, .12); --count-hl: rgba(22, 163, 74, .45); }
+  :root[data-theme="christmas"]    { --bg: #09130f; --text: #f6f1e6; --muted: #bcc6bd; --line: rgba(255, 255, 255, .12); --glass: rgba(18, 36, 29, .66); --glass-strong: rgba(13, 28, 22, .93); --glass-line: rgba(255, 255, 255, .1); --field: #12261d; --brand: #f0d08a; --brand-ink: #f6e3b0; --bg-glow-1: rgba(201, 162, 75, .12); --bg-glow-2: rgba(20, 83, 45, .22); --bg-glow-3: rgba(142, 28, 45, .16); --count-hl: rgba(201, 162, 75, .32); --shadow-hover: 0 2px 4px rgba(0, 0, 0, .3), 0 24px 44px -14px rgba(201, 162, 75, .22); }
   :root[data-theme="newyear"]      { --bg: #070b1f; --brand: #fcd34d; --brand-ink: #fde68a; --bg-glow-1: rgba(250, 204, 21, .12); --bg-glow-2: rgba(59, 130, 246, .18); --bg-glow-3: rgba(167, 139, 250, .14); --count-hl: rgba(202, 138, 4, .45); }
   :root[data-theme="winter"]       { --bg: #08111f; --brand: #93c5fd; --brand-ink: #bfdbfe; --bg-glow-1: rgba(56, 189, 248, .14); --bg-glow-2: rgba(99, 102, 241, .18); --bg-glow-3: rgba(186, 230, 253, .08); --count-hl: rgba(56, 189, 248, .35); }
   :root[data-theme="valentine"]    { --bg: #1a0a10; --brand: #fda4af; --brand-ink: #fecdd3; --bg-glow-1: rgba(244, 63, 94, .18); --bg-glow-2: rgba(250, 204, 21, .08); --bg-glow-3: rgba(220, 38, 38, .14); --count-hl: rgba(244, 63, 94, .4); }
@@ -190,4 +261,5 @@
 @media (prefers-reduced-motion: reduce) {
   .tp { opacity: .7; transform: none; }
   .td-garland.td-glow { opacity: .5; }
+  :root[data-theme="christmas"] .theme-deco { display: none; }
 }
