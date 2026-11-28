@@ -169,8 +169,8 @@ Preview any theme with `?theme=halloween|thanksgiving|christmas|newyear|winter|v
 | Theme | Dates (Pacific) |
 |---|---|
 | halloween | Oct 1 – Nov 1 |
-| thanksgiving | Nov 2 – Nov 30 |
-| christmas | Dec 1 – Dec 31 |
+| thanksgiving | Nov 2 – Thanksgiving Day (4th Thursday) |
+| christmas | Day after Thanksgiving – Dec 31 |
 | newyear | Jan 1 – Jan 14 |
 | winter | Jan 15 – Feb 9 |
 | valentine (Valentine's + Lunar New Year) | Feb 10 – Mar 1, starting 3 days before Lunar New Year when it's earlier (table through 2035) |

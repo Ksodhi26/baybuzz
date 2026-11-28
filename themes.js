@@ -46,11 +46,18 @@
     var t = new Date(Date.UTC(year, Math.floor(md / 100) - 1, md % 100 + n));
     return (t.getUTCMonth() + 1) * 100 + t.getUTCDate();
   }
+  function thanksgivingMd(year) {
+    // 4th Thursday of November, as month*100+day
+    var dow = new Date(Date.UTC(year, 10, 1)).getUTCDay();
+    var firstThu = 1 + ((4 - dow + 7) % 7);
+    return 1100 + firstThu + 21;
+  }
   function themeFor(t) {
     var m = t.month, md = m * 100 + t.day;
     if (md >= 1001 && md <= 1101) return "halloween";      // Oct 1 – Nov 1
-    if (m === 11) return "thanksgiving";                    // Nov 2 – Nov 30
-    if (m === 12) return "christmas";                       // Dec 1 – Dec 31
+    var tg = thanksgivingMd(t.year);
+    if (md >= 1102 && md <= tg) return "thanksgiving";     // Nov 2 – Thanksgiving Day
+    if (md > tg && md <= 1231) return "christmas";         // day after Thanksgiving – Dec 31
     if (md <= 114) return "newyear";                        // Jan 1 – Jan 14
     var vStart = 210, vEnd = 301, lny = LNY[t.year];        // Feb 10 – Mar 1 (+ Lunar New Year window)
     if (lny) { vStart = Math.max(115, Math.min(vStart, addDays(lny, t.year, -3))); vEnd = Math.max(vEnd, addDays(lny, t.year, 14)); }
