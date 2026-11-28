@@ -160,5 +160,16 @@
       heroes[i].appendChild(el);
     }
   }
-  if (d.readyState === "loading") d.addEventListener("DOMContentLoaded", decorate); else decorate();
+  function addPhotoCredit() {
+    if (name !== "christmas") return;
+    var foot = d.querySelector(".site-footer .wrap");
+    if (!foot || d.getElementById("theme-photo-credit")) return;
+    var p = d.createElement("p");
+    p.id = "theme-photo-credit";
+    p.className = "theme-photo-credit small";
+    p.innerHTML = 'Hero photo: <a href="https://www.pexels.com/photo/san-francisco-cable-car-at-night-during-holidays-35120569/" target="_blank" rel="noopener">Stephen Leonardi / Pexels</a>';
+    foot.appendChild(p);
+  }
+  function boot() { decorate(); addPhotoCredit(); }
+  if (d.readyState === "loading") d.addEventListener("DOMContentLoaded", boot); else boot();
 })();

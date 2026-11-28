@@ -104,7 +104,7 @@
   --text: #1c1917; --muted: #5a554c; --line: rgba(28, 25, 23, .13);
   --shadow-hover: 0 2px 4px rgba(0, 0, 0, .08), 0 24px 44px -16px rgba(109, 20, 34, .35);
   --blob-1: #14532d; --blob-2: #8e1c2d; --blob-3: #c9a24b;
-  --hl: linear-gradient(90deg, #f6dc9b, #e3b24b 55%, #f4d98f); --hero-btn-ink: #1b2a1f;
+  --hl: linear-gradient(90deg, #f8e4b0, #f0d08a 55%, #f6dc9b); --hero-btn-ink: #1b2a1f;
   --count-hl: rgba(201, 162, 75, .42);
 }
 :root[data-theme="newyear"] {
@@ -172,15 +172,23 @@
 :root[data-theme="christmas"] .hero {
   background-color: #0c1f17;
   background-image:
-    radial-gradient(ellipse 38% 85% at 73% 52%, rgba(255, 176, 80, .1), transparent 70%), linear-gradient(100deg, rgba(7, 24, 18, .92) 0%, rgba(9, 28, 22, .72) 34%, rgba(38, 12, 22, .3) 68%, rgba(70, 14, 28, .26) 100%),
+    radial-gradient(ellipse 38% 85% at 73% 52%, rgba(255, 176, 80, .1), transparent 70%), linear-gradient(100deg, rgba(6, 20, 15, .97) 0%, rgba(7, 24, 18, .94) 26%, rgba(9, 28, 22, .86) 42%, rgba(30, 12, 22, .45) 68%, rgba(70, 14, 28, .28) 100%),
     url("theme-assets/christmas-hero-desktop.jpg");
   background-image:
-    radial-gradient(ellipse 38% 85% at 73% 52%, rgba(255, 176, 80, .1), transparent 70%), linear-gradient(100deg, rgba(7, 24, 18, .92) 0%, rgba(9, 28, 22, .72) 34%, rgba(38, 12, 22, .3) 68%, rgba(70, 14, 28, .26) 100%),
+    radial-gradient(ellipse 38% 85% at 73% 52%, rgba(255, 176, 80, .1), transparent 70%), linear-gradient(100deg, rgba(6, 20, 15, .97) 0%, rgba(7, 24, 18, .94) 26%, rgba(9, 28, 22, .86) 42%, rgba(30, 12, 22, .45) 68%, rgba(70, 14, 28, .28) 100%),
     image-set(url("theme-assets/christmas-hero-desktop.webp") type("image/webp"), url("theme-assets/christmas-hero-desktop.jpg") type("image/jpeg"));
-  background-size: cover; background-position: 70% 28%; background-repeat: no-repeat;
+  background-size: cover; background-position: center 22%; background-repeat: no-repeat;
 }
 :root[data-theme="christmas"] .hero::after { background: linear-gradient(180deg, rgba(5, 18, 13, 0) 55%, rgba(5, 18, 13, .45) 100%); }
 :root[data-theme="christmas"] .hero-blobs { display: none; }
+:root[data-theme="christmas"] .hero-copy { position: relative; z-index: 1; }
+:root[data-theme="christmas"] .hero-copy::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  inset: -28px -48px -20px -60px;
+  background: linear-gradient(90deg, rgba(6, 20, 15, .82) 0%, rgba(6, 20, 15, .58) 62%, transparent 100%);
+  border-radius: 28px;
+}
+
 :root[data-theme="christmas"] .eyebrow { background: rgba(8, 24, 18, .5); border-color: rgba(240, 208, 138, .4); color: #fbf3df; }
 :root[data-theme="christmas"] .eyebrow::after { color: #f0d08a; }
 :root[data-theme="christmas"] .theme-tagline { color: #f7e1a8; font-size: .8rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; text-shadow: 0 1px 8px rgba(0, 0, 0, .55); }
@@ -200,6 +208,9 @@
   background: linear-gradient(90deg, transparent, #c9a24b 18%, #f3dc9c 50%, #c9a24b 82%, transparent); }
 :root[data-theme="christmas"] .filters::after { height: 1px; opacity: 1; background: linear-gradient(90deg, transparent, rgba(201, 162, 75, .85) 20%, rgba(201, 162, 75, .85) 80%, transparent); }
 :root[data-theme="christmas"] .site-footer { border-top-width: 2px; }
+:root[data-theme="christmas"] .theme-photo-credit { margin: 8px 0 0; font-size: .8rem; color: var(--muted); }
+:root[data-theme="christmas"] .theme-photo-credit a { color: inherit; text-underline-offset: 2px; }
+
 :root[data-theme="christmas"] hr.rainbow { height: 2px; }
 :root[data-theme="christmas"] .search-box input:focus,
 :root[data-theme="christmas"] .field select:focus,
@@ -220,7 +231,7 @@
     background-image:
       linear-gradient(100deg, rgba(6, 20, 15, .93) 0%, rgba(8, 24, 19, .86) 55%, rgba(34, 10, 20, .6) 100%),
       image-set(url("theme-assets/christmas-hero-desktop.webp") type("image/webp"), url("theme-assets/christmas-hero-desktop.jpg") type("image/jpeg"));
-    background-position: 80% 28%;
+    background-position: center 22%;
   }
 }
 @media (max-width: 720px) {
@@ -231,7 +242,7 @@
     background-image:
       linear-gradient(180deg, rgba(6, 20, 15, .84) 0%, rgba(8, 24, 19, .78) 50%, rgba(34, 10, 20, .8) 100%),
       image-set(url("theme-assets/christmas-hero-mobile.webp") type("image/webp"), url("theme-assets/christmas-hero-mobile.jpg") type("image/jpeg"));
-    background-position: 50% 20%;
+    background-position: 46% 28%;
   }
 }
 
