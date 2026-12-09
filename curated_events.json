@@ -1,6 +1,6 @@
 {
-  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-08 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-08",
+  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-09 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
+  "lastVerified": "2026-12-09",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -305,36 +305,6 @@
       "url": "https://www.livermorewinetrolley.com/experiences/lights-of-livermore-family",
       "source": "Livermore Wine Trolley",
       "description": "About one-hour decorated trolley ride from downtown Livermore past popular holiday light displays. Nightly departures at 6 and 7:30 p.m., Dec 5-23; kids 4 and under ride free on a lap.",
-      "image": ""
-    },
-    {
-      "title": "Community Chanukah Shabbat Dinner at Chabad of the Tri-Valley",
-      "start": "2026-12-08T18:00:00-08:00",
-      "end": null,
-      "venue": "Chabad of the Tri-Valley, 3370 Hopyard Road",
-      "city": "Pleasanton",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.jewishtrivalley.com/templates/articlecco_cdo/aid/5308838/jewish/Community-Chanukah-Shabbat-Dinner.htm",
-      "source": "Chabad of the Tri-Valley",
-      "description": "Community Chanukah Shabbat dinner at Chabad of the Tri-Valley in Pleasanton (Friday, Dec 8 at 6 p.m.). Dec 8 falls on Friday in 2026.",
-      "image": "",
-      "id": "cur-1aec9f7b5ab99c37"
-    },
-    {
-      "id": "cur-cf3861418a7d49",
-      "title": "Evolution of Eating Well with Dr. Daniel Lieberman and Greens Restaurant",
-      "start": "2026-12-08T19:00:00-08:00",
-      "end": null,
-      "venue": "Greens Restaurant, Building A, 2 Marina Blvd",
-      "city": "San Francisco",
-      "category": "Food & Drink",
-      "price": "$125",
-      "isFree": false,
-      "url": "https://www.kqed.org/event/6833/evolution-of-eating-well-with-dr-daniel-lieberman-and-greens-restaurant",
-      "source": "KQED",
-      "description": "Harvard biologist Daniel Lieberman on the evolution of the human diet, paired with courses from Greens.",
       "image": ""
     },
     {
@@ -2282,25 +2252,6 @@
       "image": ""
     },
     {
-      "id": "cur-6dbcb6ba98d983",
-      "title": "Tiny Tuesday: Winter Wildlife",
-      "start": "2026-12-08T10:00:00-08:00",
-      "end": "2026-12-08T12:00:00-08:00",
-      "venue": "Lindsay Wildlife Experience, 1931 First Ave",
-      "city": "Walnut Creek",
-      "category": "Family",
-      "price": {
-        "min": 10,
-        "max": 12,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://lindsaywildlife.org/events/tiny-tuesday-winter-wildlife-3/",
-      "source": "Lindsay Wildlife Experience",
-      "description": "A morning for kids ages 2 to 5 and their caregivers to learn what animals do in winter, with animal ambassadors, a sing-along, a puppet show, crafts, games and storytime with Contra Costa Library. $10 members, $12 non-members per person; online registration closes Dec 6.",
-      "image": ""
-    },
-    {
       "id": "cur-11e1ad127d01c6",
       "title": "Stella Cole: Merry Christmas, Darling",
       "start": "2026-12-15T19:30:00-08:00",
@@ -2754,21 +2705,6 @@
       "url": "https://www.koshercomedy.com/",
       "source": "Kung Pao Kosher Comedy",
       "description": "The long-running tradition of Jewish comedy on Christmas in a Chinese restaurant. Two shows a night Dec 24-26: a dinner show (5 p.m. dinner, 6 p.m. show, $95) and an 8:30 p.m. cocktail show ($70). Livestream tickets also offered.",
-      "image": ""
-    },
-    {
-      "id": "cur-eebc780c492d5b",
-      "title": "Live! From the Library: Charged Particles",
-      "start": "2026-12-08T19:00:00-08:00",
-      "end": null,
-      "venue": "Walnut Creek Library, Oak View Room, 1644 N Broadway",
-      "city": "Walnut Creek",
-      "category": "Music",
-      "price": null,
-      "isFree": true,
-      "url": "https://www.wclibrary.org/events",
-      "source": "Walnut Creek Library Foundation",
-      "description": "The jazz trio Charged Particles returns for a free evening of lively music in the library's Oak View Room.",
       "image": ""
     },
     {
@@ -3315,21 +3251,6 @@
       "description": "Kids and families count down to noon with crafts, refreshments and a photo booth at the San Ramon Library (100 Montgomery St). Free; entry closes when the room is full.",
       "image": "",
       "id": "cur-2a4247cec351c3"
-    },
-    {
-      "title": "The Puppet Company: The Nutcracker",
-      "start": "2026-12-08T16:00:00-08:00",
-      "end": "2026-12-08T16:45:00-08:00",
-      "venue": "Danville Library",
-      "city": "Danville",
-      "category": "Family",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://ccclib.bibliocommons.com/v2/events/6aac85a4607483003827bf60",
-      "source": "Contra Costa County Library",
-      "description": "A puppet version of the Nutcracker story, from Clara's battle with the Mouse King to the Land of the Sugar Plum Fairy, at the Danville Library (400 Front St). Free, no registration needed.",
-      "image": "",
-      "id": "cur-910e42b07cbf78"
     },
     {
       "title": "Fratello Marionettes: The North Pole Review",
@@ -6919,21 +6840,6 @@
       "image": ""
     },
     {
-      "id": "cur-f6664a8dd7b410",
-      "title": "Sasha Alex Sloan: And The Crowd Goes Mild Tour",
-      "start": "2026-12-08T20:00:00-08:00",
-      "end": null,
-      "venue": "Bimbo's 365 Club, 1025 Columbus Ave",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://bimbos365club.com/tm-event/an-evening-with-sasha-alex-sloan-and-the-crowd-goes-mild-tour-with-special-guest-macy-todd/",
-      "source": "Bimbo's 365 Club",
-      "description": "Singer-songwriter Sasha Alex Sloan plays an evening set with special guest Macy Todd. Doors 7 p.m., show 8 p.m.; all ages.",
-      "image": ""
-    },
-    {
       "id": "cur-8662f668044237",
       "title": "JD McPherson: SOCKS - A Rock N Roll Christmas Tour",
       "start": "2026-12-13T20:00:00-08:00",
@@ -7021,21 +6927,6 @@
       "url": "https://bimbos365club.com/tm-event/vansire/",
       "source": "Bimbo's 365 Club",
       "description": "Minnesota dream-pop duo Vansire, with singer-songwriter Eliza McLamb. Doors 7 p.m., show 8 p.m.; all ages.",
-      "image": ""
-    },
-    {
-      "id": "cur-6b0731cc149a81",
-      "title": "HARBOUR with The Silkies",
-      "start": "2026-12-08T20:00:00-08:00",
-      "end": null,
-      "venue": "Cafe du Nord, 2174 Market St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.cafedunord.com/shows/2026-12-08-harbour",
-      "source": "Cafe du Nord",
-      "description": "Cincinnati indie-rock band HARBOUR in the downstairs Market Street club. Doors 7 p.m., show 8 p.m.; all ages.",
       "image": ""
     },
     {
@@ -7690,21 +7581,6 @@
       "url": "https://www.thechapelsf.com/music/",
       "source": "The Chapel",
       "description": "An evening with an eight-piece Pink Floyd tribute band. All ages; doors 8 p.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-17123840adbbdb",
-      "title": "Wishy with The Umbrellas",
-      "start": "2026-12-08T20:00:00-08:00",
-      "end": null,
-      "venue": "The Independent, 628 Divisadero St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.theindependentsf.com/tm-event/wishy/",
-      "source": "The Independent",
-      "description": "Indiana indie-pop band Wishy on their Nature's Pill Tour, with SF jangle-pop band The Umbrellas. All ages; doors 7:30 p.m.",
       "image": ""
     },
     {
@@ -8726,6 +8602,169 @@
       "url": "https://www.californiasymphony.org/shows/mozart-and-haydn-in-paris/",
       "source": "California Symphony",
       "description": "Donato Cabrera leads Classical-era symphonies tied to 18th-century Paris: Gossec, Mozart's Paris Symphony, Joseph Bologne's Symphony No. 1 and Haydn's Symphony No. 85. Free pre-concert talk an hour before; repeats Sun, Feb 7 at 4 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-839f28538f642b",
+      "title": "Tri-Valley Card Show",
+      "start": "2027-01-02T10:00:00-08:00",
+      "end": "2027-01-02T18:00:00-08:00",
+      "venue": "San Ramon Marriott, 2600 Bishop Dr",
+      "city": "San Ramon",
+      "category": "Community",
+      "price": {
+        "min": 10,
+        "max": 15,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.instagram.com/trivalleycardshow/",
+      "source": "Tri-Valley Card Show (Classic Materials)",
+      "description": "A one-day trading card show with 200+ vendor tables for buying, selling and trading sports cards, TCG and collectibles. $10 general admission, $15 early bird; kids 12 and under free; free parking.",
+      "image": ""
+    },
+    {
+      "id": "cur-2ed619ca9d92a5",
+      "title": "Afternoon Social Ballroom Dance (Jan 5)",
+      "start": "2027-01-05T13:00:00-08:00",
+      "end": "2027-01-05T15:30:00-08:00",
+      "venue": "Danville Senior Center, 115 E. Prospect Ave",
+      "city": "Danville",
+      "category": "Community",
+      "price": {
+        "min": 8,
+        "max": 10,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.danville.ca.gov/DocumentCenter/View/13594/Winter-2027-Activity-Guide",
+      "source": "Town of Danville",
+      "description": "Social ballroom dancing for adults 55 and up, with partner rotation so no partner is needed, plus some line dancing. Register at the door; $8 residents, $10 non-residents.",
+      "image": ""
+    },
+    {
+      "id": "cur-0e37c08e804224",
+      "title": "PIVOT Festival, Philip Glass @ 90: Kronos Quartet & Timo Andres",
+      "start": "2027-01-29T19:30:00-08:00",
+      "end": null,
+      "venue": "Herbst Theatre, 401 Van Ness Ave",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 75,
+        "max": 100,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://sfperformances.org/performances/2627/pivot-3.html",
+      "source": "San Francisco Performances",
+      "description": "Closing night of SF Performances' PIVOT tribute to Philip Glass at 90: the Kronos Quartet, longtime Glass collaborators, play his string quartets with pianist Timo Andres. Tickets $75-$100.",
+      "image": ""
+    },
+    {
+      "id": "cur-5f62a7c9c4ae37",
+      "title": "Afternoon Social Ballroom Dance (Feb 2)",
+      "start": "2027-02-02T13:00:00-08:00",
+      "end": "2027-02-02T15:30:00-08:00",
+      "venue": "Danville Senior Center, 115 E. Prospect Ave",
+      "city": "Danville",
+      "category": "Community",
+      "price": {
+        "min": 8,
+        "max": 10,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.danville.ca.gov/DocumentCenter/View/13594/Winter-2027-Activity-Guide",
+      "source": "Town of Danville",
+      "description": "Monthly afternoon of social ballroom and line dancing for adults 55+ in the Community Hall; dancers rotate partners. Pay at the door: $8 residents, $10 non-residents.",
+      "image": ""
+    },
+    {
+      "id": "cur-a464125a52cb35",
+      "title": "C\u00e9cile McLorin Salvant",
+      "start": "2027-02-04T19:30:00-08:00",
+      "end": "2027-02-07T21:00:00-08:00",
+      "venue": "SFJAZZ Center, Miner Auditorium, 201 Franklin St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 50,
+        "max": 155,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.sfjazz.org/tickets/productions/26-27/cecile-mclorin-salvant/",
+      "source": "SFJAZZ",
+      "description": "Four-night SFJAZZ run (Feb 4-7) for the three-time Grammy-winning jazz vocalist, featuring songs from her album Oh Snap with pianist Sullivan Fortner. Thu-Sat 7:30 p.m., Sun 7 p.m.; $50-$155.",
+      "image": ""
+    },
+    {
+      "id": "cur-289965068cab9a",
+      "title": "Esm\u00e9 Quartet with Robert Greenberg: Schoenberg's Verkl\u00e4rte Nacht",
+      "start": "2027-02-06T10:00:00-08:00",
+      "end": null,
+      "venue": "Herbst Theatre, 401 Van Ness Ave",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 70,
+        "max": 90,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://sfperformances.org/performances/2627/saturday-morning-4.html",
+      "source": "San Francisco Performances",
+      "description": "Saturday-morning concert-lecture: music historian Robert Greenberg guides the audience through Schoenberg's Verkl\u00e4rte Nacht, which the Esm\u00e9 Quartet then performs in full. Tickets $70-$90.",
+      "image": ""
+    },
+    {
+      "id": "cur-a79a35450c5912",
+      "title": "Junction Trio",
+      "start": "2027-02-06T19:30:00-08:00",
+      "end": null,
+      "venue": "Herbst Theatre, 401 Van Ness Ave",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 55,
+        "max": 75,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://sfperformances.org/performances/2627/junction-trio.html",
+      "source": "San Francisco Performances",
+      "description": "Violinist Stefan Jackiw, pianist Conrad Tao and cellist Jay Campbell play a new work by Andrew Norman alongside the Ravel Piano Trio and Schumann's Piano Trio No. 1. $55-$75.",
+      "image": ""
+    },
+    {
+      "id": "cur-31e7ab190dd76b",
+      "title": "Motown Mania! Pete Peterkin's Solid Gold Soul Review",
+      "start": "2027-02-07T15:00:00-08:00",
+      "end": null,
+      "venue": "Bankhead Theater, 2400 First St",
+      "city": "Livermore",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://livermorearts.org/events/motown-mania-2027/",
+      "source": "Livermore Valley Arts",
+      "description": "A Las Vegas-based four-man vocal group revisits Motown and classic soul (Temptations, Four Tops, Smokey Robinson, Stevie Wonder, Marvin Gaye) with harmonies and choreography in a Sunday matinee.",
+      "image": ""
+    },
+    {
+      "id": "cur-d03b0d0730f795",
+      "title": "Wolf Parade",
+      "start": "2027-02-07T19:00:00-08:00",
+      "end": null,
+      "venue": "The Castro Theatre, 429 Castro St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://apeconcerts.com/events/wolf-parade/",
+      "source": "Another Planet Entertainment",
+      "description": "The Montreal indie-rock band plays the Castro with Prairie Princess opening. All ages; doors 6 p.m., show 7 p.m.",
       "image": ""
     }
   ]
