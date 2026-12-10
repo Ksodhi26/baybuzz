@@ -1,6 +1,6 @@
 {
-  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-09 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-09",
+  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-10 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
+  "lastVerified": "2026-12-10",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -321,21 +321,6 @@
       "source": "Center REP",
       "description": "Center REP and AXIS Dance Company's digitally immersive adaptation by Harrison David Rivers, directed by Jared Mezzocchi, with young Tim Cratchit at center stage. About 2 hours; ages 6+.",
       "image": ""
-    },
-    {
-      "title": "ONEUS World Tour: Full Moon",
-      "start": "2026-12-09T19:30:00-08:00",
-      "end": null,
-      "venue": "Palace of Fine Arts Theatre, 3301 Lyon Street",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.palaceoffinearts.org/event/2026-oneus-world-tour-full-moon",
-      "source": "Palace of Fine Arts Theatre",
-      "description": "K-pop group ONEUS on the 2026 Full Moon world tour stop in San Francisco.",
-      "image": "",
-      "id": "cur-31859704daa29c67"
     },
     {
       "id": "cur-b067c3f9ee287d",
@@ -2986,21 +2971,6 @@
       "id": "cur-b2f545dd21fe43"
     },
     {
-      "title": "Mud Frontier: Film Screening & Talkback with Rael San Fratello",
-      "start": "2026-12-09T18:30:00-08:00",
-      "end": null,
-      "venue": "Screening Room, Yerba Buena Center for the Arts, 701 Mission St",
-      "city": "San Francisco",
-      "category": "Film",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://ybca.org/event/mud-frontier-film-screening-talkback-with-rael-san-fratello-1-9-26/",
-      "source": "Yerba Buena Center for the Arts",
-      "description": "Screening of the documentary Mud Frontier: Architecture at the Borderlands (63 min), about 3D-printed adobe architecture. Afterward, architects Ronald Rael and Virginia San Fratello take part in a talkback. Free with registration.",
-      "image": "",
-      "id": "cur-57eaae27ca7a44"
-    },
-    {
       "title": "Barbara Stauffacher Solomon: Why? Why Not?",
       "start": "2027-01-16",
       "end": "2027-07-11",
@@ -3311,21 +3281,6 @@
       "description": "Ronald Rael and Virginia San Fratello discuss their YBCA exhibition, Prototypes and Provocations, with the show's curator.",
       "image": "",
       "id": "cur-b71c9d2546b16d"
-    },
-    {
-      "title": "Free Art Workshop: Mini Parol Suncatchers",
-      "start": "2026-12-09T14:00:00-08:00",
-      "end": "2026-12-09T16:00:00-08:00",
-      "venue": "Grand Lobby, Yerba Buena Center for the Arts, 701 Mission St",
-      "city": "San Francisco",
-      "category": "Family",
-      "price": "Free with registration",
-      "isFree": true,
-      "url": "https://ybca.org/event/free-art-workshop-mini-parol-suncatchers-12-9-26/",
-      "source": "YBCA",
-      "description": "Drop-in, all-ages workshop making small parol-shaped suncatchers, inspired by the Filipino lantern tradition and the upcoming Parol Lantern Festival. Materials provided; take your piece home.",
-      "image": "",
-      "id": "cur-1d498bc5ce2583"
     },
     {
       "title": "Free Art Workshop: Nutcracker Ornaments",
@@ -4121,21 +4076,6 @@
       "image": ""
     },
     {
-      "id": "cur-fe5de99c091f34",
-      "title": "Holiday Luncheon (50+)",
-      "start": "2026-12-09T11:30:00-08:00",
-      "end": "2026-12-09T13:30:00-08:00",
-      "venue": "Robert Livermore Community Center, 4444 East Ave",
-      "city": "Livermore",
-      "category": "Community",
-      "price": "$28 resident / $34 non-resident",
-      "isFree": false,
-      "url": "https://www.larpd.org/2026-12-09-holiday-luncheon-50",
-      "source": "LARPD",
-      "description": "LARPD's annual catered holiday lunch for adults 50+, with live holiday music, door prizes, a festive-sweater contest and letters to Santa. Registration required.",
-      "image": ""
-    },
-    {
       "id": "cur-ddd50e43df4d63",
       "title": "Pet Night with Santa at Broadway Plaza",
       "start": "2026-11-30T16:00:00-08:00",
@@ -4328,21 +4268,6 @@
       "url": "https://www.harlemglobetrotters.com/world-tour/schedule/chase-center/",
       "source": "Harlem Globetrotters",
       "description": "The Globetrotters bring their trick shots, dunks and fan-interactive comedy basketball to Chase Center. Doors open an hour early for a pre-game party, and every ticket includes the post-game autograph session.",
-      "image": ""
-    },
-    {
-      "id": "cur-1bb1d3f469c351",
-      "title": "City Arts & Lectures: A Conversation with Colin Kaepernick",
-      "start": "2026-12-09T19:30:00-08:00",
-      "end": null,
-      "venue": "Sydney Goldstein Theater, 275 Hayes St",
-      "city": "San Francisco",
-      "category": "Talks",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.cityarts.net/event/a-conversation-with-colin-kaepernick/",
-      "source": "City Arts & Lectures",
-      "description": "Former 49ers quarterback, author and civil rights activist Colin Kaepernick sits down for an onstage conversation, co-presented with Marcus Books.",
       "image": ""
     },
     {
@@ -6375,21 +6300,6 @@
       "image": ""
     },
     {
-      "id": "cur-116b06568ad688",
-      "title": "Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
-      "start": "2026-12-09T20:00:00-08:00",
-      "end": null,
-      "venue": "The Fillmore, 1805 Geary Blvd",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.livenation.com/event/G5vYZ_ud64RQU/sanctuary-park-tour-celebrating-40-years-of-the-jayhawks",
-      "source": "The Fillmore",
-      "description": "Minneapolis alt-country and roots-rock pioneers The Jayhawks mark four decades as a band with a career-spanning set.",
-      "image": ""
-    },
-    {
       "id": "cur-9ee176918a9dd0",
       "title": "Strawberry Guy",
       "start": "2026-12-10T20:00:00-08:00",
@@ -6570,21 +6480,6 @@
       "image": ""
     },
     {
-      "id": "cur-963eda30d84596",
-      "title": "The Strike with The Romance",
-      "start": "2026-12-09T20:00:00-08:00",
-      "end": null,
-      "venue": "Great American Music Hall, 859 O'Farrell St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://gamh.com/calendar/",
-      "source": "Great American Music Hall",
-      "description": "The Strike's No Time To Waste Tour 2026 stops at the Great American Music Hall, with The Romance opening. Doors 7 p.m.",
-      "image": ""
-    },
-    {
       "id": "cur-f479f40bc7c330",
       "title": "Matt Hansen with Ashley Singh",
       "start": "2026-12-13T20:00:00-08:00",
@@ -6732,21 +6627,6 @@
       "url": "https://gamh.com/calendar/",
       "source": "Great American Music Hall",
       "description": "Comedian Joel Kim Booster hosts a night of stand-up with friends at the Great American Music Hall, with early (7 p.m.) and late (9:30 p.m.) shows.",
-      "image": ""
-    },
-    {
-      "id": "cur-92ee766edffece",
-      "title": "The Pineapple Thief",
-      "start": "2026-12-09T20:00:00-08:00",
-      "end": null,
-      "venue": "August Hall, 420 Mason St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.augusthallsf.com/events/the-pineapple-thief/",
-      "source": "August Hall",
-      "description": "British progressive-rock band The Pineapple Thief headlines August Hall. Doors 7 p.m., ages 5+.",
       "image": ""
     },
     {
@@ -6927,21 +6807,6 @@
       "url": "https://bimbos365club.com/tm-event/vansire/",
       "source": "Bimbo's 365 Club",
       "description": "Minnesota dream-pop duo Vansire, with singer-songwriter Eliza McLamb. Doors 7 p.m., show 8 p.m.; all ages.",
-      "image": ""
-    },
-    {
-      "id": "cur-036423abe00e1c",
-      "title": "Big Brain Lectures: The Hidden Science of Conversation",
-      "start": "2026-12-09T20:00:00-08:00",
-      "end": null,
-      "venue": "Swedish American Hall, 2174 Market St",
-      "city": "San Francisco",
-      "category": "Talks",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.cafedunord.com/shows/2026-12-09-big-brain-lectures-sf",
-      "source": "Cafe du Nord",
-      "description": "USF professor Zachary Reese on the blind spots in everyday conversation and his research on why we hold back good news and shared experiences, with practical tips at the end. Doors 7 p.m., talk 8 p.m.; 21+.",
       "image": ""
     },
     {
@@ -8500,21 +8365,6 @@
       "image": ""
     },
     {
-      "id": "cur-97424f45162804",
-      "title": "Rudra Homam & Purnahuti at Sri Datta Sai Temple",
-      "start": "2026-12-09T19:00:00-08:00",
-      "end": null,
-      "venue": "Sri Datta Sai Temple, 1901 San Ramon Valley Blvd",
-      "city": "San Ramon",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://sridattasaimandir.org/temple/calendar/upcoming-events/",
-      "source": "Sri Datta Sai Temple",
-      "description": "Fire ritual to Lord Shiva with the concluding purnahuti offering, held at the start of Margasira masa. Check with the temple for sponsorship details.",
-      "image": ""
-    },
-    {
       "id": "cur-e708638832e9d7",
       "title": "Subrahmanya Swamy Kalyanam at Sri Datta Sai Temple",
       "start": "2026-12-14T19:00:00-08:00",
@@ -8765,6 +8615,247 @@
       "url": "https://apeconcerts.com/events/wolf-parade/",
       "source": "Another Planet Entertainment",
       "description": "The Montreal indie-rock band plays the Castro with Prairie Princess opening. All ages; doors 6 p.m., show 7 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-61cb668785edc3",
+      "title": "Free Hands-Only CPR Training",
+      "start": "2026-12-12T09:00:00-08:00",
+      "end": "2026-12-12T10:30:00-08:00",
+      "venue": "Shannon Community Center, 11600 Shannon Ave",
+      "city": "Dublin",
+      "category": "Community",
+      "price": null,
+      "isFree": true,
+      "url": "https://dublin.ca.gov/m/calendar/event/detail/8059",
+      "source": "City of Dublin",
+      "description": "Alameda County Fire Department teaches Dublin residents how to spot cardiac arrest and do chest compressions in a hands-on 90-minute session. No experience needed; advance registration required.",
+      "image": ""
+    },
+    {
+      "id": "cur-1d215c5c93daf6",
+      "title": "Breakfast with Santa & a Movie at ZENTRL",
+      "start": "2026-12-12T09:30:00-08:00",
+      "end": "2026-12-12T12:45:00-08:00",
+      "venue": "THE LOT, City Center Bishop Ranch, 6000 Bollinger Canyon Rd",
+      "city": "San Ramon",
+      "category": "Family",
+      "price": {
+        "min": 55,
+        "max": 55,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://citycenterbishopranch.com/events/breakfast-with-santa-at-zentrl/",
+      "source": "City Center Bishop Ranch",
+      "description": "Holiday breakfast and hot chocolate, letter writing to Santa, a big-screen showing of The Polar Express, then photos with Santa. $55 per guest plus tax and gratuity.",
+      "image": ""
+    },
+    {
+      "id": "cur-0fd293a3883a33",
+      "title": "How the Grinch Stole Puppy Yoga",
+      "start": "2026-12-12T13:00:00-08:00",
+      "end": "2026-12-12T14:15:00-08:00",
+      "venue": "The Hub, City Center Bishop Ranch, 6000 Bollinger Canyon Rd",
+      "city": "San Ramon",
+      "category": "Family",
+      "price": null,
+      "isFree": false,
+      "url": "https://citycenterbishopranch.com/events/how-the-grinch-stole-puppy-yoga/",
+      "source": "City Center Bishop Ranch",
+      "description": "A Grinch-themed, beginner-friendly yoga session surrounded by adoptable rescue puppies from CalPaws K-9 Rescue. Reservations required.",
+      "image": ""
+    },
+    {
+      "id": "cur-1ebdfca2a52d61",
+      "title": "Wild Wednesday Preschool: Turtling",
+      "start": "2026-12-16T10:30:00-08:00",
+      "end": "2026-12-16T11:30:00-08:00",
+      "venue": "Lindsay Wildlife Experience, 1931 First Ave",
+      "city": "Walnut Creek",
+      "category": "Family",
+      "price": {
+        "min": 30,
+        "max": 35,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://lindsaywildlife.org/events/wild-wednesday-preschool-wetlands-and-waterways/",
+      "source": "Lindsay Wildlife Experience",
+      "description": "A turtle-themed morning workshop for ages 3-5 and a caregiver, with crafts, activities and live animal encounters. $30 members / $35 non-members; caregivers free.",
+      "image": ""
+    },
+    {
+      "id": "cur-7b2d47cb62293c",
+      "title": "Social Affair Trivia Night (Dec 17)",
+      "start": "2026-12-17T19:00:00-08:00",
+      "end": "2026-12-17T22:00:00-08:00",
+      "venue": "Social Affair, City Center Bishop Ranch, 6000 Bollinger Canyon Rd",
+      "city": "San Ramon",
+      "category": "Nightlife",
+      "price": null,
+      "isFree": false,
+      "url": "https://citycenterbishopranch.com/events/social-affair-trivia-night-6/",
+      "source": "City Center Bishop Ranch",
+      "description": "Team trivia night with drinks at Social Affair; winning team takes home a bottle and bragging rights. Held the first and third Thursday of each month.",
+      "image": ""
+    },
+    {
+      "id": "cur-7eec821535123a",
+      "title": "Kids Night Out (Dec 18)",
+      "start": "2026-12-18T18:30:00-08:00",
+      "end": "2026-12-18T22:00:00-08:00",
+      "venue": "Valley Oak Room, 420 Front Street",
+      "city": "Danville",
+      "category": "Family",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.danville.ca.gov/Calendar.aspx?EID=4085",
+      "source": "Town of Danville",
+      "description": "Drop-off evening for kids run by Town recreation staff, with games, crafts and a movie so parents can have a night out. Register in advance with the Town.",
+      "image": ""
+    },
+    {
+      "id": "cur-ae36c52615824a",
+      "title": "After Dark: Glow Out (18+)",
+      "start": "2027-01-07T18:00:00-08:00",
+      "end": "2027-01-07T22:00:00-08:00",
+      "venue": "Exploratorium (Pier 15)",
+      "city": "San Francisco",
+      "category": "Arts & Theatre",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.exploratorium.edu/visit/calendar",
+      "source": "Exploratorium",
+      "description": "Last night of the museum's Glow winter programs, with lasers, bioluminescent creatures and light art for an adults-only crowd.",
+      "image": ""
+    },
+    {
+      "id": "cur-5d29e7606fe2cc",
+      "title": "Social Affair Trivia Night (Jan 7)",
+      "start": "2027-01-07T19:00:00-08:00",
+      "end": "2027-01-07T22:00:00-08:00",
+      "venue": "Social Affair, City Center Bishop Ranch, 6000 Bollinger Canyon Rd",
+      "city": "San Ramon",
+      "category": "Nightlife",
+      "price": null,
+      "isFree": false,
+      "url": "https://citycenterbishopranch.com/events/social-affair-trivia-night-5/",
+      "source": "City Center Bishop Ranch",
+      "description": "Team trivia night with drinks at Social Affair; winning team takes home a bottle and bragging rights.",
+      "image": ""
+    },
+    {
+      "id": "cur-ef76f194663b3a",
+      "title": "After Dark: Making Waves (18+)",
+      "start": "2027-01-21T18:00:00-08:00",
+      "end": "2027-01-21T22:00:00-08:00",
+      "venue": "Exploratorium (Pier 15)",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.exploratorium.edu/visit/calendar",
+      "source": "Exploratorium",
+      "description": "Watch the year's highest king tides from the pier, then explore the science of waves, surfing and a changing ocean. Ages 18+.",
+      "image": ""
+    },
+    {
+      "id": "cur-d96e5788eac440",
+      "title": "Exploratorium Girl Scout Day",
+      "start": "2027-01-23T10:00:00-08:00",
+      "end": "2027-01-23T17:00:00-08:00",
+      "venue": "Exploratorium (Pier 15)",
+      "city": "San Francisco",
+      "category": "Family",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.exploratorium.edu/visit/calendar",
+      "source": "Exploratorium",
+      "description": "The museum's first day for Girl Scouts of Northern California, with badge-linked activities alongside the 650+ hands-on exhibits.",
+      "image": ""
+    },
+    {
+      "id": "cur-3122978d0a9135",
+      "title": "Junior Zookeeper Experience: Keeper for a Day",
+      "start": "2027-01-24T12:30:00-08:00",
+      "end": "2027-01-24T14:00:00-08:00",
+      "venue": "Lindsay Wildlife Experience, 1931 First Ave",
+      "city": "Walnut Creek",
+      "category": "Family",
+      "price": {
+        "min": 45,
+        "max": 55,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://lindsaywildlife.org/events/junior-zookeeper-experience-keeper-for-a-day/",
+      "source": "Lindsay Wildlife Experience",
+      "description": "Drop-off workshop for ages 7-12: prep animal diets, set up enclosures and make enrichment while learning how keepers care for animals. $45 members / $55 non-members.",
+      "image": ""
+    },
+    {
+      "id": "cur-43006637406975",
+      "title": "After Dark: Unplug and Play (Jan 28, 18+)",
+      "start": "2027-01-28T18:00:00-08:00",
+      "end": "2027-01-28T22:00:00-08:00",
+      "venue": "Exploratorium (Pier 15)",
+      "city": "San Francisco",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.exploratorium.edu/visit/calendar",
+      "source": "Exploratorium",
+      "description": "The Exploratorium's monthly screen-free adults night: science trivia, games and hands-on exhibits.",
+      "image": ""
+    },
+    {
+      "id": "cur-579021778154c6",
+      "title": "Wonder Funday at the Exploratorium",
+      "start": "2027-01-31T10:30:00-08:00",
+      "end": "2027-01-31T15:00:00-08:00",
+      "venue": "Exploratorium (Pier 15)",
+      "city": "San Francisco",
+      "category": "Family",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.exploratorium.edu/visit/calendar",
+      "source": "Exploratorium",
+      "description": "The museum's family fundraiser marks its 10th year with a day of activities across the exhibit floor; proceeds support Exploratorium programs.",
+      "image": ""
+    },
+    {
+      "id": "cur-3391dc20696218",
+      "title": "After Dark: Sexplorations (18+)",
+      "start": "2027-02-04T18:00:00-08:00",
+      "end": "2027-02-04T22:00:00-08:00",
+      "venue": "Exploratorium (Pier 15)",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.exploratorium.edu/visit/calendar",
+      "source": "Exploratorium",
+      "description": "A pre-Valentine's adults night on the science of attraction and mating across the animal kingdom.",
+      "image": ""
+    },
+    {
+      "id": "cur-7ed4e5bf46b874",
+      "title": "Junior Zookeeper Experience: Toad Abodes",
+      "start": "2027-02-07T13:00:00-08:00",
+      "end": "2027-02-07T14:30:00-08:00",
+      "venue": "Lindsay Wildlife Experience, 1931 First Ave",
+      "city": "Walnut Creek",
+      "category": "Family",
+      "price": {
+        "min": 40,
+        "max": 50,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://lindsaywildlife.org/events/junior-zookeeper-experience-toad-abodes/",
+      "source": "Lindsay Wildlife Experience",
+      "description": "Drop-off workshop for ages 7-12: meet the museum's new California toad ambassador and decorate a toad shelter to take home. $40 members / $50 non-members.",
       "image": ""
     }
   ]
