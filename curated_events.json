@@ -1,6 +1,6 @@
 {
-  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-10 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-10",
+  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-11 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
+  "lastVerified": "2026-12-11",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -338,36 +338,6 @@
       "image": ""
     },
     {
-      "id": "cur-4e39c6154d1fdd",
-      "title": "Kristi Yamaguchi Holiday Ice Rink: Stars & Stripes on Ice",
-      "start": "2026-12-10T19:00:00-08:00",
-      "end": null,
-      "venue": "Kristi Yamaguchi Holiday Ice Rink, City Center Bishop Ranch",
-      "city": "San Ramon",
-      "category": "Sports",
-      "price": null,
-      "isFree": false,
-      "url": "https://bishopranch.ticketspice.com/city-center-ice-rink-2026",
-      "source": "City Center Bishop Ranch",
-      "description": "USA-themed music skate night with patriotic favorites, marking America's 250th anniversary.",
-      "image": ""
-    },
-    {
-      "id": "cur-bf4ec1fc8fc88c",
-      "title": "Masa Making Party with Bolita Masa",
-      "start": "2026-12-10T19:00:00-08:00",
-      "end": null,
-      "venue": "The Commons at KQED, 2601 Mariposa St",
-      "city": "San Francisco",
-      "category": "Food & Drink",
-      "price": "$30",
-      "isFree": false,
-      "url": "https://www.kqed.org/event/6835/masa-making-party-with-bolita-masa",
-      "source": "KQED",
-      "description": "Chef Emmanuel Galvan teaches nixtamal and tortilla-making from scratch, then press and taste together.",
-      "image": ""
-    },
-    {
       "id": "cur-faa2d974dcab8f",
       "title": "SF Symphony: How the Grinch Stole Christmas in Concert",
       "start": "2026-12-10T19:30:00-08:00",
@@ -380,25 +350,6 @@
       "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Grinch",
       "source": "San Francisco Symphony",
       "description": "Ron Howard's Grinch film on the big screen with the Symphony playing James Horner's score live. Dec 10 and 11 at 7:30 p.m.; under-18 tickets half off.",
-      "image": ""
-    },
-    {
-      "id": "cur-0c9897b7d2bf4b",
-      "title": "Silent Skate at Union Square",
-      "start": "2026-12-10T19:00:00-08:00",
-      "end": null,
-      "venue": "Union Square Holiday Ice Rink, 333 Post St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 35,
-        "max": 35,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://unionsquareicerink.com/san-francisco-events/",
-      "source": "Safeway Holiday Ice Rink in Union Square",
-      "description": "One-night silent disco on ice with three live DJ channels on wireless headphones; 7 p.m. and 8:30 p.m. sessions.",
       "image": ""
     },
     {
@@ -2561,25 +2512,6 @@
       "image": ""
     },
     {
-      "id": "cur-4db2648764ae9d",
-      "title": "Late Night Editions: Holiday (21+)",
-      "start": "2026-12-10T19:00:00-08:00",
-      "end": "2026-12-10T23:00:00-08:00",
-      "venue": "Legion of Honor, 100 34th Ave",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 45,
-        "max": 350,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.famsf.org/events/late-night-editions-holiday",
-      "source": "Fine Arts Museums of San Francisco",
-      "description": "A dressy after-hours party at the Legion of Honor with DJs, live music from Radio Gatsby, food trucks, cocktails, a portrait booth and access to the Ala\u00efa fashion exhibition. 21+.",
-      "image": ""
-    },
-    {
       "id": "cur-ad3fe1dc05bb17",
       "title": "SF Sketchfest 2027",
       "start": "2027-01-14",
@@ -3456,21 +3388,6 @@
       "id": "cur-c2de9d11988cba"
     },
     {
-      "title": "After Dark: Unplug and Play (18+)",
-      "start": "2026-12-10T18:00:00-08:00",
-      "end": "2026-12-10T22:00:00-08:00",
-      "venue": "Exploratorium (Pier 15)",
-      "city": "San Francisco",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.exploratorium.edu/visit/calendar/after-dark-unplug-play-dec2026",
-      "source": "Exploratorium",
-      "description": "The monthly adults-only night for unplugging: science trivia, games and a chance to meet people, with the museum's exhibits open. 18+.",
-      "image": "",
-      "id": "cur-d8f04ce1e3bfbd"
-    },
-    {
       "title": "Curious Countdown: New Year's Eve at the Exploratorium",
       "start": "2026-12-31T11:00:00-08:00",
       "end": "2026-12-31T16:00:00-08:00",
@@ -3529,21 +3446,6 @@
       "description": "Diamond Academy of Performing Arts young performers in Shrek The Musical KIDS after an opening set by the Spotlight Show Choir. Two shows: 3 p.m. (Fiona cast) and 4:30 p.m. (Shrek cast).",
       "image": "",
       "id": "cur-ccb1b637fb849d"
-    },
-    {
-      "id": "cur-72ac63c3be9219",
-      "title": "American Bach Soloists: Handel's Messiah",
-      "start": "2026-12-10T19:30:00-08:00",
-      "end": null,
-      "venue": "Grace Cathedral, 1100 California St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://gracecathedral.org/calendar-events/american-bach-soloists-presents-handels-messiah/2026-12-10/",
-      "source": "Grace Cathedral / American Bach Soloists",
-      "description": "American Bach Soloists' annual Messiah at Grace Cathedral, about 2.5 hours with one intermission. Doors open at 6:30 p.m. There's a second performance Dec 11 at 7:30 p.m. Tickets through americanbach.org.",
-      "image": ""
     },
     {
       "id": "cur-52201cad2bf2ee",
@@ -4166,21 +4068,6 @@
       "image": ""
     },
     {
-      "id": "cur-6d32fdeecfc1bf",
-      "title": "Dana Gould",
-      "start": "2026-12-10T20:00:00-08:00",
-      "end": null,
-      "venue": "Punch Line Comedy Club, 444 Battery St",
-      "city": "San Francisco",
-      "category": "Comedy",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.punchlinecomedyclub.com/",
-      "source": "Punch Line Comedy Club",
-      "description": "Stand-up from the comedian and former Simpsons writer Dana Gould.",
-      "image": ""
-    },
-    {
       "id": "cur-5c71dfb4ab3adf",
       "title": "Greg Proops: Live Album Recording",
       "start": "2026-12-30T18:30:00-08:00",
@@ -4268,21 +4155,6 @@
       "url": "https://www.harlemglobetrotters.com/world-tour/schedule/chase-center/",
       "source": "Harlem Globetrotters",
       "description": "The Globetrotters bring their trick shots, dunks and fan-interactive comedy basketball to Chase Center. Doors open an hour early for a pre-game party, and every ticket includes the post-game autograph session.",
-      "image": ""
-    },
-    {
-      "id": "cur-38273f25f047a3",
-      "title": "City Arts & Lectures: Marlon James",
-      "start": "2026-12-10T19:30:00-08:00",
-      "end": null,
-      "venue": "Sydney Goldstein Theater, 275 Hayes St",
-      "city": "San Francisco",
-      "category": "Talks",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.cityarts.net/event/marlon-james-2/",
-      "source": "City Arts & Lectures",
-      "description": "Booker Prize-winning novelist Marlon James talks about his new novel The Disappearers with journalist Shereen Marisol Meraji, co-presented with Litquake.",
       "image": ""
     },
     {
@@ -4877,40 +4749,6 @@
       "url": "https://www.ghirardellisq.com/ongoing-events/2026/10/28/santa-lights-the-square",
       "source": "Ghirardelli Square",
       "description": "After the tree lighting, Santa and his elf come back to Ghirardelli Square on three Friday evenings (Dec. 4, 11 and 18, 4-7 p.m.) for visits under the 46-foot tree.",
-      "image": ""
-    },
-    {
-      "id": "cur-704d20e82dc9c7",
-      "title": "Drag Bingo at Barebottle Brewing",
-      "start": "2026-12-10T19:00:00-08:00",
-      "end": "2026-12-10T22:00:00-08:00",
-      "venue": "Barebottle Brewing Company, 1375 S California Blvd",
-      "city": "Walnut Creek",
-      "category": "Community",
-      "price": null,
-      "isFree": true,
-      "url": "https://walnutcreekdowntown.com/do/drag-bingo",
-      "source": "Walnut Creek Downtown",
-      "description": "Free, family-friendly bingo hosted by Ms. Sweet Nothing at Barebottle's Walnut Creek taproom, held the second Thursday of each month.",
-      "image": ""
-    },
-    {
-      "id": "cur-e5f5ecdc58d3b1",
-      "title": "Sip and Sketch: Mid-Century Greeting Cards",
-      "start": "2026-12-10T17:00:00-08:00",
-      "end": "2026-12-10T19:00:00-08:00",
-      "venue": "The Walt Disney Family Museum, 104 Montgomery St, Presidio",
-      "city": "San Francisco",
-      "category": "Arts",
-      "price": {
-        "min": 65,
-        "max": 75,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.waltdisney.org/education/workshops/sip-and-sketch-mid-century-greeting-cards",
-      "source": "The Walt Disney Family Museum",
-      "description": "A 21+ evening workshop making retro holiday cards with simple techniques, inspired by Disney artist Eyvind Earle's own greeting-card designs and the museum's current Earle exhibition. $75, or $65 for members.",
       "image": ""
     },
     {
@@ -5583,21 +5421,6 @@
       "url": "https://sridattasaimandir.org/temple/calendar/upcoming-events/",
       "source": "Sri Datta Sai Temple",
       "description": "Monthly Ganesha observance on Bahula Chaturthi with abhishekam and archana. Check the temple calendar for puja timings.",
-      "image": ""
-    },
-    {
-      "id": "cur-18e0abc4dae3e9",
-      "title": "Rango 15th Anniversary in 35mm with Gore Verbinski",
-      "start": "2026-12-10T19:30:00-08:00",
-      "end": null,
-      "venue": "The Castro Theatre, 429 Castro St",
-      "city": "San Francisco",
-      "category": "Film",
-      "price": null,
-      "isFree": false,
-      "url": "https://thecastro.com/events/rango-261210",
-      "source": "The Castro Theatre",
-      "description": "MOViES FOR MANiACS screens the animated Western on 35mm, with director Gore Verbinski in person and host Jesse Hawthorne Ficks. All ages.",
       "image": ""
     },
     {
@@ -6300,21 +6123,6 @@
       "image": ""
     },
     {
-      "id": "cur-9ee176918a9dd0",
-      "title": "Strawberry Guy",
-      "start": "2026-12-10T20:00:00-08:00",
-      "end": null,
-      "venue": "The Fillmore, 1805 Geary Blvd",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.livenation.com/event/G5vYZ_53UKNHh/strawberry-guy",
-      "source": "The Fillmore",
-      "description": "Welsh singer-songwriter Strawberry Guy plays his dreamy, string-laced bedroom pop live at the Fillmore.",
-      "image": ""
-    },
-    {
       "id": "cur-ed05e1855c59d1",
       "title": "Jorma Kaukonen (3 nights)",
       "start": "2026-12-11T20:00:00-08:00",
@@ -6642,21 +6450,6 @@
       "url": "https://www.augusthallsf.com/events/sf-sketchfest-the-george-lucas-talk-show/",
       "source": "August Hall",
       "description": "The cult comedy talk show hosted by Connor Ratliff in character as George Lucas comes to August Hall as part of SF Sketchfest. Doors 9 p.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-a7d957ee27ebe1",
-      "title": "SECA 2026: Community Opening",
-      "start": "2026-12-10T18:00:00-08:00",
-      "end": "2026-12-10T20:00:00-08:00",
-      "venue": "SFMOMA, Floor 2, SECA Galleries, 151 Third St",
-      "city": "San Francisco",
-      "category": "Arts",
-      "price": null,
-      "isFree": true,
-      "url": "https://www.sfmoma.org/event/seca-2026-community-opening/",
-      "source": "SFMOMA",
-      "description": "Free opening celebration for the 2026 SECA Art Award show honoring Bay Area artists Chanell Stone, CrossLypka and Em Kettner, with a musical performance by B Dukes.",
       "image": ""
     },
     {
@@ -7045,21 +6838,6 @@
       "url": "https://www.biscuitsandblues.com/find-a-show/20261231sugarayrayford",
       "source": "Biscuits and Blues",
       "description": "Grammy-nominated soul-blues singer Sugaray Rayford rings in 2027; early show 8 p.m. and a late midnight-countdown show at 11 p.m. (separate tickets, from about $82).",
-      "image": ""
-    },
-    {
-      "id": "cur-8b159750824a13",
-      "title": "Sam Quealy",
-      "start": "2026-12-10T20:00:00-08:00",
-      "end": null,
-      "venue": "Brick & Mortar Music Hall, 1710 Mission St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.brickandmortarmusic.com/",
-      "source": "Brick & Mortar Music Hall",
-      "description": "Electro-pop performer Sam Quealy. Doors 7 p.m., show 8 p.m.; all ages.",
       "image": ""
     },
     {
@@ -7867,21 +7645,6 @@
       "url": "https://www.sfsymphony.org/getmedia/3f811780-58d1-4a0c-879f-2539bc3fbd66/2026-27-Season-Calendar-updated-10-16-26.pdf",
       "source": "San Francisco Symphony",
       "description": "Russian pianist Dmitry Shishkin plays Prokofiev's Romeo and Juliet pieces, three Schubert Impromptus and Pletnev's piano arrangement of the Nutcracker Suite, part of the Shenson Spotlight Series.",
-      "image": ""
-    },
-    {
-      "id": "cur-9cb44a83ac6a83",
-      "title": "A Drag Queen Christmas",
-      "start": "2026-12-10",
-      "end": null,
-      "venue": "Golden Gate Theatre, 1 Taylor St",
-      "city": "San Francisco",
-      "category": "Comedy",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.broadwaysf.com/events/a-drag-queen-christmas/golden-gate-theatre/",
-      "source": "BroadwaySF",
-      "description": "The touring holiday drag revue brings a cast of drag performers to the Golden Gate Theatre for one night of festive numbers and comedy.",
       "image": ""
     },
     {
@@ -8856,6 +8619,248 @@
       "url": "https://lindsaywildlife.org/events/junior-zookeeper-experience-toad-abodes/",
       "source": "Lindsay Wildlife Experience",
       "description": "Drop-off workshop for ages 7-12: meet the museum's new California toad ambassador and decorate a toad shelter to take home. $40 members / $50 non-members.",
+      "image": ""
+    },
+    {
+      "id": "cur-38479267e1ef6b02",
+      "title": "Dhanurmasa Puja (Thiruppavai) at the Livermore Temple",
+      "start": "2026-12-15",
+      "end": "2027-01-13",
+      "venue": "Shiva-Vishnu Temple (HCCC), 1232 Arrowhead Ave",
+      "city": "Livermore",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://livermoretemple.org/cms/wp-content/uploads/2026/12/dhanurmasapuja-andalkalyanam.pdf",
+      "source": "Shiva-Vishnu Temple (HCCC)",
+      "description": "A month of daily morning worship to Goddess Andal at 10 a.m., with her 30 Thiruppavai verses sung through the Tamil month of Margazhi. Special abhishekam on Dec 19 and Jan 1; Kudarai Valli day falls on Jan 10.",
+      "image": ""
+    },
+    {
+      "id": "cur-ea29afdc947e5a4e",
+      "title": "The Longevity Trap: Ben Dubin & Dr. Loree Pinnavaia",
+      "start": "2026-12-16T17:30:00-08:00",
+      "end": "2026-12-16T18:30:00-08:00",
+      "venue": "Commonwealth Club World Affairs, 110 The Embarcadero (Toni Rembe Rock Auditorium)",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": {
+        "min": 22,
+        "max": 22,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.commonwealthclub.org/events/2026-12-16/longevity-trap-why-obsessive-pursuit-longevity-making-us-sick-and-how-actually",
+      "source": "Commonwealth Club World Affairs",
+      "description": "An investor and a functional-medicine practitioner argue that the pricey wellness and biohacking boom misses the simple habits that actually predict a longer, healthier life. Doors 5 p.m.; livestream tickets also offered.",
+      "image": ""
+    },
+    {
+      "id": "cur-dc68ee7f148a13da",
+      "title": "AI and the Economy with SF Fed President Mary C. Daly",
+      "start": "2027-01-06T10:00:00-08:00",
+      "end": "2027-01-06T11:00:00-08:00",
+      "venue": "Commonwealth Club World Affairs, 110 The Embarcadero (Taube Family Auditorium)",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": {
+        "min": 25,
+        "max": 25,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.commonwealthclub.org/events/2027-01-06/ai-and-economy-sf-feds-mary-c-daly",
+      "source": "Commonwealth Club World Affairs",
+      "description": "The San Francisco Fed's president talks with Bloomberg's Lisa Abramowicz about how artificial intelligence could reshape productivity, jobs and growth. Morning program; doors 9:30 a.m. $25 in person, $10 online.",
+      "image": ""
+    },
+    {
+      "id": "cur-95bcb8e54ac0ecc4",
+      "title": "Mike Lynch: Escape From Alcatraz, Part II",
+      "start": "2027-01-11T17:30:00-08:00",
+      "end": "2027-01-11T18:30:00-08:00",
+      "venue": "Commonwealth Club World Affairs, 110 The Embarcadero (Toni Rembe Rock Auditorium)",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": {
+        "min": 22,
+        "max": 52,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.commonwealthclub.org/events/2027-01-11/mike-lynch-escape-alcatraz-part-ii",
+      "source": "Commonwealth Club World Affairs",
+      "description": "The co-author of Alcatraz: The Last Escape returns with new evidence that Frank Morris and the Anglin brothers survived their 1962 breakout. $22, or $52 with the book.",
+      "image": ""
+    },
+    {
+      "id": "cur-8a655ef15cc854f5",
+      "title": "Reinventing Local Government in the Bay Area with Ben Rosenfield",
+      "start": "2027-01-13T17:30:00-08:00",
+      "end": null,
+      "venue": "Commonwealth Club World Affairs, 110 The Embarcadero (Toni Rembe Rock Auditorium)",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.commonwealthclub.org/events/2027-01-13/reinventing-local-government-bay-area-incremental-reform-systemic-change",
+      "source": "Commonwealth Club World Affairs",
+      "description": "San Francisco's longtime former controller looks at past attempts to reform Bay Area local government, what worked, and how regional coordination could tackle housing, transit and resilience.",
+      "image": ""
+    },
+    {
+      "id": "cur-7a34b61260dbae1a",
+      "title": "NightLife x Off the Grid (21+)",
+      "start": "2027-01-14T18:00:00-08:00",
+      "end": "2027-01-14T22:00:00-08:00",
+      "venue": "California Academy of Sciences, 55 Music Concourse Dr (Golden Gate Park)",
+      "city": "San Francisco",
+      "category": "Nightlife",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.calacademy.org/nightlife/nightlife-x-off-the-grid",
+      "source": "California Academy of Sciences",
+      "description": "The Academy's Thursday-night series returns from its holiday break with a fortune-telling theme: tarot, astrology and the science of luck and odds, with food partner Off the Grid. Ages 21+ with photo ID.",
+      "image": ""
+    },
+    {
+      "id": "cur-0d62bef7c60efebc",
+      "title": "Chinese Americans: The Most Litigious, Civilly Disobedient Americans",
+      "start": "2027-01-14T17:30:00-08:00",
+      "end": "2027-01-14T18:30:00-08:00",
+      "venue": "Commonwealth Club World Affairs, 110 The Embarcadero (Toni Rembe Rock Auditorium)",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.commonwealthclub.org/events/2027-01-14/chinese-americans-most-litigious-civilly-disobedient-americans",
+      "source": "Commonwealth Club World Affairs",
+      "description": "Historian and longtime Chinese New Year Parade director David Lei on how thousands of Chinese American lawsuits between 1882 and 1905 helped set civil and immigrant rights precedents.",
+      "image": ""
+    },
+    {
+      "id": "cur-3482f83db85a24bd",
+      "title": "MythBusters' Adam Savage: Finding Joy in Making Things",
+      "start": "2027-01-19T18:00:00-08:00",
+      "end": null,
+      "venue": "Commonwealth Club World Affairs, 110 The Embarcadero (Taube Family Auditorium)",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": {
+        "min": 30,
+        "max": 30,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.commonwealthclub.org/events/2027-01-19/mythbusters-adam-savage-finding-joy-making-things",
+      "source": "Commonwealth Club World Affairs",
+      "description": "The maker, designer and former MythBusters co-host talks about the joy of building things by hand. $30 in person, $10 online.",
+      "image": ""
+    },
+    {
+      "id": "cur-ea02e5e77aaab84d",
+      "title": "Fungus Among Us NightLife (21+)",
+      "start": "2027-01-21T18:00:00-08:00",
+      "end": "2027-01-21T22:00:00-08:00",
+      "venue": "California Academy of Sciences, 55 Music Concourse Dr (Golden Gate Park)",
+      "city": "San Francisco",
+      "category": "Nightlife",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.calacademy.org/nightlife/fungus-among-us-nightlife",
+      "source": "California Academy of Sciences",
+      "description": "The Academy's annual mushroom-themed adults night, all about mycology, with the aquarium, planetarium and exhibits open late. Ages 21+ with photo ID.",
+      "image": ""
+    },
+    {
+      "id": "cur-1d80db3715a89e01",
+      "title": "Nico Perrino: Free Speech Generation",
+      "start": "2027-01-26T17:30:00-08:00",
+      "end": null,
+      "venue": "Commonwealth Club World Affairs, 110 The Embarcadero (Taube Family Auditorium)",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": {
+        "min": 25,
+        "max": 25,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.commonwealthclub.org/events/2027-01-26/nico-perrino-free-speech-generation",
+      "source": "Commonwealth Club World Affairs",
+      "description": "FIRE's executive vice president discusses his book on the civil libertarians who reshaped First Amendment law. In-person tickets ($25) include a copy of the book.",
+      "image": ""
+    },
+    {
+      "id": "cur-103cd81dda578f38",
+      "title": "NPR's Emily Feng: Uyghur Militants in Syria's Civil War",
+      "start": "2027-01-26T17:30:00-08:00",
+      "end": null,
+      "venue": "Commonwealth Club World Affairs, 110 The Embarcadero (Toni Rembe Rock Auditorium)",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": {
+        "min": 22,
+        "max": 40,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.commonwealthclub.org/events/2027-01-26/nprs-emily-feng-how-chinas-repression-fueled-militant-movementin-syria",
+      "source": "Commonwealth Club World Affairs",
+      "description": "NPR's White House correspondent on her book about how China's repression in Xinjiang pushed some Uyghurs into Syria's civil war. $22, or $40 with the book.",
+      "image": ""
+    },
+    {
+      "id": "cur-0ebf95841ccd6f6d",
+      "title": "NightLife: Lunar Underground (21+)",
+      "start": "2027-01-28T18:00:00-08:00",
+      "end": "2027-01-28T22:00:00-08:00",
+      "venue": "California Academy of Sciences, 55 Music Concourse Dr (Golden Gate Park)",
+      "city": "San Francisco",
+      "category": "Nightlife",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.calacademy.org/nightlife/nightlife-lunar-underground",
+      "source": "California Academy of Sciences",
+      "description": "The Academy's yearly Lunar New Year adults night, welcoming the Year of the Goat with an evening among the museum's exhibits. Ages 21+ with photo ID.",
+      "image": ""
+    },
+    {
+      "id": "cur-a4c0c49516ba3851",
+      "title": "Kai Bird & Susan Goldmark: American Scoundrel (Roy Cohn)",
+      "start": "2027-02-01T17:30:00-08:00",
+      "end": null,
+      "venue": "Commonwealth Club World Affairs, 110 The Embarcadero (Taube Family Auditorium)",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": {
+        "min": 22,
+        "max": 54,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.commonwealthclub.org/events/2027-02-01/kai-bird-and-susan-goldmark-roy-cohns-dark-journey-joe-mccarthy-donald-trump",
+      "source": "Commonwealth Club World Affairs",
+      "description": "The Pulitzer-winning Oppenheimer biographer and his co-author trace Roy Cohn's path from Joe McCarthy's side to mentoring Donald Trump. $22, or $54 with the book.",
+      "image": ""
+    },
+    {
+      "id": "cur-704124e556ba720d",
+      "title": "Josh Zoffer: Leapfrog, the U.S. vs. China Innovation Race",
+      "start": "2027-02-02T18:00:00-08:00",
+      "end": null,
+      "venue": "Commonwealth Club World Affairs, 110 The Embarcadero (Taube Family Auditorium)",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": {
+        "min": 25,
+        "max": 55,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-china",
+      "source": "Commonwealth Club World Affairs",
+      "description": "Investor Josh Zoffer on his book about what the U.S. needs to do to stay ahead of China in technology. $25, or $55 with the book.",
       "image": ""
     }
   ]
