@@ -1,6 +1,6 @@
 {
-  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-11 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-11",
+  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-12 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
+  "lastVerified": "2026-12-12",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -338,40 +338,6 @@
       "image": ""
     },
     {
-      "id": "cur-faa2d974dcab8f",
-      "title": "SF Symphony: How the Grinch Stole Christmas in Concert",
-      "start": "2026-12-10T19:30:00-08:00",
-      "end": "2026-12-11T21:30:00-08:00",
-      "venue": "Davies Symphony Hall, 201 Van Ness Ave",
-      "city": "San Francisco",
-      "category": "Family",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Grinch",
-      "source": "San Francisco Symphony",
-      "description": "Ron Howard's Grinch film on the big screen with the Symphony playing James Horner's score live. Dec 10 and 11 at 7:30 p.m.; under-18 tickets half off.",
-      "image": ""
-    },
-    {
-      "id": "cur-aeb0ce08327558",
-      "title": "Mads Tolling's Cool Yule: A Nordic Holiday Celebration",
-      "start": "2026-12-11",
-      "end": null,
-      "venue": "Firehouse Arts Center",
-      "city": "Pleasanton",
-      "category": "Music",
-      "price": {
-        "min": 28,
-        "max": 38,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.firehousearts.org/performances/",
-      "source": "Firehouse Arts Center",
-      "description": "Two-time Grammy winner Mads Tolling shares Nordic Christmas traditions with American jazz. Check the event page for showtime.",
-      "image": ""
-    },
-    {
       "id": "cur-be6f16db63daaf",
       "title": "Donuts with Santa",
       "start": "2026-12-11",
@@ -402,36 +368,6 @@
       "image": ""
     },
     {
-      "id": "cur-e30ba406b71edc",
-      "title": "Fillmore After Dark Holiday Night Market",
-      "start": "2026-12-11T16:00:00-08:00",
-      "end": "2026-12-11T21:00:00-08:00",
-      "venue": "Fillmore St at O'Farrell St",
-      "city": "San Francisco",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://livablecity.org/fillmore-holiday-night-market/",
-      "source": "Livable City",
-      "description": "Holiday night market (5-9 p.m.) with food, drinks and local vendors, plus a business-crawl bingo (4-7 p.m.) with prizes and holiday deals at Fillmore Street shops.",
-      "image": ""
-    },
-    {
-      "id": "cur-333d3de9b92180",
-      "title": "Sensory Santa",
-      "start": "2026-12-11T16:30:00-08:00",
-      "end": "2026-12-11T17:45:00-08:00",
-      "venue": "Robert Livermore Community Center, 4444 East Ave",
-      "city": "Livermore",
-      "category": "Family",
-      "price": "$14",
-      "isFree": false,
-      "url": "https://www.larpd.org/2026-12-11-sensory-santa",
-      "source": "LARPD",
-      "description": "A calmer Santa visit for kids with autism and other disabilities: softer lights, less noise, treats, games, letters to Santa and photos. Pre-registration required.",
-      "image": ""
-    },
-    {
       "id": "cur-3a7bd291af5ebe",
       "title": "Christian Sands Trio: Holiday Concert",
       "start": "2026-12-11T19:00:00-08:00",
@@ -448,21 +384,6 @@
       "url": "https://www.sfjazz.org/tickets/productions/26-27/christian-sands-trio/",
       "source": "SFJAZZ",
       "description": "Pianist Christian Sands and his trio play their takes on holiday classics. Sets at 7 and 8:30 p.m. on Dec 11 and 12; general admission, pay-what-you-wish ticketing.",
-      "image": ""
-    },
-    {
-      "id": "cur-fedac53856d2d9",
-      "title": "Burning Down the House: The Bay Area's Talking Heads Tribute",
-      "start": "2026-12-11T19:30:00-08:00",
-      "end": null,
-      "venue": "Almost Famous Wine Company",
-      "city": "Livermore",
-      "category": "Music",
-      "price": "$29",
-      "isFree": false,
-      "url": "https://www.lvwine.org/events/2026/12/December.html",
-      "source": "Livermore Valley Wine Community",
-      "description": "Six-piece Talking Heads tribute band and dance party.",
       "image": ""
     },
     {
@@ -2068,21 +1989,6 @@
       "image": ""
     },
     {
-      "id": "cur-d1efa543679ea0",
-      "title": "Letters to Santa at Dublin City Hall",
-      "start": "2026-11-23T00:00:00-08:00",
-      "end": "2026-12-11T23:59:00-08:00",
-      "venue": "Dublin City Hall, 100 Civic Plaza",
-      "city": "Dublin",
-      "category": "Family",
-      "price": null,
-      "isFree": true,
-      "url": "https://www.dublin.ca.gov/289/Holiday-Events",
-      "source": "City of Dublin",
-      "description": "Drop a letter in Santa's Mailbox inside City Hall with your name, wish list and home address, and Santa will send a reply. Letters dropped off after Dec 11 aren't guaranteed a response.",
-      "image": ""
-    },
-    {
       "id": "cur-8e5aa9d0e0605c",
       "title": "Matteo Lane: We Gotta Catch Up!",
       "start": "2026-12-11T20:00:00-08:00",
@@ -2207,25 +2113,6 @@
       "image": ""
     },
     {
-      "id": "cur-0aa9b3703e154c",
-      "title": "Kenny Garrett",
-      "start": "2026-12-11T19:30:00-08:00",
-      "end": "2026-12-11T21:30:00-08:00",
-      "venue": "SFJAZZ Center, Miner Auditorium, 201 Franklin St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 50,
-        "max": 110,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/kenny-garrett/",
-      "source": "SFJAZZ",
-      "description": "The 2023 NEA Jazz Master and Miles Davis alumnus brings his latest band to SFJAZZ for a 7:30 p.m. show, also livestreamed.",
-      "image": ""
-    },
-    {
       "id": "cur-5445a73a95b0c4",
       "title": "Chris Botti",
       "start": "2027-01-07T19:30:00-08:00",
@@ -2321,25 +2208,6 @@
       "url": "https://www.lvwine.org/events/2026/12/December.html",
       "source": "Livermore Valley Wine Community",
       "description": "An apres-ski party inspired by an '80s holiday in the French Alps, with a welcome glass of sparkling wine and light bites. '70s and '80s ski attire encouraged. $65-$75.",
-      "image": ""
-    },
-    {
-      "id": "cur-0f6ed66f6c0949",
-      "title": "Angel Blue and Bryan Wagorn",
-      "start": "2026-12-11T19:30:00-08:00",
-      "end": null,
-      "venue": "Herbst Theatre, 401 Van Ness Ave",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 65,
-        "max": 85,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://sfperformances.org/performances/2627/angel-blue.html",
-      "source": "San Francisco Performances",
-      "description": "Two-time Grammy-winning soprano Angel Blue makes her San Francisco Performances debut with Met Opera pianist Bryan Wagorn, singing Purcell, Handel, Mozart, Strauss's Four Last Songs, Barber, Gershwin and spirituals. $65-$85.",
       "image": ""
     },
     {
@@ -2539,21 +2407,6 @@
       "url": "https://sfsketchfest2027.sched.com/event/2daOt",
       "source": "SF Sketchfest",
       "description": "A South Asian stand-up showcase during Sketchfest with Abhay Nadkarni and Samson Koletkar, plus guests Jay Badlani, Vik Pandya and Priya Puram.",
-      "image": ""
-    },
-    {
-      "id": "cur-7c647749fcf1e1",
-      "title": "Lighted Boat Parade",
-      "start": "2026-12-11",
-      "end": null,
-      "venue": "San Francisco waterfront (Pier 39 to St. Francis Yacht Club)",
-      "city": "San Francisco",
-      "category": "Community",
-      "price": null,
-      "isFree": true,
-      "url": "https://www.stfyc.com/default.aspx?ID=3872379&chgs=&p=.NETEventView&qfilter=&ssid=33&title=&type=0",
-      "source": "St. Francis Yacht Club",
-      "description": "Boats strung with holiday lights cruise the city's northern waterfront in the St. Francis Yacht Club's annual parade, and you can watch for free from the shore.",
       "image": ""
     },
     {
@@ -3448,21 +3301,6 @@
       "id": "cur-ccb1b637fb849d"
     },
     {
-      "id": "cur-52201cad2bf2ee",
-      "title": "TEAM Theatre Improv: Holiday Tale",
-      "start": "2026-12-11T20:00:00-08:00",
-      "end": null,
-      "venue": "Front Row Theater, 17011 Bollinger Canyon Rd",
-      "city": "San Ramon",
-      "category": "Comedy",
-      "price": "$20",
-      "isFree": false,
-      "url": "https://tickets.sanramon.ca.gov/eventperformances.asp?evt=263",
-      "source": "San Ramon Performing Arts",
-      "description": "TEAM Theatre's improvisers turn audience suggestions into a made-up-on-the-spot holiday story in the style of a greeting-card-channel movie. Best for ages 12 and up. General admission.",
-      "image": ""
-    },
-    {
       "id": "cur-a80d65ae121f3d",
       "title": "Sing You a Merry Christmas",
       "start": "2026-12-12T11:00:00-08:00",
@@ -3550,21 +3388,6 @@
       "url": "https://www.sfsymphony.org/getmedia/3f811780-58d1-4a0c-879f-2539bc3fbd66/2026-27-Season-Calendar-updated-10-16-26.pdf",
       "source": "San Francisco Symphony",
       "description": "Marin Alsop conducts the West Coast premiere of John Adams's The Rock You Stand On, Barber's Violin Concerto with Nemanja Radulovi\u0107, and Shostakovich's Fifth Symphony. The program repeats Jan 24 at 2 p.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-7ed54c25210f33",
-      "title": "Valley Concert Chorale: Under the Evergreens (Livermore)",
-      "start": "2026-12-11T19:30:00-08:00",
-      "end": "2026-12-11T21:30:00-08:00",
-      "venue": "Asbury United Methodist Church, 4743 East Ave",
-      "city": "Livermore",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://valleyconcertchorale.org/public-events",
-      "source": "Valley Concert Chorale",
-      "description": "Holiday concert of carols celebrating Christmas, winter and December, with music by Rutter, Britten (Ceremony of Carols), Tavener, Chilcott and traditional favorites. Repeats Dec 12 in Pleasanton.",
       "image": ""
     },
     {
@@ -3990,21 +3813,6 @@
       "url": "https://www.broadwayplaza.com/Events/Details/574231",
       "source": "Broadway Plaza",
       "description": "Bring the dog (or cat) for a holiday photo with Santa on Monday evenings, 4-7 p.m.: Nov 30, Dec 7 and Dec 14. No exotic pets.",
-      "image": ""
-    },
-    {
-      "id": "cur-136defdbd8d405",
-      "title": "Santa's Mailbox in Danville",
-      "start": "2026-11-30",
-      "end": "2026-12-11",
-      "venue": "Danville Community Center, 420 Front St, and Danville Library",
-      "city": "Danville",
-      "category": "Family",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://www.danville.ca.gov/1068/Holidays-in-Danville",
-      "source": "Town of Danville",
-      "description": "Kids can drop a letter to Santa at the Danville Community Center or Danville Library during business hours; include a return address and Santa will reply by Dec 24.",
       "image": ""
     },
     {
@@ -4647,21 +4455,6 @@
       "image": ""
     },
     {
-      "id": "cur-09d33f38726551",
-      "title": "Meyhouse Jazz: Mechanical Turk",
-      "start": "2026-12-11T17:00:00-08:00",
-      "end": "2026-12-11T22:00:00-08:00",
-      "venue": "Meyhouse, City Center Bishop Ranch, 6000 Bollinger Canyon Rd",
-      "city": "San Ramon",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.citycenterbishopranch.com/events/meyhouse-jazz-mads-tolling-bruce-forman/",
-      "source": "City Center Bishop Ranch",
-      "description": "Bay Area band Mechanical Turk plays acoustic arrangements of Turkish pop and rock hits by MFO, Ajda Pekkan, Mor ve Otesi and Pinhani, with vocals, guitars, flute, bass and drums. Seatings at 5 and 8 p.m.",
-      "image": ""
-    },
-    {
       "id": "cur-f29f6562c5d111",
       "title": "Talk + Book Signing with Patrick Bringley",
       "start": "2027-01-09T13:00:00-08:00",
@@ -5270,21 +5063,6 @@
       "image": ""
     },
     {
-      "id": "cur-893ee9a1588f91",
-      "title": "Trippie Redd: The NDA Tour",
-      "start": "2026-12-11T20:00:00-08:00",
-      "end": "2026-12-11T23:30:00-08:00",
-      "venue": "The Warfield, 982 Market St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.thewarfieldtheatre.com/events/detail/1619471",
-      "source": "The Warfield",
-      "description": "The Ohio rapper and singer brings The NDA Tour to the Warfield, with TopOppGen, K Suave, BalloutDaDon, Gigi Holland and Goldie.",
-      "image": ""
-    },
-    {
       "id": "cur-0a6a98729a271b",
       "title": "XLOV: US Tour 2026",
       "start": "2026-12-15T19:30:00-08:00",
@@ -5421,21 +5199,6 @@
       "url": "https://sridattasaimandir.org/temple/calendar/upcoming-events/",
       "source": "Sri Datta Sai Temple",
       "description": "Monthly Ganesha observance on Bahula Chaturthi with abhishekam and archana. Check the temple calendar for puja timings.",
-      "image": ""
-    },
-    {
-      "id": "cur-20d1c99702b61a",
-      "title": "An Evening With Lucius: A History Worth Repeating",
-      "start": "2026-12-11T20:00:00-08:00",
-      "end": null,
-      "venue": "The Castro Theatre, 429 Castro St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://thecastro.com/events/lucius-261211",
-      "source": "The Castro Theatre",
-      "description": "Jess Wolfe and Holly Laessig of the Grammy-nominated duo Lucius share songs and stories from their career. All ages.",
       "image": ""
     },
     {
@@ -6765,25 +6528,6 @@
       "image": ""
     },
     {
-      "id": "cur-22af46e70c246f",
-      "title": "Elvin Bishop",
-      "start": "2026-12-11T18:30:00-08:00",
-      "end": null,
-      "venue": "Biscuits and Blues, 401 Mason St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 60,
-        "max": null,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.biscuitsandblues.com/find-a-show/20261211elvinbishop",
-      "source": "Biscuits and Blues",
-      "description": "Rock and Roll Hall of Famer and Butterfield Blues Band founding guitarist Elvin Bishop plays two shows (6:30 and 9 p.m.) in the 100-seat blues club. Tickets from about $60.",
-      "image": ""
-    },
-    {
       "id": "cur-3bf8ab59a8f20a",
       "title": "Gunhild Carling's Holiday Spectacular",
       "start": "2026-12-12T18:30:00-08:00",
@@ -7224,21 +6968,6 @@
       "url": "https://www.thechapelsf.com/music/",
       "source": "The Chapel",
       "description": "An evening with an eight-piece Pink Floyd tribute band. All ages; doors 8 p.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-c57980b433f8d0",
-      "title": "The Bobby Lees with Muttlee",
-      "start": "2026-12-11T21:00:00-08:00",
-      "end": null,
-      "venue": "The Independent, 628 Divisadero St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.theindependentsf.com/tm-event/the-bobby-lees/",
-      "source": "The Independent",
-      "description": "Garage-punk band The Bobby Lees on Divisadero, with Muttlee. All ages; doors 8:30 p.m.",
       "image": ""
     },
     {
@@ -8861,6 +8590,284 @@
       "url": "https://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-china",
       "source": "Commonwealth Club World Affairs",
       "description": "Investor Josh Zoffer on his book about what the U.S. needs to do to stay ahead of China in technology. $25, or $55 with the book.",
+      "image": ""
+    },
+    {
+      "id": "cur-86da48fab89fae",
+      "title": "Yennayer Amazigh New Year Celebration with Zedek Mouloud",
+      "start": "2027-01-16T18:00:00-08:00",
+      "end": "2027-01-16T21:00:00-08:00",
+      "venue": "Lesher Center for the Arts, 1601 Civic Dr",
+      "city": "Walnut Creek",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.lesherartscenter.org/events/music",
+      "source": "Lesher Center for the Arts",
+      "description": "An evening of music and dance for Yennayer, the Amazigh (Berber) New Year, headlined by Kabyle singer-songwriter Zedek Mouloud on his 2027 U.S. tour. 6 to 9 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-f86a50897a3ebd",
+      "title": "Maya Man: StarQuest",
+      "start": "2027-01-21T19:00:00-08:00",
+      "end": "2027-01-21T21:00:00-08:00",
+      "venue": "Gray Area Grand Theater, 2665 Mission St",
+      "city": "San Francisco",
+      "category": "Arts",
+      "price": null,
+      "isFree": false,
+      "url": "https://grayarea.org/event/maya-man-starquest/",
+      "source": "Gray Area",
+      "description": "For SF Art Week, artist Maya Man screens her generative film StarQuest, about American competition dance and the online stage, then gives a 30-minute performance-lecture and talks with editor Adina Glickstein. Doors and screening at 7 p.m., lecture at 8. All ages.",
+      "image": ""
+    },
+    {
+      "id": "cur-d3b7ac8bb172e8",
+      "title": "Negativland + SUE-C: Significantly Less Deceptive",
+      "start": "2027-01-23T19:30:00-08:00",
+      "end": null,
+      "venue": "Gray Area Grand Theater, 2665 Mission St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://grayarea.org/event/negativland-sue-c-significantly-less-deceptive/",
+      "source": "Gray Area",
+      "description": "The veteran sound-collage group Negativland and live-cinema artist SUE-C perform an audiovisual piece about how media and technology shape what we believe. Laetitia Sonami opens. Doors 7 p.m., show 7:30. All ages, standing.",
+      "image": ""
+    },
+    {
+      "id": "cur-bbed9a43cdfa32",
+      "title": "Landing Party: First Encounters with AI",
+      "start": "2027-01-28T19:00:00-08:00",
+      "end": "2027-01-28T21:00:00-08:00",
+      "venue": "Gray Area Grand Theater, 2665 Mission St",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": null,
+      "isFree": false,
+      "url": "https://grayarea.org/event/landing-party-first-encounters-ai/",
+      "source": "Gray Area",
+      "description": "Four writers from the anthology First Encounters with AI, edited by Nina Begu\u0161, each present with an artist who made new work in response to their essay, followed by Q&A and a book signing. Doors 6:30 p.m., program 7 to 9.",
+      "image": ""
+    },
+    {
+      "id": "cur-aa4298d25bd51e",
+      "title": "Monthly Hanuman Chalisa Chanting (108 times) (Jan 16)",
+      "start": "2027-01-16T09:00:00-08:00",
+      "end": "2027-01-16T13:00:00-08:00",
+      "venue": "Sri Datta Sai Temple, 1901 San Ramon Valley Blvd",
+      "city": "San Ramon",
+      "category": "Community",
+      "price": "Free",
+      "isFree": true,
+      "url": "https://sridattasaimandir.org/temple/calendar/upcoming-events/",
+      "source": "Sri Datta Sai Temple",
+      "description": "Held on the third Saturday of each month: devotees chant the Hanuman Chalisa 108 times together. Starts at 9 a.m. and runs about four hours.",
+      "image": ""
+    },
+    {
+      "id": "cur-af34280af34efc",
+      "title": "San Ramon Historic Foundation Annual Crab Feed",
+      "start": "2027-01-23T18:00:00-08:00",
+      "end": "2027-01-23T22:00:00-08:00",
+      "venue": "San Ramon Community Center, 12501 Alcosta Blvd",
+      "city": "San Ramon",
+      "category": "Food & Drink",
+      "price": {
+        "min": 95,
+        "max": 95,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://srhf.org/index.php/2027-crab-feed/",
+      "source": "San Ramon Historic Foundation",
+      "description": "The historic foundation's yearly crab feed fundraiser, supporting Forest Home Farms and the Glass House Museum. $95 per person; you can list the guests you want to sit with when you book.",
+      "image": ""
+    },
+    {
+      "id": "cur-ec5c06c385b4bd",
+      "title": "Sound Bath: Reset for the New Year",
+      "start": "2027-01-16T15:00:00-08:00",
+      "end": "2027-01-16T16:00:00-08:00",
+      "venue": "Dublin Library, Virginia Bennett Room, 200 Civic Plaza",
+      "city": "Dublin",
+      "category": "Community",
+      "price": "Free",
+      "isFree": true,
+      "url": "https://dublin.ca.gov/m/calendar/event/detail/8060",
+      "source": "City of Dublin",
+      "description": "A relaxing hour of crystal and Tibetan singing bowls to start the year. Chairs are provided, or bring your own mat to lie down. Free, for adults.",
+      "image": ""
+    },
+    {
+      "id": "cur-0155ed908204dc",
+      "title": "Lunar New Year Calligraphy Workshop",
+      "start": "2027-01-14T14:00:00-08:00",
+      "end": "2027-01-14T15:00:00-08:00",
+      "venue": "Dublin Library, Virginia Bennett Room, 200 Civic Plaza",
+      "city": "Dublin",
+      "category": "Arts",
+      "price": "Free",
+      "isFree": true,
+      "url": "https://dublin.ca.gov/m/calendar/event/detail/8061",
+      "source": "City of Dublin",
+      "description": "Artist Jojo Liu teaches the basics of Chinese brush calligraphy, including stroke order and lucky New Year phrases, for the Year of the Fire Goat. Materials provided. Ages 15 and up, free, first 22 people.",
+      "image": ""
+    },
+    {
+      "id": "cur-b0c8972111891a",
+      "title": "NCTC: A Kidman Carol",
+      "start": "2026-12-05",
+      "end": "2027-01-10",
+      "venue": "New Conservatory Theatre Center, 25 Van Ness Ave",
+      "city": "San Francisco",
+      "category": "Arts & Theatre",
+      "price": null,
+      "isFree": false,
+      "url": "https://nctcsf.org/event/a-kidman-carol/",
+      "source": "New Conservatory Theatre Center",
+      "description": "Kevin Zak's campy farce: Cate Blanchett is in no mood for awards season until three Nicole Kidmans come to visit. 90 minutes, no intermission; strobe lights are used. Pay-what-you-choose ticket tiers.",
+      "image": ""
+    },
+    {
+      "id": "cur-77f2952590c51e",
+      "title": "Lorraine Hansberry Theatre: Soulful Christmas",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "venue": "Fort Mason Center for Arts & Culture, Southside Theater, 2 Marina Blvd",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://magictheatre.org/calendar/a-rashomon-j2a8z",
+      "source": "Magic Theatre",
+      "description": "The 12th year of Lorraine Hansberry Theatre's holiday concert, led by Dr. Yvonne Cobbs, with Christmas songs done as standards, R&B and gospel. Directed by Margo Hall.",
+      "image": ""
+    },
+    {
+      "id": "cur-2d2b94cfd9d80a",
+      "title": "Pollinated: A Salon Series at Magic Theatre",
+      "start": "2027-01-27T19:00:00-08:00",
+      "end": "2027-01-27T21:30:00-08:00",
+      "venue": "Magic Theatre, Fort Mason Center, 2 Marina Blvd",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": null,
+      "isFree": false,
+      "url": "https://magictheatre.org/calendar/pollinated",
+      "source": "Magic Theatre",
+      "description": "A new monthly salon on the fourth Wednesday, where artists, scientists, writers, activists and others talk outside their usual fields. 7 to 9:30 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-924fdcfeec4ea7",
+      "title": "Gift Lab at SFMOMA",
+      "start": "2026-12-17T17:00:00-08:00",
+      "end": "2026-12-17T20:00:00-08:00",
+      "venue": "SFMOMA, 151 Third St (Floors 1 and 2)",
+      "city": "San Francisco",
+      "category": "Arts",
+      "price": "Free",
+      "isFree": true,
+      "url": "https://www.sfmoma.org/event/gift-lab-2026/",
+      "source": "SFMOMA",
+      "description": "Drop-in workshops with Bay Area artists for making handmade gifts, from embroidered journals to resin charms and prints. Free, no museum ticket needed; first come, first served while supplies last.",
+      "image": ""
+    },
+    {
+      "id": "cur-ad16951a9f64a3",
+      "title": "Krazy Kites with SCRAP at SFMOMA",
+      "start": "2026-12-13T11:00:00-08:00",
+      "end": "2026-12-13T14:00:00-08:00",
+      "venue": "SFMOMA, 151 Third St (Floor 1, Roberts Family Gallery)",
+      "city": "San Francisco",
+      "category": "Family",
+      "price": "Free",
+      "isFree": true,
+      "url": "https://www.sfmoma.org/event/krazy-kites-with-scrap-12-13/",
+      "source": "SFMOMA",
+      "description": "A drop-in family workshop where SCRAP supplies reused materials to build the wackiest kite you can imagine. Free, no museum ticket needed.",
+      "image": ""
+    },
+    {
+      "id": "cur-0254a20ad0d4f1",
+      "title": "SFMOMA Family Studio: Let's Build! (Dec 20)",
+      "start": "2026-12-20T10:00:00-08:00",
+      "end": "2026-12-20T13:00:00-08:00",
+      "venue": "SFMOMA, 151 Third St (Floor 2, Koret Education Center)",
+      "city": "San Francisco",
+      "category": "Family",
+      "price": "Free",
+      "isFree": true,
+      "url": "https://www.sfmoma.org/event/family-studio-lets-build/",
+      "source": "SFMOMA",
+      "description": "Kids build a tiny dream house from SCRAP materials, inspired by the Building Outlaws show. Also a book raffle and blocks to play with. Free, no museum ticket needed.",
+      "image": ""
+    },
+    {
+      "id": "cur-439ad46fc97139",
+      "title": "SFMOMA Family Studio: Let's Build! (Jan 10)",
+      "start": "2027-01-10T11:00:00-08:00",
+      "end": "2027-01-10T14:00:00-08:00",
+      "venue": "SFMOMA, 151 Third St (Floor 2, Koret Education Center)",
+      "city": "San Francisco",
+      "category": "Family",
+      "price": "Free",
+      "isFree": true,
+      "url": "https://www.sfmoma.org/event/family-studio-lets-build-1-10/",
+      "source": "SFMOMA",
+      "description": "Another round of drop-in mini-house building with SCRAP, inspired by the Building Outlaws show, with a book raffle and blocks. Free, no museum ticket needed.",
+      "image": ""
+    },
+    {
+      "id": "cur-b3a7e9ba886782",
+      "title": "Co-Lab Activation: Tape Mural at SFMOMA",
+      "start": "2027-01-03T11:00:00-08:00",
+      "end": "2027-01-03T14:00:00-08:00",
+      "venue": "SFMOMA, 151 Third St (Floor 5, Co-Lab)",
+      "city": "San Francisco",
+      "category": "Family",
+      "price": "Included with museum admission",
+      "isFree": false,
+      "url": "https://www.sfmoma.org/event/co-lab-activation-tape-mural/",
+      "source": "SFMOMA",
+      "description": "Help make a giant colored-tape mural inspired by Sol LeWitt and Ellsworth Kelly. It comes down at the end of the day, so snap a photo. Free with museum admission.",
+      "image": ""
+    },
+    {
+      "id": "cur-9b671f20c82fdd",
+      "title": "New Year Reset at SFMOMA: Drawing, Meditation & Book Swap",
+      "start": "2027-01-07T17:00:00-08:00",
+      "end": "2027-01-07T20:00:00-08:00",
+      "venue": "SFMOMA, 151 Third St",
+      "city": "San Francisco",
+      "category": "Arts",
+      "price": "Included with museum admission",
+      "isFree": false,
+      "url": "https://www.sfmoma.org/event/new-year-reset-gallery-drawing-meditation-awe-walk-book-swap/",
+      "source": "SFMOMA",
+      "description": "A Thursday night of drawing in the galleries, a guided meditation, an awe walk and a book swap with SF Public Library, inspired by the RM x SFMOMA show. Free with museum admission.",
+      "image": ""
+    },
+    {
+      "id": "cur-9b817209a7ced6",
+      "title": "Between Two Worlds: Photography's Unfixed Future (half-day salon)",
+      "start": "2027-01-30T13:00:00-08:00",
+      "end": "2027-01-30T18:00:00-08:00",
+      "venue": "SFMOMA, 151 Third St (Phyllis Wattis Theater)",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": {
+        "min": 20,
+        "max": 25,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.sfmoma.org/event/between-two-worlds-photographys-unfixed-future-a-half-day-salon/",
+      "source": "SFMOMA",
+      "description": "Three linked panels with photographers from across the U.S. on where photography goes when images no longer have to be evidence. Presented with California College of the Arts. $25, or $20 for members and students.",
       "image": ""
     }
   ]
