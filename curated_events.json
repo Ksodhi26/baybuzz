@@ -1,6 +1,6 @@
 {
-  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-14 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-14",
+  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-15 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
+  "lastVerified": "2026-12-15",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -365,36 +365,6 @@
       "url": "https://www.livermoretemple.org/",
       "source": "Shiva-Vishnu Temple (HCCC)",
       "description": "Afternoon-to-evening Maha Padi Puja for Lord Ayyappa, honoring the 18 sacred steps decorated with flowers and lamps. The highlight of the temple's Mandala season, at the Livermore Shiva-Vishnu Temple.",
-      "image": ""
-    },
-    {
-      "id": "cur-0c27146cc9c4bc",
-      "title": "Banff Mountain Film Festival World Tour",
-      "start": "2026-12-14T18:00:00-08:00",
-      "end": null,
-      "venue": "Palace of Fine Arts Theatre, 3301 Lyon St",
-      "city": "San Francisco",
-      "category": "Film",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.palaceoffinearts.org/event/banff-mountain-film-festival-world-tour/",
-      "source": "Palace of Fine Arts Theatre",
-      "description": "An evening of outdoor adventure films from the Banff festival's world tour: climbing, skiing and big landscapes. Doors 5 p.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-c750924922c526",
-      "title": "Home for the Holidays: A Tribute to Peabo Bryson",
-      "start": "2026-12-14T19:30:00-08:00",
-      "end": null,
-      "venue": "Davies Symphony Hall, 201 Van Ness Ave",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Home-for-the-Holidays",
-      "source": "San Francisco Symphony",
-      "description": "All-4-One, Sheena Easton, Ruben Studdard and Lindsey Webster sing Peabo Bryson's hits and holiday classics. Rescheduled from Dec 9; existing tickets are honored.",
       "image": ""
     },
     {
@@ -3035,21 +3005,6 @@
       "image": ""
     },
     {
-      "id": "cur-ddd50e43df4d63",
-      "title": "Pet Night with Santa at Broadway Plaza",
-      "start": "2026-11-30T16:00:00-08:00",
-      "end": "2026-12-14T19:00:00-08:00",
-      "venue": "Santa's Workshop near True Food Kitchen, Broadway Plaza",
-      "city": "Walnut Creek",
-      "category": "Family",
-      "price": "Regular Santa photo prices",
-      "isFree": false,
-      "url": "https://www.broadwayplaza.com/Events/Details/574231",
-      "source": "Broadway Plaza",
-      "description": "Bring the dog (or cat) for a holiday photo with Santa on Monday evenings, 4-7 p.m.: Nov 30, Dec 7 and Dec 14. No exotic pets.",
-      "image": ""
-    },
-    {
       "id": "cur-cae69173b739f7",
       "title": "Toasty Tuesdays at Walnut Creek on Ice",
       "start": "2026-12-01",
@@ -4166,25 +4121,6 @@
       "url": "https://www.unrivaled.basketball/news/unrivaled-to-play-first-ever-games-in-san-francisco-during-season-three-opening-weekend-35x1jcjq37qx",
       "source": "Unrivaled",
       "description": "Unrivaled, the 3-on-3 league of WNBA stars, plays its first-ever San Francisco games: a back-to-back doubleheader during opening week of season three.",
-      "image": ""
-    },
-    {
-      "id": "cur-1669247c82392e",
-      "title": "Winter Wellness: Yoga, Evening Stroll & Tea Ceremony",
-      "start": "2026-12-14T18:00:00-08:00",
-      "end": "2026-12-14T20:00:00-08:00",
-      "venue": "The Ruth Bancroft Garden & Nursery, 1552 Bancroft Rd",
-      "city": "Walnut Creek",
-      "category": "Community",
-      "price": {
-        "min": 45,
-        "max": 55,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.ruthbancroftgarden.org/event/winter-wellness-yoga-evening-stroll-tea-ceremony/",
-      "source": "The Ruth Bancroft Garden & Nursery",
-      "description": "An hour of beginner-friendly yoga, then a walk through the Garden of D'Lights light show and a calming tea ceremony. Gates open 5:30 p.m.",
       "image": ""
     },
     {
@@ -5874,21 +5810,6 @@
       "image": ""
     },
     {
-      "id": "cur-280eb3fd4d531c",
-      "title": "Willi Carlisle: The Universal Bubba Tour",
-      "start": "2026-12-14T20:00:00-08:00",
-      "end": null,
-      "venue": "The Independent, 628 Divisadero St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.theindependentsf.com/tm-event/willi-carlisle-2/",
-      "source": "The Independent",
-      "description": "Ozark folk singer and storyteller Willi Carlisle, with Amelia Day. All ages; doors 7:30 p.m.",
-      "image": ""
-    },
-    {
       "id": "cur-c43a1f8e8d1b9b",
       "title": "The Emo Night Tour",
       "start": "2026-12-19T21:00:00-08:00",
@@ -6757,21 +6678,6 @@
       "url": "https://www.bedfordgallery.org/",
       "source": "Bedford Gallery",
       "description": "Evening gallery talk with curator Ann Trinca and photographers Ari Salomon and Shigeru Yoshida about the new exhibition Shifting Worlds: A Photography Exchange.",
-      "image": ""
-    },
-    {
-      "id": "cur-e708638832e9d7",
-      "title": "Subrahmanya Swamy Kalyanam at Sri Datta Sai Temple",
-      "start": "2026-12-14T19:00:00-08:00",
-      "end": null,
-      "venue": "Sri Datta Sai Temple, 1901 San Ramon Valley Blvd",
-      "city": "San Ramon",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://sridattasaimandir.org/temple/calendar/upcoming-events/",
-      "source": "Sri Datta Sai Temple",
-      "description": "Celestial wedding ceremony of Lord Subrahmanya (Murugan) performed on Subrahmanya Shashti.",
       "image": ""
     },
     {
@@ -8152,6 +8058,164 @@
       "url": "https://tommyts-com.seatengine.com/shows/393133",
       "source": "Tommy T's Pleasanton",
       "description": "MADtv original cast member and American Gods actor Orlando Jones does stand-up mixing stories and cultural commentary: Fri 7:30 & 9:45pm, Sat 7 & 9:45pm. Two-item minimum.",
+      "image": ""
+    },
+    {
+      "id": "cur-55d1ca522f1bf929",
+      "title": "Winter Wonderland Indoor Ice Skating at Thrive City",
+      "start": "2026-12-12T12:00:00-08:00",
+      "end": "2026-12-30T19:00:00-08:00",
+      "venue": "Thrive City, 7 Warriors Way, Suite 100 (at Terry A. Francois Blvd)",
+      "city": "San Francisco",
+      "category": "Family",
+      "price": null,
+      "isFree": true,
+      "url": "https://chasecenter.com/news/thrive-city-announces-2026-winter-wonderland-holiday-programming/",
+      "source": "Chase Center / Thrive City",
+      "description": "A free, decorated indoor synthetic-ice rink beside Chase Center, open on select days through Dec 30 from noon to 7 p.m., rain or shine. Sessions run 20-30 minutes, first come, first served, with a free Eventbrite RSVP. Skate rentals are offered for a suggested $5 donation to the Golden State Community Foundation.",
+      "image": ""
+    },
+    {
+      "id": "cur-f78d2685f34b2114",
+      "title": "Noon Year's Eve Celebration at Thrive City",
+      "start": "2026-12-31T09:30:00-08:00",
+      "end": "2026-12-31T12:30:00-08:00",
+      "venue": "Thrive City at Chase Center",
+      "city": "San Francisco",
+      "category": "Family",
+      "price": null,
+      "isFree": true,
+      "url": "https://chasecenter.com/events/winter-wonderland-noon-years-eve-celebration-20261231/",
+      "source": "Chase Center / Thrive City",
+      "description": "A morning New Year's party for kids on the Thrive City plaza: a Rock & Roll Playhouse family concert, arts and crafts, party favors, and a midday countdown with an apple-cider toast at 12 p.m. Free; RSVP encouraged.",
+      "image": ""
+    },
+    {
+      "id": "cur-94e7eaa9fb7b8111",
+      "title": "Michael Shellenberger and Alex Gutentag: The Left's War on Reality",
+      "start": "2027-01-07T17:30:00-08:00",
+      "end": "2027-01-07T18:30:00-08:00",
+      "venue": "Commonwealth Club World Affairs, 110 The Embarcadero",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": {
+        "min": 10,
+        "max": 45,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.commonwealthclub.org/events/2027-01-07/michael-shellenberger-and-alex-gutentag-lefts-war-reality-0",
+      "source": "Commonwealth Club World Affairs",
+      "description": "The two authors, who describe themselves as former progressives, talk about their new book, which critiques progressive policy. Doors and check-in 4:45 p.m., program 5:30 p.m., then a book signing and wine reception. $25 in person, $10 livestream, $45 with the book.",
+      "image": ""
+    },
+    {
+      "id": "cur-1e0c9e1759806c9d",
+      "title": "Robert Alter: The Language of Fiction, the Craft of Writing and the Pleasures of Reading",
+      "start": "2027-01-19T17:30:00-08:00",
+      "end": "2027-01-19T18:30:00-08:00",
+      "venue": "Commonwealth Club World Affairs, 110 The Embarcadero",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": {
+        "min": 22,
+        "max": 44,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.commonwealthclub.org/events/2027-01-19/robert-alter-language-fiction-craft-writing-and-pleasures-reading",
+      "source": "Commonwealth Club World Affairs",
+      "description": "A literary critic shows how novelists from Austen and Melville to Joyce, Woolf and Hurston use word choice, metaphor, rhythm and perspective. In person only. Program 5:30 p.m., book signing 6:30 p.m. $22, or $44 with the book.",
+      "image": ""
+    },
+    {
+      "id": "cur-037b2b9944a7ce61",
+      "title": "The Red Room Orchestra: Music From the Works of David Lynch",
+      "start": "2027-01-30T21:00:00-08:00",
+      "end": null,
+      "venue": "Great American Music Hall, 859 O'Farrell St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://gamh.com/calendar/",
+      "source": "Great American Music Hall",
+      "description": "A live ensemble plays music from David Lynch's films and Twin Peaks at the Great American Music Hall. Doors 8 p.m., show 9 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-63bbe8fb34c29bda",
+      "title": "Porchlight: A Storytelling Series",
+      "start": "2027-01-31T19:00:00-08:00",
+      "end": null,
+      "venue": "Great American Music Hall, 859 O'Farrell St",
+      "city": "San Francisco",
+      "category": "Arts & Theatre",
+      "price": null,
+      "isFree": false,
+      "url": "https://gamh.com/calendar/",
+      "source": "Great American Music Hall",
+      "description": "San Francisco's long-running live storytelling show, where guests tell true personal stories on a theme, at the Great American Music Hall. Doors 6 p.m., show 7 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-4d94ed737382c831",
+      "title": "The Edwardian Ball",
+      "start": "2027-02-05T20:00:00-08:00",
+      "end": "2027-02-06T23:59:00-08:00",
+      "venue": "Great American Music Hall, 859 O'Farrell St",
+      "city": "San Francisco",
+      "category": "Arts & Theatre",
+      "price": null,
+      "isFree": false,
+      "url": "https://gamh.com/calendar/",
+      "source": "Great American Music Hall",
+      "description": "San Francisco's annual costumed ball inspired by Edward Gorey, with music, performance and Edwardian-era dress, over two nights (Fri Feb 5 and Sat Feb 6) at 8 p.m. Saturday is sold out.",
+      "image": ""
+    },
+    {
+      "id": "cur-845f8173cb4a1137",
+      "title": "Wolves in the Throne Room with Stygian Bough and Spirit Possession",
+      "start": "2027-02-07T20:00:00-08:00",
+      "end": null,
+      "venue": "Great American Music Hall, 859 O'Farrell St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://gamh.com/calendar/",
+      "source": "Great American Music Hall",
+      "description": "The Pacific Northwest atmospheric black-metal band headlines the Great American Music Hall, with Stygian Bough and Spirit Possession. Doors 7 p.m., show 8 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-14cb7428ccfea779",
+      "title": "NightLife: Mix & Mingle (21+)",
+      "start": "2027-02-11T18:00:00-08:00",
+      "end": "2027-02-11T22:00:00-08:00",
+      "venue": "California Academy of Sciences, 55 Music Concourse Dr (Golden Gate Park)",
+      "city": "San Francisco",
+      "category": "Nightlife",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.calacademy.org/nightlife/nightlife-mix-mingle",
+      "source": "California Academy of Sciences",
+      "description": "The Academy's Valentine's-week adults night celebrates love in all its forms, from friend dates to first dates, with music and the museum open late. Ages 21+ with photo ID. Planetarium passes are $7 extra.",
+      "image": ""
+    },
+    {
+      "id": "cur-f9dc046afeb40139",
+      "title": "Jonathan Richman featuring Tommy Larkins",
+      "start": "2027-02-13T20:00:00-08:00",
+      "end": "2027-02-14T23:59:00-08:00",
+      "venue": "Great American Music Hall, 859 O'Farrell St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://gamh.com/calendar/",
+      "source": "Great American Music Hall",
+      "description": "The Modern Lovers founder and his longtime drummer Tommy Larkins play two nights (Feb 13 and 14) at the Great American Music Hall. A two-day pass is available. Doors 7 p.m., show 8 p.m.",
       "image": ""
     }
   ]
