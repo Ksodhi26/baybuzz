@@ -193,6 +193,36 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://thebaybuzz.com/events/palo-alto/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thebaybuzz.com/kid-friendly/palo-alto/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thebaybuzz.com/free-events/palo-alto/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thebaybuzz.com/events/mill-valley/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thebaybuzz.com/kid-friendly/mill-valley/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://thebaybuzz.com/events/millbrae/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
@@ -206,18 +236,6 @@
   </url>
   <url>
     <loc>https://thebaybuzz.com/free-events/millbrae/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/events/mill-valley/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/kid-friendly/mill-valley/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -259,19 +277,19 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thebaybuzz.com/events/palo-alto/</loc>
+    <loc>https://thebaybuzz.com/events/los-altos/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thebaybuzz.com/kid-friendly/palo-alto/</loc>
+    <loc>https://thebaybuzz.com/kid-friendly/los-altos/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thebaybuzz.com/free-events/palo-alto/</loc>
+    <loc>https://thebaybuzz.com/free-events/los-altos/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -290,24 +308,6 @@
   </url>
   <url>
     <loc>https://thebaybuzz.com/free-events/morgan-hill/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/events/los-altos/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/kid-friendly/los-altos/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/free-events/los-altos/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -349,6 +349,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://thebaybuzz.com/events/berkeley/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thebaybuzz.com/events/atherton/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
@@ -367,6 +373,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://thebaybuzz.com/events/napa/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thebaybuzz.com/events/milpitas/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
@@ -380,78 +392,6 @@
   </url>
   <url>
     <loc>https://thebaybuzz.com/free-events/milpitas/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/events/east-palo-alto/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/kid-friendly/east-palo-alto/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/free-events/east-palo-alto/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/events/pacifica/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/kid-friendly/pacifica/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/free-events/pacifica/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/events/belmont/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/kid-friendly/belmont/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/free-events/belmont/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/events/cupertino/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/kid-friendly/cupertino/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/free-events/cupertino/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -473,18 +413,6 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/events/napa/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thebaybuzz.com/events/berkeley/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://thebaybuzz.com/advertise</loc>
