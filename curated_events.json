@@ -1,6 +1,6 @@
 {
-  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-15 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-15",
+  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-16 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
+  "lastVerified": "2026-12-16",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -365,36 +365,6 @@
       "url": "https://www.livermoretemple.org/",
       "source": "Shiva-Vishnu Temple (HCCC)",
       "description": "Afternoon-to-evening Maha Padi Puja for Lord Ayyappa, honoring the 18 sacred steps decorated with flowers and lamps. The highlight of the temple's Mandala season, at the Livermore Shiva-Vishnu Temple.",
-      "image": ""
-    },
-    {
-      "id": "cur-8800de47656994e5",
-      "title": "Holiday Brunch",
-      "start": "2026-12-15T10:00:00-08:00",
-      "end": "2026-12-15T12:00:00-08:00",
-      "venue": "115 East Prospect Avenue",
-      "city": "Danville",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.danville.ca.gov/Calendar.aspx?EID=4068",
-      "source": "Town of Danville",
-      "description": "Hot buffet brunch and holiday social at the Danville Senior Center. Registration through the Town.",
-      "image": ""
-    },
-    {
-      "id": "cur-4b3723c781e638",
-      "title": "Holidays with Bernadette Peters and the SF Symphony",
-      "start": "2026-12-15T19:30:00-08:00",
-      "end": null,
-      "venue": "Davies Symphony Hall, 201 Van Ness Ave",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Bernadette-Peters",
-      "source": "San Francisco Symphony",
-      "description": "Broadway star Bernadette Peters joins the Symphony and conductor Tedd Firth for holiday tunes and Broadway favorites.",
       "image": ""
     },
     {
@@ -1478,21 +1448,6 @@
       "image": ""
     },
     {
-      "id": "cur-f4c0c3b3669437",
-      "title": "Sound Bath at the Ruth Bancroft Garden (Dec 15)",
-      "start": "2026-12-15T18:00:00-08:00",
-      "end": "2026-12-15T19:00:00-08:00",
-      "venue": "The Ruth Bancroft Garden & Nursery, 1552 Bancroft Rd",
-      "city": "Walnut Creek",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.ruthbancroftgarden.org/rbg-public-programs/",
-      "source": "The Ruth Bancroft Garden & Nursery",
-      "description": "An hour-long evening sound bath at the dry garden during the holiday season. Register through the garden's events calendar; dates can change.",
-      "image": ""
-    },
-    {
       "id": "cur-e5f4c9fd3707f5",
       "title": "Ali Wong Live",
       "start": "2026-12-18T19:00:00-08:00",
@@ -1535,25 +1490,6 @@
       "url": "https://www.sfmasonic.com/",
       "source": "The Masonic",
       "description": "The R&B group Jodeci marks 35 years of their debut album Forever My Lady with an 8 p.m. show at The Masonic.",
-      "image": ""
-    },
-    {
-      "id": "cur-11e1ad127d01c6",
-      "title": "Stella Cole: Merry Christmas, Darling",
-      "start": "2026-12-15T19:30:00-08:00",
-      "end": "2026-12-15T21:30:00-08:00",
-      "venue": "SFJAZZ Center, Miner Auditorium, 201 Franklin St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 45,
-        "max": 105,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/stella-cole/",
-      "source": "SFJAZZ",
-      "description": "Jazz vocalist Stella Cole makes her Miner Auditorium debut with a holiday program for voice and strings, joined by the Bay Area's Del Sol Quartet.",
       "image": ""
     },
     {
@@ -4019,21 +3955,6 @@
       "image": ""
     },
     {
-      "id": "cur-0a6a98729a271b",
-      "title": "XLOV: US Tour 2026",
-      "start": "2026-12-15T19:30:00-08:00",
-      "end": "2026-12-15T22:00:00-08:00",
-      "venue": "The Warfield, 982 Market St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.thewarfieldtheatre.com/events/detail/1651188",
-      "source": "The Warfield",
-      "description": "The K-pop group XLOV stops in San Francisco on its 2026 US tour.",
-      "image": ""
-    },
-    {
       "id": "cur-658a71d1fa438f",
       "title": "NYE 2027: Deltron 3030 performing \"Deltron 3030\"",
       "start": "2026-12-31T20:30:00-08:00",
@@ -5240,21 +5161,6 @@
       "url": "https://bimbos365club.com/tm-event/vansire/",
       "source": "Bimbo's 365 Club",
       "description": "Minnesota dream-pop duo Vansire, with singer-songwriter Eliza McLamb. Doors 7 p.m., show 8 p.m.; all ages.",
-      "image": ""
-    },
-    {
-      "id": "cur-ef6dd2c36978d3",
-      "title": "Josie Edwards",
-      "start": "2026-12-15T20:00:00-08:00",
-      "end": null,
-      "venue": "Cafe du Nord, 2174 Market St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.cafedunord.com/shows/2026-12-15-josie-edwards",
-      "source": "Cafe du Nord",
-      "description": "Nashville folk-pop singer-songwriter Josie Edwards plays the downstairs club. Doors 7 p.m., show 8 p.m.; all ages.",
       "image": ""
     },
     {
@@ -8216,6 +8122,248 @@
       "url": "https://gamh.com/calendar/",
       "source": "Great American Music Hall",
       "description": "The Modern Lovers founder and his longtime drummer Tommy Larkins play two nights (Feb 13 and 14) at the Great American Music Hall. A two-day pass is available. Doors 7 p.m., show 8 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-5c1686b069e99ef7",
+      "title": "Scott Foster Combo",
+      "start": "2026-12-18T19:30:00-08:00",
+      "end": "2026-12-18T21:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 20,
+        "max": 20,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/scott-foster_2026-12-18/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Guitarist Scott Foster's monthly third-Friday jazz night, this time with saxophonist Larry De La Cruz, drummer Dan Foltz and bassist Dexter Williams. $20 cover.",
+      "image": ""
+    },
+    {
+      "id": "cur-7a704cf6c366502f",
+      "title": "Nick Otis with Li'l Bit Gail Muldrow",
+      "start": "2026-12-19T19:30:00-08:00",
+      "end": "2026-12-19T21:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 10,
+        "max": 20,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/nick-otis_2026-12-19/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Drummer Nick Otis of the Johnny Otis family brings a swinging holiday set of R&B and early rock and roll with singer Li'l Bit Gail Muldrow and bassist Paul Lamb. $20, students $10; BYOB.",
+      "image": ""
+    },
+    {
+      "id": "cur-744fe90a1d9ba3f4",
+      "title": "Integral Yoga New Year's Eve Program",
+      "start": "2026-12-31T19:00:00-08:00",
+      "end": "2026-12-31T21:00:00-08:00",
+      "venue": "Integral Yoga Institute, 770 Dolores St",
+      "city": "San Francisco",
+      "category": "Community",
+      "price": "$5-$20 sliding scale (free option available)",
+      "isFree": false,
+      "url": "https://integralyogasf.org/event/new-years-eve-program-4/",
+      "source": "Integral Yoga San Francisco",
+      "description": "A quiet way to ring in 2027: reflection, mantra chanting for world peace and meditation led by Swami Ramananda and Swami Vimalananda. In person in Noe Valley or on Zoom; advance registration requested.",
+      "image": ""
+    },
+    {
+      "id": "cur-0303c98a742ab4fc",
+      "title": "Kirtan with Acharya Mangalananda",
+      "start": "2027-01-02T19:00:00-08:00",
+      "end": "2027-01-02T20:30:00-08:00",
+      "venue": "Integral Yoga Institute, 770 Dolores St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 20,
+        "max": 25,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://integralyogasf.org/event/kirtan-with-acharya-mangalananda-3/",
+      "source": "Integral Yoga San Francisco",
+      "description": "An evening of devotional call-and-response chanting rooted in Indian ragas, led by kirtan singer Acharya Mangalananda. $20 in advance, $25 at the door.",
+      "image": ""
+    },
+    {
+      "id": "cur-8d703335c7362865",
+      "title": "SACHI Lecture: Creating Sacred Geographies in Cambodia",
+      "start": "2027-01-09T14:00:00-08:00",
+      "end": "2027-01-09T15:00:00-08:00",
+      "venue": "Asian Art Museum, 200 Larkin St",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": null,
+      "isFree": false,
+      "url": "https://calendar.asianart.org/event/sachi-annual-event-making-oceans-moving-mountains-creating-sacred-geographies-in-cambodia/",
+      "source": "Asian Art Museum",
+      "description": "Cleveland Museum of Art curator Dr. Sonya Rhie Mace explains how Indian ideas of sacred geography shaped Khmer temples and landscapes, centered on the West Mebon reclining Vishnu. Reserve tickets through the museum.",
+      "image": ""
+    },
+    {
+      "id": "cur-e208e48521de57a3",
+      "title": "Yoav Konig Quartet featuring Kazemde George",
+      "start": "2027-01-09T19:30:00-08:00",
+      "end": "2027-01-09T21:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 20,
+        "max": 20,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/yoav-konig-quartet_2027-01-09/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Teen bassist and SFJAZZ High School All-Star Yoav Konig leads a quartet with saxophonist Kazemde George, guitarist Kai Lyons and drummer Miles Turk. $20 cover.",
+      "image": ""
+    },
+    {
+      "id": "cur-851ed5cc3433a13f",
+      "title": "Sundays at the Asian Art Museum: Tiny Tigers Kick-off",
+      "start": "2027-01-10T10:30:00-08:00",
+      "end": "2027-01-10T16:00:00-08:00",
+      "venue": "Asian Art Museum, 200 Larkin St",
+      "city": "San Francisco",
+      "category": "Family",
+      "price": "Included with general admission",
+      "isFree": false,
+      "url": "https://calendar.asianart.org/event/sundays-at-the-asian-art-museum-january-10/",
+      "source": "Asian Art Museum",
+      "description": "The museum's family Sunday launches Tiny Tigers, a new monthly series of tai chi, origami and other play for ages 3-6, alongside drop-in art making, all-day mahjong lessons and gallery tours.",
+      "image": ""
+    },
+    {
+      "id": "cur-bad026b9c24c54a2",
+      "title": "Sound Bath at the Ruth Bancroft Garden (Jan 12)",
+      "start": "2027-01-12T18:00:00-08:00",
+      "end": "2027-01-12T19:00:00-08:00",
+      "venue": "The Ruth Bancroft Garden & Nursery, 1552 Bancroft Rd",
+      "city": "Walnut Creek",
+      "category": "Community",
+      "price": {
+        "min": 35,
+        "max": 52,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.ruthbancroftgarden.org/event/sound-bath-1-12/",
+      "source": "The Ruth Bancroft Garden & Nursery",
+      "description": "An hour of crystal singing bowls with Bay Area Sound Bath in the dry garden. Arrive up to 30 minutes early to stroll the grounds; bring a mat and blanket if you have them. $35-$52.",
+      "image": ""
+    },
+    {
+      "id": "cur-d5984aa7ad5cfd23",
+      "title": "Saxophone Masterclass with Donald Harrison",
+      "start": "2027-01-24T10:00:00-08:00",
+      "end": "2027-01-24T12:00:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": null,
+      "isFree": true,
+      "url": "https://birdbeckett.com/event/saxophonist-donald-harrison-masterclass/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "New Orleans alto saxophonist Donald Harrison leads a free morning masterclass with the Joe Warner Trio, part of a six-session saxophone series at the Glen Park bookshop.",
+      "image": ""
+    },
+    {
+      "id": "cur-a7744a7db0d4496f",
+      "title": "Ray Skjelbred Quartet: The Hot Corner",
+      "start": "2027-01-28T19:30:00-08:00",
+      "end": "2027-01-28T21:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 20,
+        "max": 20,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/ray-skjelbred-trio/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Pianist Ray Skjelbred's band plays hot Chicago-style jazz, early swing and blues with Katie Cavera, Clint Baker and Mikiya Matsuda. $20 cover.",
+      "image": ""
+    },
+    {
+      "id": "cur-ea42ea1adc2d4c98",
+      "title": "Carlo Rabano Quintet",
+      "start": "2027-02-06T19:30:00-08:00",
+      "end": "2027-02-06T21:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 10,
+        "max": 25,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/carlo-robano_2027-02-06/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Trombonist Carlo Rabano leads a five-piece jazz group with trumpet, piano, bass and drums. $25, students $10, cash at the door; BYOB.",
+      "image": ""
+    },
+    {
+      "id": "cur-444b9a6bba23781c",
+      "title": "Sukhawat Ali Khan Sufi Ensemble",
+      "start": "2027-02-11T19:30:00-08:00",
+      "end": "2027-02-11T21:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 20,
+        "max": 20,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/sukhawat-ali-khan_2027-02-11/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "The Lahore-born vocalist of the Sham Chaurasi gharana sings qawwali, ghazal, khayal, thumri and Sufi poetry with guitar and cajon. $20.",
+      "image": ""
+    },
+    {
+      "id": "cur-e185dd57358b9e86",
+      "title": "Best of San Francisco Stand-Up Comedy (Feb 13)",
+      "start": "2027-02-13T20:15:00-08:00",
+      "end": "2027-02-13T21:30:00-08:00",
+      "venue": "Lesher Center for the Arts, 1601 Civic Dr",
+      "city": "Walnut Creek",
+      "category": "Comedy",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.lesherartscenter.org/events/comedy",
+      "source": "Lesher Center for the Arts",
+      "description": "Another round of the Lesher Center's showcase of up-and-coming Bay Area stand-up comics, on Valentine's weekend.",
+      "image": ""
+    },
+    {
+      "id": "cur-569460abe9b3a9be",
+      "title": "Center REP: You Are Cordially Invited to the End of the World!",
+      "start": "2027-02-14",
+      "end": "2027-03-07",
+      "venue": "Lesher Center for the Arts, 1601 Civic Dr",
+      "city": "Walnut Creek",
+      "category": "Arts & Theatre",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.centerrep.org/what-s-on/26-27-season",
+      "source": "Center REP",
+      "description": "The Bay Area premiere of Keiko Green's comedy about a family of three facing life-changing news, a sparkly, funny and tender show directed by Elizabeth Carter. Runs Feb 14 to Mar 7.",
       "image": ""
     }
   ]
