@@ -1,6 +1,6 @@
 {
-  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-16 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-16",
+  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-17 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
+  "lastVerified": "2026-12-17",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -380,40 +380,6 @@
       "url": "https://www.lesherartscenter.org/Home/Components/Calendar/Event/21054/3094",
       "source": "Lesher Center for the Arts",
       "description": "Fantasy Forum Actors Ensemble's immersive holiday tradition: an elf leads families through Santa's workshop to help Mrs. Claus, then into Santa's office for a private visit and photos. Reserve a timed visit for up to six people.",
-      "image": ""
-    },
-    {
-      "title": "Littles Skate: Santa on Skates",
-      "start": "2026-12-16T10:00:00-08:00",
-      "end": "2026-12-16T11:00:00-08:00",
-      "venue": "Walnut Creek on Ice, Civic Park, 1365 Civic Drive",
-      "city": "Walnut Creek",
-      "category": "Family",
-      "price": {
-        "min": 35,
-        "max": 35,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://walnutcreekdowntown.com/do/littles-skate-santa-on-skates-1",
-      "source": "Walnut Creek Downtown / Walnut Creek on Ice",
-      "description": "Ages 5 and under: meet Santa during the special Littles Skate morning hour (Wed 10\u201311 a.m.). $35 adult+child bundle with walker; skate rentals included. Confirmed Wed Dec 16 on the official programs page (body copy that says Dec 17 is inconsistent).",
-      "image": "",
-      "id": "cur-ab4ed7d8a9d24de2"
-    },
-    {
-      "id": "cur-0a74bea243fd16",
-      "title": "Kat Edmonson: Have Your Merry Christmas With Me",
-      "start": "2026-12-16T19:30:00-08:00",
-      "end": null,
-      "venue": "Bankhead Theater",
-      "city": "Livermore",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://livermorearts.org/events/kat-edmonson-merry-christmas/",
-      "source": "Livermore Valley Arts",
-      "description": "Singer Kat Edmonson's holiday show at the Bankhead.",
       "image": ""
     },
     {
@@ -2311,21 +2277,6 @@
       "description": "Ronald Rael and Virginia San Fratello discuss their YBCA exhibition, Prototypes and Provocations, with the show's curator.",
       "image": "",
       "id": "cur-b71c9d2546b16d"
-    },
-    {
-      "title": "Free Art Workshop: Nutcracker Ornaments",
-      "start": "2026-12-16T14:00:00-08:00",
-      "end": "2026-12-16T16:00:00-08:00",
-      "venue": "Grand Lobby, Yerba Buena Center for the Arts, 701 Mission St",
-      "city": "San Francisco",
-      "category": "Family",
-      "price": "Free with registration",
-      "isFree": true,
-      "url": "https://ybca.org/event/free-art-workshop-nutcracker-ornaments-12-16-26/",
-      "source": "YBCA",
-      "description": "Drop-in, all-ages workshop building miniature nutcracker ornaments, tied to the Dance-Along Nutcracker at YBCA. Materials provided.",
-      "image": "",
-      "id": "cur-6670eee1fdc9f7"
     },
     {
       "title": "Mahjong and Mocktails",
@@ -4729,21 +4680,6 @@
       "image": ""
     },
     {
-      "id": "cur-5b55b48179c88f",
-      "title": "Yung Gravy: The Joyrider Tour",
-      "start": "2026-12-16T20:00:00-08:00",
-      "end": null,
-      "venue": "The Fillmore, 1805 Geary Blvd",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.livenation.com/event/G5vYZ_o9gbWzH/yung-gravy-the-joyrider-tour",
-      "source": "The Fillmore",
-      "description": "Rapper Yung Gravy brings The Joyrider Tour to the Fillmore.",
-      "image": ""
-    },
-    {
       "id": "cur-4f38b42e84c5c9",
       "title": "Death Angel: Another 11th Annual Death Angel Xmas Show",
       "start": "2026-12-18T20:00:00-08:00",
@@ -4876,21 +4812,6 @@
       "url": "https://www.livenation.com/event/G5vYZ_C6wKPtg/the-california-honeydrops-san-francisco-2027-with-family-friends",
       "source": "The Fillmore",
       "description": "Oakland's party-starting soul and R&B band The California Honeydrops play three nights at the Fillmore, Jan 28-30 at 8 p.m., with guests.",
-      "image": ""
-    },
-    {
-      "id": "cur-a822cdb1991b15",
-      "title": "Amigo the Devil (solo) with Nate Bergman",
-      "start": "2026-12-16T20:00:00-08:00",
-      "end": null,
-      "venue": "Great American Music Hall, 859 O'Farrell St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://gamh.com/calendar/",
-      "source": "Great American Music Hall",
-      "description": "Dark-folk songwriter Amigo the Devil performs a solo set, with Nate Bergman opening. Doors 7 p.m.",
       "image": ""
     },
     {
@@ -5086,21 +5007,6 @@
       "url": "https://www.danville.ca.gov/DocumentCenter/View/13594/Winter-2027-Activity-Guide",
       "source": "Town of Danville",
       "description": "Drop-off evening for ages 5-10 with games, crafts and a movie run by Town recreation staff. $34 residents / $40 non-residents; register with the Town.",
-      "image": ""
-    },
-    {
-      "id": "cur-9c48edcd127bc6",
-      "title": "Pokey LaFarge",
-      "start": "2026-12-16T20:00:00-08:00",
-      "end": null,
-      "venue": "Bimbo's 365 Club, 1025 Columbus Ave",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://bimbos365club.com/tm-event/pokey-lafarge/",
-      "source": "Bimbo's 365 Club",
-      "description": "Americana and old-time swing songwriter Pokey LaFarge, with Jack Klatt opening. Doors 7 p.m., show 8 p.m.; 21+.",
       "image": ""
     },
     {
@@ -5485,25 +5391,6 @@
       "url": "https://mcceastbay.org/event/pre-ramadan-bazar-family-festival-2027/",
       "source": "Muslim Community Center - East Bay",
       "description": "MCC East Bay's 11th annual pre-Ramadan bazaar in the center's parking lot, with a wide mix of vendors and family activities. Free.",
-      "image": ""
-    },
-    {
-      "id": "cur-479a193098e9b5",
-      "title": "Fred Barchetta (Rush Tribute) with Dream Off",
-      "start": "2026-12-16T20:00:00-08:00",
-      "end": null,
-      "venue": "The Chapel, 777 Valencia St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 18,
-        "max": 23,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.thechapelsf.com/music/",
-      "source": "The Chapel",
-      "description": "A Rush tribute night on Valencia Street, with Aerosmith tribute Dream Off on the bill. All ages; doors 7 p.m.",
       "image": ""
     },
     {
@@ -6825,25 +6712,6 @@
       "image": ""
     },
     {
-      "id": "cur-1ebdfca2a52d61",
-      "title": "Wild Wednesday Preschool: Turtling",
-      "start": "2026-12-16T10:30:00-08:00",
-      "end": "2026-12-16T11:30:00-08:00",
-      "venue": "Lindsay Wildlife Experience, 1931 First Ave",
-      "city": "Walnut Creek",
-      "category": "Family",
-      "price": {
-        "min": 30,
-        "max": 35,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://lindsaywildlife.org/events/wild-wednesday-preschool-wetlands-and-waterways/",
-      "source": "Lindsay Wildlife Experience",
-      "description": "A turtle-themed morning workshop for ages 3-5 and a caregiver, with crafts, activities and live animal encounters. $30 members / $35 non-members; caregivers free.",
-      "image": ""
-    },
-    {
       "id": "cur-7b2d47cb62293c",
       "title": "Social Affair Trivia Night (Dec 17)",
       "start": "2026-12-17T19:00:00-08:00",
@@ -7029,25 +6897,6 @@
       "url": "https://livermoretemple.org/cms/wp-content/uploads/2026/12/dhanurmasapuja-andalkalyanam.pdf",
       "source": "Shiva-Vishnu Temple (HCCC)",
       "description": "A month of daily morning worship to Goddess Andal at 10 a.m., with her 30 Thiruppavai verses sung through the Tamil month of Margazhi. Special abhishekam on Dec 19 and Jan 1; Kudarai Valli day falls on Jan 10.",
-      "image": ""
-    },
-    {
-      "id": "cur-ea29afdc947e5a4e",
-      "title": "The Longevity Trap: Ben Dubin & Dr. Loree Pinnavaia",
-      "start": "2026-12-16T17:30:00-08:00",
-      "end": "2026-12-16T18:30:00-08:00",
-      "venue": "Commonwealth Club World Affairs, 110 The Embarcadero (Toni Rembe Rock Auditorium)",
-      "city": "San Francisco",
-      "category": "Talks",
-      "price": {
-        "min": 22,
-        "max": 22,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.commonwealthclub.org/events/2026-12-16/longevity-trap-why-obsessive-pursuit-longevity-making-us-sick-and-how-actually",
-      "source": "Commonwealth Club World Affairs",
-      "description": "An investor and a functional-medicine practitioner argue that the pricey wellness and biohacking boom misses the simple habits that actually predict a longer, healthier life. Doors 5 p.m.; livestream tickets also offered.",
       "image": ""
     },
     {
@@ -8364,6 +8213,441 @@
       "url": "https://www.centerrep.org/what-s-on/26-27-season",
       "source": "Center REP",
       "description": "The Bay Area premiere of Keiko Green's comedy about a family of three facing life-changing news, a sparkly, funny and tender show directed by Elizabeth Carter. Runs Feb 14 to Mar 7.",
+      "image": ""
+    },
+    {
+      "id": "cur-8117d01cfe70f8f7",
+      "title": "Ladysmith Black Mambazo",
+      "start": "2027-02-12T20:00:00-08:00",
+      "end": null,
+      "venue": "Bankhead Theater, 2400 First St",
+      "city": "Livermore",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://livermorearts.org/events/ladysmith-black-mambazo/",
+      "source": "Livermore Valley Arts",
+      "description": "Five-time Grammy-winning South African vocal group, known for isicathamiya harmonies and their work on Paul Simon's Graceland, returns to the Bankhead.",
+      "image": ""
+    },
+    {
+      "id": "cur-534c0f31f393e42f",
+      "title": "Livermore-Amador Symphony: An American in Paris",
+      "start": "2027-02-13T19:30:00-08:00",
+      "end": null,
+      "venue": "Bankhead Theater, 2400 First St",
+      "city": "Livermore",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://livermorearts.org/events/las-american-in-paris/",
+      "source": "Livermore Valley Arts",
+      "description": "Valentine's weekend concert with Gershwin's An American in Paris, Bernstein's On the Town dance episodes, Debussy's Children's Corner and solos by the orchestra's young-musician competition winners. Pre-concert talk at 7pm.",
+      "image": ""
+    },
+    {
+      "id": "cur-4a01509d3825a1a3",
+      "title": "The Director's Method Book Experience",
+      "start": "2027-01-28T18:30:00-08:00",
+      "end": null,
+      "venue": "Bankhead Theater, 2400 First St",
+      "city": "Livermore",
+      "category": "Talks",
+      "price": null,
+      "isFree": false,
+      "url": "https://livermorearts.org/events/the-directors-method-book-experience/",
+      "source": "Livermore Valley Arts",
+      "description": "Author and theatre director Misty Megia hosts a theatrical evening around her leadership book The Director's Method, with a live audiobook recording, short performances and a book signing.",
+      "image": ""
+    },
+    {
+      "id": "cur-75021f05ac472d6b",
+      "title": "Ruth Asawa Day at the Asian Art Museum",
+      "start": "2027-01-03T14:00:00-08:00",
+      "end": "2027-01-03T15:00:00-08:00",
+      "venue": "Asian Art Museum, 200 Larkin St",
+      "city": "San Francisco",
+      "category": "Family",
+      "price": null,
+      "isFree": true,
+      "url": "https://calendar.asianart.org/event/sunday-ruth-asawa-day/",
+      "source": "Asian Art Museum",
+      "description": "Free First Sunday art-making inspired by Ruth Asawa: look at her pattern techniques up close and try printmaking with cardboard, corks, mesh and twine (materials from SCRAP).",
+      "image": ""
+    },
+    {
+      "id": "cur-ee45031be8a3a775",
+      "title": "Joe Torry at Tommy T's",
+      "start": "2026-12-31T19:30:00-08:00",
+      "end": "2027-01-02T21:45:00-08:00",
+      "venue": "Tommy T's Comedy Club, 5104 Hopyard Rd",
+      "city": "Pleasanton",
+      "category": "Comedy",
+      "price": null,
+      "isFree": false,
+      "url": "https://tommyts-com.seatengine.com/shows/398377",
+      "source": "Tommy T's Pleasanton",
+      "description": "Comedian and actor Joe Torry headlines New Year's weekend: Thu Dec 31 7:30 & 10pm (NYE special event), Fri Jan 1 7:30pm, Sat Jan 2 7 & 9:45pm.",
+      "image": ""
+    },
+    {
+      "id": "cur-eec96503ee53c3c0",
+      "title": "HaHa Davis at Tommy T's",
+      "start": "2027-01-08T19:30:00-08:00",
+      "end": "2027-01-09T21:45:00-08:00",
+      "venue": "Tommy T's Comedy Club, 5104 Hopyard Rd",
+      "city": "Pleasanton",
+      "category": "Comedy",
+      "price": null,
+      "isFree": false,
+      "url": "https://tommyts-com.seatengine.com/shows/399713",
+      "source": "Tommy T's Pleasanton",
+      "description": "Comedian HaHa Davis headlines: Fri Jan 8 7:30 & 9:45pm, Sat Jan 9 7 & 9:45pm.",
+      "image": ""
+    },
+    {
+      "id": "cur-2dc6d468136674a0",
+      "title": "Sommore: The Chandelier Experience at Tommy T's",
+      "start": "2027-01-22T19:30:00-08:00",
+      "end": "2027-01-24T18:00:00-08:00",
+      "venue": "Tommy T's Comedy Club, 5104 Hopyard Rd",
+      "city": "Pleasanton",
+      "category": "Comedy",
+      "price": null,
+      "isFree": false,
+      "url": "https://tommyts-com.seatengine.com/shows/394516",
+      "source": "Tommy T's Pleasanton",
+      "description": "Comedian Sommore brings The Chandelier Experience: Fri Jan 22 7:30 & 10pm, Sat Jan 23 7 & 9:45pm, Sun Jan 24 6pm.",
+      "image": ""
+    },
+    {
+      "id": "cur-5f887f5c803b2f8b",
+      "title": "DeRay Davis at Tommy T's",
+      "start": "2027-02-11T19:30:00-08:00",
+      "end": "2027-02-13T21:45:00-08:00",
+      "venue": "Tommy T's Comedy Club, 5104 Hopyard Rd",
+      "city": "Pleasanton",
+      "category": "Comedy",
+      "price": null,
+      "isFree": false,
+      "url": "https://tommyts-com.seatengine.com/shows/398905",
+      "source": "Tommy T's Pleasanton",
+      "description": "Comedian and actor DeRay Davis headlines a special event: Thu Feb 11 7:30pm, Fri Feb 12 7:30 & 9:45pm, Sat Feb 13 7 & 9:45pm.",
+      "image": ""
+    },
+    {
+      "id": "cur-9e6d7f3c1f130872",
+      "title": "DarkSky Walk and Talk",
+      "start": "2027-02-05T18:00:00-08:00",
+      "end": "2027-02-05T20:00:00-08:00",
+      "venue": "San Ramon Community Center, 12501 Alcosta Blvd",
+      "city": "San Ramon",
+      "category": "Community",
+      "price": {
+        "min": 10,
+        "max": 12.5,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/nature_programs/upcoming_nature_events",
+      "source": "City of San Ramon",
+      "description": "An evening walk and talk with DarkSky International on how city lighting affects people, animals and insects. Indoor portion plus an easy walk of under a mile; registration required.",
+      "image": ""
+    },
+    {
+      "id": "cur-0de93c19736af3db",
+      "title": "Nature Valentines Hand-Tinting Workshop",
+      "start": "2027-02-06T10:00:00-08:00",
+      "end": "2027-02-06T11:30:00-08:00",
+      "venue": "Forest Home Farms, 19953 San Ramon Valley Blvd",
+      "city": "San Ramon",
+      "category": "Arts",
+      "price": {
+        "min": 20,
+        "max": 25,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/nature_programs/upcoming_nature_events",
+      "source": "City of San Ramon",
+      "description": "Learn the old art of hand-tinting black-and-white photos of garden plants to make personalized Valentines or postcards. Supplies included; registration required.",
+      "image": ""
+    },
+    {
+      "id": "cur-993a157f83d18b4d",
+      "title": "Great Backyard Bird Count Kick-off",
+      "start": "2027-02-12T17:00:00-08:00",
+      "end": "2027-02-12T18:30:00-08:00",
+      "venue": "Forest Home Farms, 19953 San Ramon Valley Blvd",
+      "city": "San Ramon",
+      "category": "Family",
+      "price": null,
+      "isFree": true,
+      "url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/nature_programs/upcoming_nature_events",
+      "source": "City of San Ramon",
+      "description": "Free kick-off for the 2027 Great Backyard Bird Count (Feb 12-15), with tips on identifying birds and how to take part in the citizen-science count. Pre-registration requested.",
+      "image": ""
+    },
+    {
+      "id": "cur-67b4519a477efcb7",
+      "title": "Take It To The Limit: The Music & Legacy of the Eagles (San Ramon)",
+      "start": "2027-02-09T19:00:00-08:00",
+      "end": null,
+      "venue": "Dougherty Valley Performing Arts Center, 10550 Albion Rd",
+      "city": "San Ramon",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://tickets.sanramon.ca.gov/eventperformances.asp?evt=250",
+      "source": "San Ramon Performing Arts",
+      "description": "Live concert reliving the music and stories of the Eagles, presented by Moon Coin Productions.",
+      "image": ""
+    },
+    {
+      "id": "cur-c91b2846cc8360d3",
+      "title": "Wild Wednesday Preschool: Crow and the Pitcher",
+      "start": "2027-02-03T10:30:00-08:00",
+      "end": "2027-02-03T11:30:00-08:00",
+      "venue": "Lindsay Wildlife Experience, 1931 First Ave",
+      "city": "Walnut Creek",
+      "category": "Family",
+      "price": {
+        "min": 32,
+        "max": 40,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://lindsaywildlife.org/events/wild-wednesday-preschool-tall-tales-and-tiny-tails/",
+      "source": "Lindsay Wildlife Experience",
+      "description": "First class of the Tall Tales and Tiny Tails series for ages 3-5 and a caregiver: interactive storytelling, play-based learning and visits from animal ambassadors. Weekly through Mar 3.",
+      "image": ""
+    },
+    {
+      "id": "cur-bf6e46551bfcd03d",
+      "title": "Tiny Tuesday: Be My Valentine",
+      "start": "2027-02-09T10:00:00-08:00",
+      "end": "2027-02-09T12:00:00-08:00",
+      "venue": "Lindsay Wildlife Experience, 1931 First Ave",
+      "city": "Walnut Creek",
+      "category": "Family",
+      "price": {
+        "min": 10,
+        "max": 17,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://lindsaywildlife.org/events/tiny-tuesday-be-my-valentine-5/",
+      "source": "Lindsay Wildlife Experience",
+      "description": "Morning for ages 2-5 and their grown-ups before the museum opens: Valentine crafts, animal ambassadors, a puppet show, sing-along and storytime with Contra Costa County Library.",
+      "image": ""
+    },
+    {
+      "id": "cur-5ce28faf5c4bc8d0",
+      "title": "Elizabeth Unpingco: The Great American Songbook of Love",
+      "start": "2027-02-12T19:00:00-08:00",
+      "end": null,
+      "venue": "Firehouse Arts Center, 4444 Railroad Ave",
+      "city": "Pleasanton",
+      "category": "Music",
+      "price": {
+        "min": 30,
+        "max": 33,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.firehousearts.org/calendar-event/elizabeth-unpingco/",
+      "source": "Firehouse Arts Center",
+      "description": "Pleasanton vocalist Elizabeth Unpingco and a local quartet sing love songs by Berlin, Porter and the Gershwins, with stories from her musical journey.",
+      "image": ""
+    },
+    {
+      "id": "cur-464ddac5539366ea",
+      "title": "Mustache Harbor: Yacht Rock Forever",
+      "start": "2027-01-02T19:30:00-08:00",
+      "end": null,
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 40,
+        "max": 40,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://almostfamous.wine/shows/",
+      "source": "Almost Famous Wine Company",
+      "description": "Yacht-rock band playing '70s and '80s soft-rock hits by Toto, the Doobie Brothers, Hall & Oates, Christopher Cross and more. Food from Limitless Kitchen.",
+      "image": ""
+    },
+    {
+      "id": "cur-6b7d75ffea3c0a11",
+      "title": "Coco Montoya",
+      "start": "2027-01-08T19:30:00-08:00",
+      "end": null,
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 34,
+        "max": 34,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://almostfamous.wine/shows/",
+      "source": "Almost Famous Wine Company",
+      "description": "Blues guitarist and singer Coco Montoya plays the winery's concert room. Food from Marty's Joint.",
+      "image": ""
+    },
+    {
+      "id": "cur-8d9e2238e989da73",
+      "title": "Jeff Beck All-Star Tribute with Alex Skolnick & Stu Hamm",
+      "start": "2027-01-15T19:30:00-08:00",
+      "end": "2027-01-15T21:30:00-08:00",
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 34,
+        "max": 34,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://almostfamous.wine/shows/",
+      "source": "Almost Famous Wine Company",
+      "description": "Veterans of the Steve Vai, Joe Satriani, Jefferson Starship, Y&T and Testament bands, including Alex Skolnick, Stu Hamm and Eric Barnett, honor guitarist Jeff Beck.",
+      "image": ""
+    },
+    {
+      "id": "cur-fca6555113f7e2c7",
+      "title": "The Traveling Wilburys Revue",
+      "start": "2027-01-30T19:30:00-08:00",
+      "end": "2027-01-30T21:30:00-08:00",
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 29,
+        "max": 29,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://almostfamous.wine/shows/",
+      "source": "Almost Famous Wine Company",
+      "description": "Tribute to the Traveling Wilburys plus solo hits from George Harrison, Tom Petty, Roy Orbison, Bob Dylan and Jeff Lynne.",
+      "image": ""
+    },
+    {
+      "id": "cur-84d9c5c5bbea2e4f",
+      "title": "The Cold Stares",
+      "start": "2027-02-03T19:30:00-08:00",
+      "end": "2027-02-03T21:30:00-08:00",
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 18,
+        "max": 18,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://almostfamous.wine/shows/",
+      "source": "Almost Famous Wine Company",
+      "description": "Blues-rock power trio with several Billboard Blues top-ten albums.",
+      "image": ""
+    },
+    {
+      "id": "cur-7c96a1b9c77fb72e",
+      "title": "Crossroads: Eric Clapton Tribute",
+      "start": "2027-02-06T19:30:00-08:00",
+      "end": null,
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 29,
+        "max": 29,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://almostfamous.wine/shows/",
+      "source": "Almost Famous Wine Company",
+      "description": "Eric Clapton tribute band led by guitarist Gary Tackett.",
+      "image": ""
+    },
+    {
+      "id": "cur-dfe9c6e52aea7961",
+      "title": "Tito Puente Jr. Latin Jazz Ensemble",
+      "start": "2027-02-12T19:30:00-08:00",
+      "end": null,
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 29,
+        "max": 29,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://almostfamous.wine/shows/",
+      "source": "Almost Famous Wine Company",
+      "description": "Bandleader Tito Puente Jr. plays Latin jazz and mambo in tribute to his father; dancing encouraged.",
+      "image": ""
+    },
+    {
+      "id": "cur-e939b0212dbc7b46",
+      "title": "No Ordinary Love: A Sade Valentine",
+      "start": "2027-02-13T19:30:00-08:00",
+      "end": null,
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 18,
+        "max": 18,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://almostfamous.wine/shows/",
+      "source": "Almost Famous Wine Company",
+      "description": "Vocalist Ariel Marin and producer James Earley perform Sade favorites like Smooth Operator and No Ordinary Love for Valentine's weekend.",
+      "image": ""
+    },
+    {
+      "id": "cur-d59d476b9f3417b3",
+      "title": "MLK Weekend Party at Rios-Lovell Winery",
+      "start": "2027-01-16T13:00:00-08:00",
+      "end": "2027-01-16T16:00:00-08:00",
+      "venue": "Rios-Lovell Winery, 6500 Tesla Rd",
+      "city": "Livermore",
+      "category": "Food & Drink",
+      "price": {
+        "min": 25,
+        "max": 25,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "MLK-weekend afternoon at the winery with live blues, BBQ and wine; family-friendly.",
+      "image": ""
+    },
+    {
+      "id": "cur-a5e6b5e696b121ea",
+      "title": "Lunar New Year at Rios-Lovell Winery",
+      "start": "2027-02-07T13:00:00-08:00",
+      "end": "2027-02-07T16:00:00-08:00",
+      "venue": "Rios-Lovell Winery, 6500 Tesla Rd",
+      "city": "Livermore",
+      "category": "Food & Drink",
+      "price": {
+        "min": 25,
+        "max": 25,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/2/February.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Welcome the Year of the Goat with Chinese food, festive fun and wine; traditional or goat-themed outfits encouraged.",
       "image": ""
     }
   ]
