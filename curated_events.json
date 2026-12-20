@@ -1,6 +1,6 @@
 {
-  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-19 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-19",
+  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-20 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
+  "lastVerified": "2026-12-20",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -413,70 +413,6 @@
       "image": ""
     },
     {
-      "id": "cur-8506aee5fbacff",
-      "title": "Sri Vaikunta Ekadasi at the Livermore Temple",
-      "start": "2026-12-19",
-      "end": null,
-      "venue": "Shiva-Vishnu Temple, 1232 Arrowhead Ave",
-      "city": "Livermore",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.livermoretemple.org/",
-      "source": "Shiva-Vishnu Temple (HCCC)",
-      "description": "Vaikunta Ekadasi observance for Lord Vishnu at the Hindu Community & Cultural Center temple. Check the temple's flyers for the day's schedule.",
-      "image": ""
-    },
-    {
-      "id": "cur-3475cf1d65040b",
-      "title": "Victorian Christmas Tours",
-      "start": "2026-12-19T10:00:00-08:00",
-      "end": "2026-12-19T13:00:00-08:00",
-      "venue": "Forest Home Farms Historic Park",
-      "city": "San Ramon",
-      "category": "Family",
-      "price": {
-        "min": 12,
-        "max": 15,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/forest_home_farms_historic_park/events",
-      "source": "City of San Ramon",
-      "description": "Glass House specialty tour on Victorian holiday traditions, then carols on the way to the Boone House with nutcracker nibbles and mulled apple cider. Tours start every 30 minutes from 10 a.m. to noon; registration required. $12 residents, $15 non-residents.",
-      "image": ""
-    },
-    {
-      "id": "cur-e3cf405269eeba",
-      "title": "Santa Meet & Greet at Blackhawk Museum",
-      "start": "2026-12-19T11:00:00-08:00",
-      "end": "2026-12-19T14:00:00-08:00",
-      "venue": "Blackhawk Museum, 3700 Blackhawk Plaza Circle",
-      "city": "Danville",
-      "category": "Family",
-      "price": "Free photo with Santa, included with museum admission",
-      "isFree": false,
-      "url": "https://blackhawkmuseum.org/events/santa-meet-greet/",
-      "source": "Blackhawk Museum",
-      "description": "Meet Santa inside the museum and take a free photo, then explore the galleries.",
-      "image": ""
-    },
-    {
-      "id": "cur-75a9ed2892b776",
-      "title": "Makers Market Outdoor Market",
-      "start": "2026-12-19T11:00:00-08:00",
-      "end": "2026-12-19T17:00:00-08:00",
-      "venue": "Broadway Plaza (street between Nordstrom & Macy's)",
-      "city": "Walnut Creek",
-      "category": "Community",
-      "price": null,
-      "isFree": true,
-      "url": "https://www.broadwayplaza.com/Events",
-      "source": "Broadway Plaza",
-      "description": "Free open-air market of local makers, handy for last-minute holiday gifts.",
-      "image": ""
-    },
-    {
       "id": "cur-2237c31cbcb907",
       "title": "Visits with Santa in the Square",
       "start": "2026-12-19T12:00:00-08:00",
@@ -489,85 +425,6 @@
       "url": "https://citycenterbishopranch.com/events/visits-with-santa-at-the-square-3/",
       "source": "City Center Bishop Ranch",
       "description": "Visit Santa in front of the big decorated Christmas tree in Alexander Square for a festive photo opportunity and a sweet holiday treat (12-4 p.m. each day).",
-      "image": ""
-    },
-    {
-      "id": "cur-5c6d458c305848",
-      "title": "Golden Follies Holiday Performance at the Dublin Senior Center",
-      "start": "2026-12-19T13:00:00-08:00",
-      "end": "2026-12-19T16:00:00-08:00",
-      "venue": "7600 Amador Valley Blvd.",
-      "city": "Dublin",
-      "category": "Arts & Theatre",
-      "price": null,
-      "isFree": false,
-      "url": "https://dublin.ca.gov/m/calendar/event/detail/8038",
-      "source": "City of Dublin",
-      "description": "Las Vegas-style holiday revue by the Golden Follies senior performers, with high-energy dance routines and costumes. Tickets online or at the Senior Center front desk.",
-      "image": ""
-    },
-    {
-      "id": "cur-6a72319ec494a1",
-      "title": "California Symphony: Holiday Traditions (Sat)",
-      "start": "2026-12-19T14:00:00-08:00",
-      "end": null,
-      "venue": "Walnut Creek Presbyterian Church",
-      "city": "Walnut Creek",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.californiasymphony.org/shows/holiday-traditions/",
-      "source": "California Symphony",
-      "description": "Matinee of the California Symphony's holiday program: brass, percussion and organ in familiar carols and selections from Bach's Christmas Oratorio, led by Donato Cabrera. General admission seating.",
-      "image": ""
-    },
-    {
-      "id": "cur-fb4f12706171f5",
-      "title": "H\u014dk\u016b & Mistletoe: A Polynesian Style Holiday",
-      "start": "2026-12-19T16:00:00-08:00",
-      "end": null,
-      "venue": "Dougherty Valley Performing Arts Center, 10550 Albion Rd",
-      "city": "San Ramon",
-      "category": "Arts & Theatre",
-      "price": null,
-      "isFree": false,
-      "url": "https://tickets.sanramon.ca.gov/eventperformances.asp?evt=254",
-      "source": "San Ramon Performing Arts",
-      "description": "Holiday hula and 'ori Tahiti show by N\u0101 Hula 'o Moku'\u0101ina K\u016bhai H\u0101lau and Motu'\u0101ina Pupu 'Ori, billed as the East Bay's longest-running Polynesian holiday show.",
-      "image": ""
-    },
-    {
-      "id": "cur-54e792d3aa1977",
-      "title": "Phil of Genesis - A Musical Tribute to Phil Collins & Genesis",
-      "start": "2026-12-19T19:30:00-08:00",
-      "end": null,
-      "venue": "Firehouse Arts Center",
-      "city": "Pleasanton",
-      "category": "Music",
-      "price": {
-        "min": 29,
-        "max": 38,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.firehousearts.org/calendar-event/phil-of-genesis/",
-      "source": "Firehouse Arts Center",
-      "description": "Tribute show recreating the songs of Phil Collins and Genesis, from ballads to chart-topping anthems.",
-      "image": ""
-    },
-    {
-      "id": "cur-781a8cd8886d45",
-      "title": "The Best Intentions: Motown Christmas (Sat)",
-      "start": "2026-12-19T19:30:00-08:00",
-      "end": null,
-      "venue": "Almost Famous Wine Company",
-      "city": "Livermore",
-      "category": "Music",
-      "price": "$40",
-      "isFree": false,
-      "url": "https://www.lvwine.org/events/2026/12/December.html",
-      "source": "Livermore Valley Wine Community",
-      "description": "Holiday Motown and old-school R&B show by the vocal group The Best Intentions; second night of a two-night run that usually sells out.",
       "image": ""
     },
     {
@@ -587,25 +444,6 @@
       "url": "https://www.sfjazz.org/tickets/productions/26-27/christmas-with-the-count-basie-orchestra/",
       "source": "SFJAZZ",
       "description": "The Count Basie Orchestra, led by Scotty Barnhart, swings through seasonal standards. Dec 19 at 7:30 p.m. and Dec 20 at 1 p.m.; $75-$170.",
-      "image": ""
-    },
-    {
-      "id": "cur-ea3776fd9cf04b",
-      "title": "Mochitsuki Workshops at JCCCNC",
-      "start": "2026-12-19T11:00:00-08:00",
-      "end": "2026-12-19T17:00:00-08:00",
-      "venue": "JCCCNC, 1840 Sutter St (Japantown)",
-      "city": "San Francisco",
-      "category": "Family",
-      "price": {
-        "min": 20,
-        "max": 25,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.jcccnc.org/events/mochitsuki-workshops-2026/",
-      "source": "Japanese Cultural and Community Center of Northern California",
-      "description": "Learn how rice is pounded into mochi for Japanese New Year and take home up to 2 lbs of fresh mochi; half-hour sign-up shifts, $20 members / $25 non-members.",
       "image": ""
     },
     {
@@ -2117,21 +1955,6 @@
       "id": "cur-f12957c66c148d"
     },
     {
-      "title": "SanGaMa Christmas & New Year Celebration",
-      "start": "2026-12-19T15:30:00-08:00",
-      "end": "2026-12-19T20:30:00-08:00",
-      "venue": "Jose Maria Amador Elementary School MPR, 2100 E Cantara Dr",
-      "city": "Dublin",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.sangama.us/",
-      "source": "SanGaMa (Bay Area Kerala group)",
-      "description": "The Bay Area Kerala community group's Christmas and New Year dinner party, with carols, dances, songs, Santa, a DJ dance floor and the SanGaMa SuperStars local talent showcase. Tickets on the SanGaMa site.",
-      "image": "",
-      "id": "cur-07a468a12aa266"
-    },
-    {
       "title": "Carlos Reyes",
       "start": "2027-01-08T19:30:00-08:00",
       "end": null,
@@ -2196,21 +2019,6 @@
       "id": "cur-d4192b75711f3b"
     },
     {
-      "title": "Music at the Plaza: Holiday Saturdays",
-      "start": "2026-11-28T13:00:00-08:00",
-      "end": "2026-12-19",
-      "venue": "Prospect Park Plaza, 396 Hartz Ave",
-      "city": "Danville",
-      "category": "Music",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://www.danville.ca.gov/1068/Holidays-in-Danville",
-      "source": "Town of Danville",
-      "description": "Free live music downtown each holiday Saturday, 1 to 3 p.m.: David Martin & Rob Ross (Nov 28), Mike Annuzzi (Dec 5), Michelle Lambert (Dec 12) and Lorin Rowan (Dec 19).",
-      "image": "",
-      "id": "cur-40d408921bc3ea"
-    },
-    {
       "title": "The Heart of It & Hearts of Danville: Opening Reception",
       "start": "2027-01-21T17:30:00-08:00",
       "end": "2027-01-21T20:00:00-08:00",
@@ -2224,21 +2032,6 @@
       "description": "Opening of The Heart of It, a Lamorinda Arts Alliance group show, and the unveiling of 16 artist-painted heart sculptures for the Hearts of Danville public art display downtown (on view through March 25).",
       "image": "",
       "id": "cur-3bca169284193b"
-    },
-    {
-      "id": "cur-c08e79052ad223",
-      "title": "Monthly Hanuman Chalisa Chanting (108 times)",
-      "start": "2026-12-19T09:00:00-08:00",
-      "end": "2026-12-19T13:00:00-08:00",
-      "venue": "Sri Datta Sai Temple, 1901 San Ramon Valley Blvd",
-      "city": "San Ramon",
-      "category": "Community",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://sridattasaimandir.org/temple/calendar/upcoming-events/",
-      "source": "Sri Datta Sai Temple",
-      "description": "Held on the third Saturday of each month: devotees chant the Hanuman Chalisa 108 times together. Starts at 9 a.m. and runs about four hours.",
-      "image": ""
     },
     {
       "id": "cur-e87e446c0e6452",
@@ -2602,21 +2395,6 @@
       "image": ""
     },
     {
-      "id": "cur-b94eb9a9b076d0",
-      "title": "Margazhi Utsavam at the Livermore Temple",
-      "start": "2026-12-19T10:00:00-08:00",
-      "end": "2026-12-19T17:00:00-08:00",
-      "venue": "Lakireddy Auditorium, Shiva-Vishnu Temple, 1232 Arrowhead Ave",
-      "city": "Livermore",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.livermoretemple.org/",
-      "source": "Shiva-Vishnu Temple (HCCC)",
-      "description": "A day-long Margazhi season festival at the Hindu Community & Cultural Center, held the same day as Vaikunta Ekadasi. Runs 10 a.m. to 5 p.m. in Lakireddy Auditorium; see the temple's flyer for the program.",
-      "image": ""
-    },
-    {
       "id": "cur-cae69173b739f7",
       "title": "Toasty Tuesdays at Walnut Creek on Ice",
       "start": "2026-12-01",
@@ -2902,21 +2680,6 @@
       "image": ""
     },
     {
-      "id": "cur-6b32d58cbca5fe",
-      "title": "Lil Duval at Tommy T's",
-      "start": "2026-12-18T19:15:00-08:00",
-      "end": "2026-12-19T23:00:00-08:00",
-      "venue": "Tommy T's Comedy Club, 5104 Hopyard Rd",
-      "city": "Pleasanton",
-      "category": "Comedy",
-      "price": null,
-      "isFree": false,
-      "url": "https://tommyts-com.seatengine.com/shows/387518",
-      "source": "Tommy T's Pleasanton",
-      "description": "Comedian Lil Duval headlines four shows: Fri 7:15 & 9:45pm, Sat 7 & 9:45pm.",
-      "image": ""
-    },
-    {
       "id": "cur-1991c73d2c3e32",
       "title": "Damon Williams at Tommy T's",
       "start": "2027-01-15T19:30:00-08:00",
@@ -3185,36 +2948,6 @@
       "url": "https://walnutcreekdowntown.com/do/l-beer-cafe-comedy-night",
       "source": "Walnut Creek Downtown",
       "description": "The first 2027 edition of the monthly tips-only stand-up hour at \u00d8L Beercafe, with local and traveling comedians.",
-      "image": ""
-    },
-    {
-      "id": "cur-9cfcf46ae098ba",
-      "title": "Young Women's Choral Projects: Radiance & Wonder",
-      "start": "2026-12-19T16:00:00-08:00",
-      "end": null,
-      "venue": "Herbst Theatre, 401 Van Ness Ave",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.ywcp.org/experience-ywcp/concerts-tickets/",
-      "source": "Young Women's Choral Projects of San Francisco",
-      "description": "More than 100 young singers, joined by YWCP alumnae, perform holiday music from around the world on the theme of light in the darkest season.",
-      "image": ""
-    },
-    {
-      "id": "cur-453254527f2b2c",
-      "title": "Family Movie: The Muppet Christmas Carol",
-      "start": "2026-12-19T14:30:00-08:00",
-      "end": "2026-12-19T16:00:00-08:00",
-      "venue": "Dublin Library, 200 Civic Plaza",
-      "city": "Dublin",
-      "category": "Family",
-      "price": null,
-      "isFree": true,
-      "url": "https://aclibrary.bibliocommons.com/v2/events/6ae928a5377296003a508e32",
-      "source": "Alameda County Library",
-      "description": "Free screening of the Muppets' take on Dickens at the Dublin Library. Bring a blanket to sit on the floor.",
       "image": ""
     },
     {
@@ -3571,21 +3304,6 @@
       "image": ""
     },
     {
-      "id": "cur-e3c8b60e8524e8",
-      "title": "Devin Haney vs. Liam Paro (welterweight unification)",
-      "start": "2026-12-19",
-      "end": null,
-      "venue": "Chase Center, 1 Warriors Way",
-      "city": "San Francisco",
-      "category": "Sports",
-      "price": null,
-      "isFree": false,
-      "url": "https://toprank.com/events/haney-vs-paro",
-      "source": "Top Rank",
-      "description": "San Francisco-born champion Devin Haney (WBO) meets Australia's Liam Paro (IBF) to unify welterweight titles; Brian Norman Jr. vs. Abel Ramos co-features. Check the promoter page for start time.",
-      "image": ""
-    },
-    {
       "id": "cur-86d6c4a9f09cb4",
       "title": "Invisalign Bay Area Women's Classic",
       "start": "2026-12-20",
@@ -3647,21 +3365,6 @@
       "url": "https://gamh.com/calendar/",
       "source": "Great American Music Hall",
       "description": "The Bay Area rock band's three-show holiday run: Fri Dec 18 and Sat Dec 19 at 8 p.m., plus an acoustic matinee Sun Dec 20 at 1 p.m. A three-show pass is available.",
-      "image": ""
-    },
-    {
-      "id": "cur-f3e67e3eceaccb",
-      "title": "David Archuleta: The Warm Me Up Holiday Tour",
-      "start": "2026-12-19T20:00:00-08:00",
-      "end": null,
-      "venue": "The Castro Theatre, 429 Castro St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://thecastro.com/events/david-archuleta-261219",
-      "source": "The Castro Theatre",
-      "description": "The pop singer brings his holiday tour to the Castro for an evening of seasonal songs and hits. All ages.",
       "image": ""
     },
     {
@@ -3970,21 +3673,6 @@
       "url": "https://www.jcccnc.org/events/2026-japantown-oshogatsu-matsuri-new-years-festival-103/",
       "source": "Japanese Cultural and Community Center of Northern California",
       "description": "Free Japanese New Year celebration welcoming the Year of the Sheep: mochitsuki rice-pounding demo, shikishi art, children's art contest, food for sale, and free Year of the Sheep silkscreen prints for the first 200 people who bring a plain light-colored T-shirt.",
-      "image": ""
-    },
-    {
-      "id": "cur-004ad78dcbc413",
-      "title": "Ranger Program: Moving with the Season",
-      "start": "2026-12-19T13:00:00-08:00",
-      "end": "2026-12-19T14:00:00-08:00",
-      "venue": "Sycamore Grove Park (Arroyo Rd entrance), 5035 Arroyo Rd",
-      "city": "Livermore",
-      "category": "Family",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://www.larpd.org/2026-12-19-ranger-program-moving-with-the-season",
-      "source": "Livermore Area Recreation and Park District",
-      "description": "Family-friendly ranger talk on how local wildlife gets through winter: brumation, torpor, migration and more. Free, all ages.",
       "image": ""
     },
     {
@@ -4566,21 +4254,6 @@
       "image": ""
     },
     {
-      "id": "cur-ad9e1c22777c65",
-      "title": "Shaun Cassidy: UNWRAPPED - Songs & Stories for the Holidays",
-      "start": "2026-12-19T20:00:00-08:00",
-      "end": null,
-      "venue": "Bimbo's 365 Club, 1025 Columbus Ave",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://bimbos365club.com/tm-event/shaun-cassidy-unwrapped-songs-stories-for-the-holidays/",
-      "source": "Bimbo's 365 Club",
-      "description": "Fully seated holiday evening of songs and stories from 1970s pop idol and TV producer Shaun Cassidy. Doors 7 p.m., show 8 p.m.; 21+.",
-      "image": ""
-    },
-    {
       "id": "cur-65d61c714f971c",
       "title": "New Year's Eve with Tainted Love",
       "start": "2026-12-31T21:00:00-08:00",
@@ -5122,21 +4795,6 @@
       "url": "https://www.thechapelsf.com/music/",
       "source": "The Chapel",
       "description": "An evening with an eight-piece Pink Floyd tribute band. All ages; doors 8 p.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-c43a1f8e8d1b9b",
-      "title": "The Emo Night Tour",
-      "start": "2026-12-19T21:00:00-08:00",
-      "end": null,
-      "venue": "The Independent, 628 Divisadero St",
-      "city": "San Francisco",
-      "category": "Nightlife",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.theindependentsf.com/tm-event/the-emo-night-tour-14/",
-      "source": "The Independent",
-      "description": "A sing-along DJ dance party of emo and pop-punk favorites. 21+; doors 8:30 p.m.",
       "image": ""
     },
     {
@@ -5993,21 +5651,6 @@
       "url": "https://www.bedfordgallery.org/",
       "source": "Bedford Gallery",
       "description": "Evening gallery talk with curator Ann Trinca and photographers Ari Salomon and Shigeru Yoshida about the new exhibition Shifting Worlds: A Photography Exchange.",
-      "image": ""
-    },
-    {
-      "id": "cur-231851deb16998",
-      "title": "Vaikuntha (Mukkoti) Ekadasi & Gita Jayanti at Sri Datta Sai Temple",
-      "start": "2026-12-19",
-      "end": null,
-      "venue": "Sri Datta Sai Temple, 1901 San Ramon Valley Blvd",
-      "city": "San Ramon",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://sridattasaimandir.org/temple/calendar/upcoming-events/",
-      "source": "Sri Datta Sai Temple",
-      "description": "The San Ramon Sai temple marks Vaikuntha Ekadasi, when devotees pass through the northern gate for Lord Vishnu, along with Gita Jayanti, the day honoring the Bhagavad Gita. See the temple calendar for timings.",
       "image": ""
     },
     {
@@ -7451,25 +7094,6 @@
       "image": ""
     },
     {
-      "id": "cur-7a704cf6c366502f",
-      "title": "Nick Otis with Li'l Bit Gail Muldrow",
-      "start": "2026-12-19T19:30:00-08:00",
-      "end": "2026-12-19T21:30:00-08:00",
-      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 10,
-        "max": 20,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://birdbeckett.com/event/nick-otis_2026-12-19/",
-      "source": "Bird & Beckett Books & Records",
-      "description": "Drummer Nick Otis of the Johnny Otis family brings a swinging holiday set of R&B and early rock and roll with singer Li'l Bit Gail Muldrow and bassist Paul Lamb. $20, students $10; BYOB.",
-      "image": ""
-    },
-    {
       "id": "cur-744fe90a1d9ba3f4",
       "title": "Integral Yoga New Year's Eve Program",
       "start": "2026-12-31T19:00:00-08:00",
@@ -8370,21 +7994,6 @@
       "image": ""
     },
     {
-      "id": "cur-e874c0c9b26d2c",
-      "title": "Meyhouse Jazz: Erik Jekabson Quintet",
-      "start": "2026-12-19T17:00:00-08:00",
-      "end": "2026-12-19T22:00:00-08:00",
-      "venue": "Meyhouse, City Center Bishop Ranch, 6000 Bollinger Canyon Rd",
-      "city": "San Ramon",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://citycenterbishopranch.com/events/meyhouse-jazz-live-from-havana/",
-      "source": "City Center Bishop Ranch / Meyhouse",
-      "description": "Trumpeter Erik Jekabson and his quintet play Latin jazz and straight-ahead swing, with originals and jazz and Latin classics. Two seatings at 5:00 and 8:00 p.m.; tickets cover the performance only, food and drinks sold separately.",
-      "image": ""
-    },
-    {
       "id": "cur-93f060a175e96b",
       "title": "Meyhouse Jazz: Darryl Rowe & Friends",
       "start": "2026-12-24T17:00:00-08:00",
@@ -8577,6 +8186,721 @@
       "url": "https://livermorearts.org/events/cyt-schoolhouse-rock-live-jr/",
       "source": "Livermore Valley Arts / CYT Tri-Valley",
       "description": "CYT Tri-Valley's young performers (ages 4-18) bring the classic '70s educational cartoon songs, including \"I'm Just a Bill\" and \"Conjunction Junction,\" to the stage in a family musical. Performances Wed Feb 17 and Thu Feb 18, 2027 at 6:30 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-6551c1396f2b9c",
+      "title": "Creatures of Impulse | Face-Off 2027",
+      "start": "2027-02-18T19:00:00-08:00",
+      "end": null,
+      "venue": "Firehouse Arts Center, 4444 Railroad Ave",
+      "city": "Pleasanton",
+      "category": "Comedy",
+      "price": {
+        "min": 8,
+        "max": 8,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.firehousearts.org/calendar-event/creatures-of-impulse-face-off-2027/2027-02-18/",
+      "source": "Firehouse Arts Center",
+      "description": "The City of Pleasanton's improv troupe Creatures of Impulse returns with Face-Off, a high-energy improv showdown against local troupes in the quick-fire, game-based style of Whose Line Is It Anyway?, with audience participation and prizes. $8 (includes a $3 processing fee).",
+      "image": ""
+    },
+    {
+      "id": "cur-b945881a857f66",
+      "title": "New Year's Pooja & Bhajans at Mata Kheer Bhawani Cultural Center",
+      "start": "2027-01-02T13:30:00-08:00",
+      "end": "2027-01-02T17:00:00-08:00",
+      "venue": "Mata Kheer Bhawani Cultural Center, 3326 Dyer Rd",
+      "city": "Livermore",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.kheerbhawaniusa.org/event-details/new-years-pooja-bhajans",
+      "source": "Mata Kheer Bhawani Cultural Center",
+      "description": "New Year gathering with Sri Ganesh and Navgreh poojas and special prayers for peace, prosperity and happiness, performed by Pandit Mahadeva Sastry, followed by devotional bhajans sung by community devotees and prasad. RSVP requested.",
+      "image": ""
+    },
+    {
+      "id": "cur-04909e9fd6c279",
+      "title": "Tony Johnson's 230 Jones Street Literary Jazz Band",
+      "start": "2026-12-20T17:00:00-08:00",
+      "end": "2026-12-20T19:00:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": "Sliding scale",
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/230-jones-street_2026-12-20/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Tony Johnson's 230 Jones Street Literary Jazz Band, which plays Bird & Beckett three times a year, brings swing-to-bop jazz to the Sunday happy hour with Charlie McCarthy (tenor sax), Sam Cady (piano), Chuck Bennett (bass) and Johnson on drums. Sliding scale, BYOB, all ages.",
+      "image": ""
+    },
+    {
+      "id": "cur-17eb23cc350a8e",
+      "title": "Duncan James Memorial Quintet feat. Ned Boynton",
+      "start": "2026-12-26T19:30:00-08:00",
+      "end": "2026-12-26T21:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 20,
+        "max": 30,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/duncan-james_2026-12-26/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "A tribute to late San Francisco jazz guitarist Duncan James, who played Bird & Beckett on the last Sunday of each year, by a quintet of longtime friends and collaborators led by guitarist Ned Boynton, with tenor sax, piano, bass and drums.",
+      "image": ""
+    },
+    {
+      "id": "cur-b670eb938a1393",
+      "title": "Jam Session hosted by the Vince Lateano Trio (Dec 27)",
+      "start": "2026-12-27T17:00:00-08:00",
+      "end": "2026-12-27T19:00:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": "Sliding scale",
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/jam-session_2026-12-20/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "The Vince Lateano Trio (Ben Stolorow, piano; Peter Barshay, bass; Vince Lateano, drums) hosts an open jazz jam session at the Sunday happy hour, moved this month to the fourth Sunday. Sliding scale, BYOB, all ages.",
+      "image": ""
+    },
+    {
+      "id": "cur-6deb827dc74363",
+      "title": "Craig Handy Saxophone Masterclass with the Joe Warner Trio",
+      "start": "2027-01-03T20:00:00-08:00",
+      "end": "2027-01-03T22:00:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": null,
+      "isFree": true,
+      "url": "https://birdbeckett.com/event/saxophone-master-class-with-the-joe-warner-trio/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Berkeley High alumnus and international jazz saxophonist Craig Handy leads an evening masterclass accompanied by the Joe Warner Trio. Free admission; seat reservations required.",
+      "image": ""
+    },
+    {
+      "id": "cur-dcc5b78708db75",
+      "title": "Eric & the In Crowd",
+      "start": "2027-01-08T19:30:00-08:00",
+      "end": "2027-01-08T21:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 20,
+        "max": 20,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/eric-the-in-crowd_2027-01-08/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Pianist and vocalist Eric Shifrin performs with a rotating cast of musical friends. $20 cover, students $10, BYOB; reservations by phone at 415-586-3733.",
+      "image": ""
+    },
+    {
+      "id": "cur-0b1d5c1a6b4e86",
+      "title": "Nashville Honeymoon",
+      "start": "2027-01-10T17:00:00-08:00",
+      "end": "2027-01-10T19:00:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": "Sliding scale",
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/nashville-honeymoon_2027-01-10/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Nashville Honeymoon plays the Sunday happy hour at the Glen Park bookshop and jazz club. Sliding scale, BYOB, all ages.",
+      "image": ""
+    },
+    {
+      "id": "cur-660e5abf2d8743",
+      "title": "Scott Foster Combo",
+      "start": "2027-01-15T19:30:00-08:00",
+      "end": "2027-01-15T21:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 20,
+        "max": 20,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/scott-foster_2027-01-15/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Guitarist Scott Foster performs with an ever-evolving cast of collaborators in his monthly third-Friday show. $20 cover, students $10, BYOB; reservations by phone at 415-586-3733.",
+      "image": ""
+    },
+    {
+      "id": "cur-53ef3c78d695ea",
+      "title": "Vince Lateano Trio (Sunday Happy Hour)",
+      "start": "2027-01-17T17:00:00-08:00",
+      "end": "2027-01-17T19:00:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": "Sliding scale",
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/vince-lateano_2027-01-17/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Drummer Vince Lateano performs with his trio, pianist Ben Stolorow and bassist Peter Barshay, at the Sunday happy hour. Sliding scale, BYOB.",
+      "image": ""
+    },
+    {
+      "id": "cur-47cf24acb14ed1",
+      "title": "Red Rabbit Trio",
+      "start": "2027-01-22T19:30:00-08:00",
+      "end": null,
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 20,
+        "max": 20,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/red-rabbit-trio/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Saxophonist and flutist Dann Zinn, known for bold, inventive jazz, plays with Brian Ho on Hammond B3 organ and Sylvia Cuenca on drums. $20.",
+      "image": ""
+    },
+    {
+      "id": "cur-cf8e6b22f58467",
+      "title": "Jinx Jones Jazz Trio",
+      "start": "2027-01-29T19:30:00-08:00",
+      "end": "2027-01-29T21:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 20,
+        "max": 20,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/jinx-jones-jazz-trio/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Guitarist Jinx Jones leads a jazz trio with Kenan O'Brien on bass and Ken Owen on drums. $20.",
+      "image": ""
+    },
+    {
+      "id": "cur-a97613993da46a",
+      "title": "Jam Session w/ Vince Lateano Trio (Jan 31)",
+      "start": "2027-01-31T17:00:00-08:00",
+      "end": "2027-01-31T19:00:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": "Sliding scale",
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/jam-session_2027-01-31/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "The Vince Lateano Trio hosts the monthly last-Sunday open jazz jam session, welcoming local players and visitors alike. Sliding scale, BYOB, all ages.",
+      "image": ""
+    },
+    {
+      "id": "cur-f8297839f26883",
+      "title": "Dymaxion Trio: Ackley / Schmitt / Brandt",
+      "start": "2027-02-05T19:30:00-08:00",
+      "end": "2027-02-05T21:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 20,
+        "max": 20,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/dymaxion-trio_2027-02-05/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "The Dymaxion Trio with Bruce Ackley on soprano sax and clarinet, Pete Schmitt on bass and Dave Brandt on drums. $20.",
+      "image": ""
+    },
+    {
+      "id": "cur-206a136efd7a5a",
+      "title": "Next Gen Jam w/ Armaan Mishra Quartet",
+      "start": "2027-02-07T17:00:00-08:00",
+      "end": "2027-02-07T19:00:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": "Sliding scale",
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/next-gen-jam_2026-02-07/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "First-Sunday Next Gen Jam: Ruth Asawa School of the Arts junior Armaan Mishra fields a youth quartet for a set, then hosts a student-centered jam session. Sliding scale, BYOB, all ages.",
+      "image": ""
+    },
+    {
+      "id": "cur-09461268837cef",
+      "title": "Brian Melvin Trio",
+      "start": "2027-02-12T19:30:00-08:00",
+      "end": "2027-02-12T21:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 20,
+        "max": 20,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/brian-melvin_2027-02-12/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Drummer Brian Melvin leads a trio with Matt Renzi on reeds and Joel Martin on pedal steel. $20.",
+      "image": ""
+    },
+    {
+      "id": "cur-1cd8f08577daa2",
+      "title": "Kazemde George / Kai Lyons",
+      "start": "2027-02-13T19:30:00-08:00",
+      "end": "2027-02-13T21:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 20,
+        "max": 20,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/kazemde-george-kai-lyons/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Saxophonist Kazemde George and guitarist Kai Lyons in duo. $20 cover, students $10, BYOB; reservations by phone at 415-586-3733.",
+      "image": ""
+    },
+    {
+      "id": "cur-a756e11745060b",
+      "title": "Poets Lucille Lang Day & Lisa Rosenberg",
+      "start": "2027-01-06T19:00:00-08:00",
+      "end": "2027-01-06T20:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Arts",
+      "price": "Free, donations welcome",
+      "isFree": true,
+      "url": "https://birdbeckett.com/event/poets-lucille-lang-day-lisa-rosenberg/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Poetry reading by Lucille Lang Day, author of The Cosmos and Me: New and Selected Poems, a 2026 Golden Poppy Award finalist, and fellow poet Lisa Rosenberg. Free, donations welcome.",
+      "image": ""
+    },
+    {
+      "id": "cur-d839a9980c6217",
+      "title": "Novelists Elaine Elinson and Monona Wali in Conversation",
+      "start": "2027-01-20T19:00:00-08:00",
+      "end": "2027-01-20T20:30:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": null,
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/author-event-elaine-elinson-and-monona-wali/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Novelists Elaine Elinson and Monona Wali discuss their new novels Radiant as the Stars and Sutra Americana, both based on family histories, including Wali's story of three generations of a family that immigrated from India.",
+      "image": ""
+    },
+    {
+      "id": "cur-361fa0c284f806",
+      "title": "Glen Park History Project: Sights and Sounds of Glen Park Histories",
+      "start": "2027-02-03T18:30:00-08:00",
+      "end": "2027-02-03T20:00:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": "Free, donations welcome",
+      "isFree": true,
+      "url": "https://birdbeckett.com/event/glen-park-history-project-with-evelyn-rose/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Glen Park historian Evelyn Rose and the Gum Tree Girls explore local neighborhood histories through archival audiovisual and cinematic works. Free, donations welcome.",
+      "image": ""
+    },
+    {
+      "id": "cur-15febbd7eba169",
+      "title": "The Alex Lucero Band",
+      "start": "2026-12-23T19:30:00-08:00",
+      "end": null,
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 18,
+        "max": 18,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2026/12/December.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Dynamic soul and Americana act from Santa Cruz, which has supported Chaka Khan, Michael McDonald and Monophonics, plays Almost Famous Wine Company. $18; food from Your Taco Guy.",
+      "image": ""
+    },
+    {
+      "id": "cur-16286700269c96",
+      "title": "The Last Laugh: End-of-Year Comedy Night at McGrail",
+      "start": "2026-12-30T19:00:00-08:00",
+      "end": "2026-12-30T21:30:00-08:00",
+      "venue": "McGrail Vineyards and Winery, 5600 Greenville Rd",
+      "city": "Livermore",
+      "category": "Comedy",
+      "price": {
+        "min": 35,
+        "max": 35,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2026/12/December.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Stand-up comedy night at McGrail Vineyards hosted by Bay Area comedian and writer Brian 'Skip' Everett, creator of Adulted, paired with the winery's wines. $35.",
+      "image": ""
+    },
+    {
+      "id": "cur-141e569739a208",
+      "title": "NYE: Stand Up Comedy at Longevity",
+      "start": "2026-12-31T19:00:00-08:00",
+      "end": "2026-12-31T21:00:00-08:00",
+      "venue": "Longevity Wines, 2271 S. Vasco Rd",
+      "city": "Livermore",
+      "category": "Comedy",
+      "price": {
+        "min": 27,
+        "max": 27,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2026/12/December.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "New Year's Eve stand-up comedy showcase from Next Stop Comedy at Longevity Wines. $27.",
+      "image": ""
+    },
+    {
+      "id": "cur-dd6033c3c52438",
+      "title": "New Year's Eve Celebration at Wood Family Vineyards",
+      "start": "2026-12-31T18:00:00-08:00",
+      "end": "2026-12-31T21:30:00-08:00",
+      "venue": "Wood Family Vineyards, 2407 Research Dr",
+      "city": "Livermore",
+      "category": "Food & Drink",
+      "price": {
+        "min": 15,
+        "max": 25,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2026/12/December.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "New Year's Eve party with live music by Urban Sky and a 9 p.m. countdown to the East Coast ball drop. $15 club members, $25 non-club; ages 21+.",
+      "image": ""
+    },
+    {
+      "id": "cur-fb60d619332139",
+      "title": "Cheers to 2027 at Rios-Lovell Winery",
+      "start": "2027-01-03T13:00:00-08:00",
+      "end": "2027-01-03T16:00:00-08:00",
+      "venue": "Rios-Lovell Winery, 6500 Tesla Rd",
+      "city": "Livermore",
+      "category": "Food & Drink",
+      "price": {
+        "min": 25,
+        "max": 25,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "New Year afternoon celebration at Rios-Lovell Winery with the winery's wines; bring family and friends. $25.",
+      "image": ""
+    },
+    {
+      "id": "cur-7e2d51c5ca6b65",
+      "title": "Live at Longevity: Jazz Jam Session (Jan 3)",
+      "start": "2027-01-03T13:00:00-08:00",
+      "end": "2027-01-03T16:00:00-08:00",
+      "venue": "Longevity Wines, 2271 S. Vasco Rd",
+      "city": "Livermore",
+      "category": "Music",
+      "price": "$10 at the door",
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Open jazz jam where musicians and enthusiasts play or sing with members of the Livermore Jazz Society and the Las Positas College jazz band. $10 at the door.",
+      "image": ""
+    },
+    {
+      "id": "cur-bc9533e59854ee",
+      "title": "Fun Fridays Music at Wood Family Vineyards with Jack Quigley Trio",
+      "start": "2027-01-08T17:00:00-08:00",
+      "end": "2027-01-08T20:00:00-08:00",
+      "venue": "Wood Family Vineyards, 2407 Research Dr",
+      "city": "Livermore",
+      "category": "Music",
+      "price": null,
+      "isFree": true,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Free Friday evening of live music by the Jack Quigley Trio at Wood Family Vineyards; reservations required (credit card held, $10 no-show fee). Wine by the glass or bottle.",
+      "image": ""
+    },
+    {
+      "id": "cur-13d6e572d0e324",
+      "title": "Fire Pit Fridays featuring The Vigilantes at Del Valle Winery",
+      "start": "2027-01-08T18:00:00-08:00",
+      "end": "2027-01-08T21:00:00-08:00",
+      "venue": "Del Valle Winery, 4948 Tesla Rd",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 5,
+        "max": 5,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Live music by The Vigilantes at Del Valle Winery's Friday night series, with wines by the glass or bottle and food from the kitchen. $5 live music fee; Friday nights are 18+.",
+      "image": ""
+    },
+    {
+      "id": "cur-4032333db78924",
+      "title": "Delta Wires Album Release Party",
+      "start": "2027-01-09T19:30:00-08:00",
+      "end": null,
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 13,
+        "max": 13,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Album release show for Delta Wires' newest album, Delta Wires - Live in Italy, from the acclaimed big-band harmonica and horns blues group that has appeared with Van Morrison and John Lee Hooker. $13.",
+      "image": ""
+    },
+    {
+      "id": "cur-3ae1d55d01eb4e",
+      "title": "Aroma & Sensory Wine Class at Wood Family Vineyards",
+      "start": "2027-01-10T13:00:00-08:00",
+      "end": "2027-01-10T15:00:00-08:00",
+      "venue": "Wood Family Vineyards, 2407 Research Dr",
+      "city": "Livermore",
+      "category": "Food & Drink",
+      "price": {
+        "min": 40,
+        "max": 50,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Aroma sensory wine tasting class led by Rob and Julie Diestler, covering aroma identification, wine characteristics and tasting skills. $40 club members, $50 non-club.",
+      "image": ""
+    },
+    {
+      "id": "cur-8f61dbeaa96a9e",
+      "title": "Locals Night with Kinetic at Almost Famous Wine Company",
+      "start": "2027-01-14T17:00:00-08:00",
+      "end": "2027-01-14T20:00:00-08:00",
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 13,
+        "max": 13,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Low-cover Locals Night with Livermore pop/rock band Kinetic, playing California country pop rock with touches of blues and jazz, plus happy hour on select bottles. $13.",
+      "image": ""
+    },
+    {
+      "id": "cur-2e54eda872344c",
+      "title": "Fun Fridays Music at Wood Family Vineyards with Frankie Bones",
+      "start": "2027-01-15T17:00:00-08:00",
+      "end": "2027-01-15T20:00:00-08:00",
+      "venue": "Wood Family Vineyards, 2407 Research Dr",
+      "city": "Livermore",
+      "category": "Music",
+      "price": null,
+      "isFree": true,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Free Friday evening of live music by Frankie Bones at Wood Family Vineyards; reservations required (credit card held, $10 no-show fee). Wine by the glass or bottle.",
+      "image": ""
+    },
+    {
+      "id": "cur-b9802b2b5a96f4",
+      "title": "Garden Groove: A Tribute to Sublime",
+      "start": "2027-01-16T19:30:00-08:00",
+      "end": null,
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 18,
+        "max": 18,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Garden Groove brings the sound of Sublime to life with a high-energy tribute show at Almost Famous Wine Company. $18.",
+      "image": ""
+    },
+    {
+      "id": "cur-f7373b7ee2016a",
+      "title": "Mahjong 101 Lessons at Wente Family Vineyards",
+      "start": "2027-01-21T17:00:00-08:00",
+      "end": "2027-01-21T20:30:00-08:00",
+      "venue": "Wente Family Vineyards, 5050 Arroyo Rd",
+      "city": "Livermore",
+      "category": "Food & Drink",
+      "price": {
+        "min": 95,
+        "max": 95,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Beginner American Mahjong lesson with certified instructor Heidi Kapust, covering tiles, rules, setup and flow of play; light bites and a glass of wine included. $95.",
+      "image": ""
+    },
+    {
+      "id": "cur-7d577657fd0e08",
+      "title": "Fun Fridays Music at Wood Family Vineyards with Michelle Lambert",
+      "start": "2027-01-22T17:00:00-08:00",
+      "end": "2027-01-22T20:00:00-08:00",
+      "venue": "Wood Family Vineyards, 2407 Research Dr",
+      "city": "Livermore",
+      "category": "Music",
+      "price": null,
+      "isFree": true,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Free Friday evening of live music by Michelle Lambert at Wood Family Vineyards; reservations required (credit card held, $10 no-show fee). Wine by the glass or bottle.",
+      "image": ""
+    },
+    {
+      "id": "cur-507d347d46aa50",
+      "title": "LunaFish: An Evening of Original Music",
+      "start": "2027-01-22T19:30:00-08:00",
+      "end": null,
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 18,
+        "max": 18,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "An evening of original music from LunaFish, the Tri-Valley's rock and roll cover band, in a hometown show. $18.",
+      "image": ""
+    },
+    {
+      "id": "cur-3406fc5c38c076",
+      "title": "The Bell Brothers: Live & Original",
+      "start": "2027-01-23T19:30:00-08:00",
+      "end": "2027-01-23T21:30:00-08:00",
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 13,
+        "max": 13,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Live video recording show by The Bell Brothers, a country, rock and Americana band that has opened for Dwight Yoakam. $13.",
+      "image": ""
+    },
+    {
+      "id": "cur-ff99d2c9061d95",
+      "title": "Ocean & Vine Seafood Supper at Wente Family Vineyards",
+      "start": "2027-01-23T18:00:00-08:00",
+      "end": "2027-01-23T21:00:00-08:00",
+      "venue": "Wente Family Vineyards, 5050 Arroyo Rd",
+      "city": "Livermore",
+      "category": "Food & Drink",
+      "price": {
+        "min": 125,
+        "max": 125,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Seaside-inspired seafood dinner with live music at Wente Family Vineyards; wine included with dinner. $125.",
+      "image": ""
+    },
+    {
+      "id": "cur-63358989f2bd16",
+      "title": "Mahjong 102 Lessons at Wente Family Vineyards",
+      "start": "2027-01-28T17:00:00-08:00",
+      "end": "2027-01-28T20:30:00-08:00",
+      "venue": "Wente Family Vineyards, 5050 Arroyo Rd",
+      "city": "Livermore",
+      "category": "Food & Drink",
+      "price": {
+        "min": 95,
+        "max": 95,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Follow-up American Mahjong class with certified instructor Heidi Kapust, building on Mahjong 101 with guided practice and strategy; light bites and a glass of wine included. $95.",
+      "image": ""
+    },
+    {
+      "id": "cur-ef98956184c1a8",
+      "title": "Jeff Bordes and Bayou Soul featuring Sugar Bear",
+      "start": "2027-01-29T19:30:00-08:00",
+      "end": null,
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 24,
+        "max": 24,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Southern swamp funk, soul and New Orleans groove from Jeff Bordes and Bayou Soul featuring Sugar Bear. $24.",
+      "image": ""
+    },
+    {
+      "id": "cur-9eae14510fc2b6",
+      "title": "Fun Fridays Music at Wood Family Vineyards with Against the Grain",
+      "start": "2027-01-29T17:00:00-08:00",
+      "end": "2027-01-29T20:00:00-08:00",
+      "venue": "Wood Family Vineyards, 2407 Research Dr",
+      "city": "Livermore",
+      "category": "Music",
+      "price": null,
+      "isFree": true,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Free Friday evening of live music by Against the Grain at Wood Family Vineyards; reservations required (credit card held, $10 no-show fee). Wine by the glass or bottle.",
       "image": ""
     }
   ]
