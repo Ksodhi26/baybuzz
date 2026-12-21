@@ -1,6 +1,6 @@
 {
-  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-20 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-20",
+  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-21 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
+  "lastVerified": "2026-12-21",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -229,51 +229,6 @@
       "image": ""
     },
     {
-      "id": "cur-ff12482cd7c1c3",
-      "title": "The Golden Girls Live! The Christmas Episodes",
-      "start": "2026-12-04",
-      "end": "2026-12-20",
-      "venue": "Curran Theatre, 445 Geary St",
-      "city": "San Francisco",
-      "category": "Comedy",
-      "price": null,
-      "isFree": false,
-      "url": "https://thegoldengirlslive.com/",
-      "source": "The Golden Girls Live!",
-      "description": "San Francisco's drag parody holiday tradition returns for its 21st year, with Coco Peru, D'Arcy Drollinger, Matthew Martin and Holotta Tymes. Opening night Dec 4, 7:30 p.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-d79baef9ac1fbc",
-      "title": "PlayGround Twisted Holiday Festival",
-      "start": "2026-12-04",
-      "end": "2026-12-20",
-      "venue": "Potrero Stage, 1695 18th St",
-      "city": "San Francisco",
-      "category": "Arts & Theatre",
-      "price": "Free day-of; $10 suggested advance reservation",
-      "isFree": true,
-      "url": "https://playground-sf.org/announcing-playgrounds-inaugural-twisted-holiday-theatre-festival-dec-4th-dec-20th-2026/",
-      "source": "PlayGround",
-      "description": "Inaugural fringe-style festival of eight new holiday-themed plays (with a twist), 24 performances on Fri-Sun evenings and afternoons; also simulcast online.",
-      "image": ""
-    },
-    {
-      "id": "cur-e9a4caa89d5e1c",
-      "title": "Mark Foehringer's Nutcracker Sweets",
-      "start": "2026-12-05T11:00:00-08:00",
-      "end": "2026-12-20T17:00:00-08:00",
-      "venue": "Cowell Theater, Fort Mason Center",
-      "city": "San Francisco",
-      "category": "Arts & Theatre",
-      "price": "$23.50-$65.50",
-      "isFree": false,
-      "url": "https://mfdpsf.org/nutcracker-sweets/",
-      "source": "Mark Foehringer Dance Project|SF",
-      "description": "50-minute family Nutcracker with a live chamber orchestra, designed for young children; weekend performances Dec 5-20.",
-      "image": ""
-    },
-    {
       "id": "cur-2d75cb091d1417",
       "title": "Lights of Livermore Trolley Tour",
       "start": "2026-12-05T18:00:00-08:00",
@@ -323,21 +278,6 @@
       "image": ""
     },
     {
-      "id": "cur-3eb23850694566",
-      "title": "Valley Dance Theatre: The Nutcracker",
-      "start": "2026-12-12",
-      "end": "2026-12-20",
-      "venue": "Bankhead Theater",
-      "city": "Livermore",
-      "category": "Arts & Theatre",
-      "price": null,
-      "isFree": false,
-      "url": "https://livermorearts.org/events/vdt-the-nutcracker-2026/",
-      "source": "Livermore Valley Arts",
-      "description": "Valley Dance Theatre's holiday Nutcracker. Performances Dec 12 (2 & 7 p.m.), Dec 13 (2 p.m.), Dec 18 (7 p.m.), Dec 19 (2 & 7 p.m.) and Dec 20 (2 & 7 p.m.).",
-      "image": ""
-    },
-    {
       "id": "cur-e7514bcfd2969f",
       "title": "Grace Cathedral: A Cathedral Christmas",
       "start": "2026-12-12",
@@ -380,119 +320,6 @@
       "url": "https://www.lesherartscenter.org/Home/Components/Calendar/Event/21054/3094",
       "source": "Lesher Center for the Arts",
       "description": "Fantasy Forum Actors Ensemble's immersive holiday tradition: an elf leads families through Santa's workshop to help Mrs. Claus, then into Santa's office for a private visit and photos. Reserve a timed visit for up to six people.",
-      "image": ""
-    },
-    {
-      "id": "cur-0f1c665fb536cf",
-      "title": "The Biggest Gift (family holiday show)",
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "venue": "Lesher Center for the Arts, 1601 Civic Dr",
-      "city": "Walnut Creek",
-      "category": "Family",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.lesherartscenter.org/events/theatre",
-      "source": "Lesher Center for the Arts",
-      "description": "Family holiday production in which Santa's elves try to track down missing letters to Santa. Several performances Dec 18-20, including morning and afternoon shows on the weekend.",
-      "image": ""
-    },
-    {
-      "id": "cur-02b233f07181c2",
-      "title": "SF Symphony: Elf in Concert",
-      "start": "2026-12-18T19:30:00-08:00",
-      "end": "2026-12-20T16:00:00-08:00",
-      "venue": "Davies Symphony Hall, 201 Van Ness Ave",
-      "city": "San Francisco",
-      "category": "Family",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Elf",
-      "source": "San Francisco Symphony",
-      "description": "Elf on the big screen with the Symphony and Chorus playing the score live, conducted by composer John Debney. Dec 18 at 7:30 p.m., Dec 19 and 20 at 2 p.m.; under-18 tickets half off.",
-      "image": ""
-    },
-    {
-      "id": "cur-2237c31cbcb907",
-      "title": "Visits with Santa in the Square",
-      "start": "2026-12-19T12:00:00-08:00",
-      "end": "2026-12-20T16:00:00-08:00",
-      "venue": "Alexander Square, City Center Bishop Ranch",
-      "city": "San Ramon",
-      "category": "Family",
-      "price": null,
-      "isFree": false,
-      "url": "https://citycenterbishopranch.com/events/visits-with-santa-at-the-square-3/",
-      "source": "City Center Bishop Ranch",
-      "description": "Visit Santa in front of the big decorated Christmas tree in Alexander Square for a festive photo opportunity and a sweet holiday treat (12-4 p.m. each day).",
-      "image": ""
-    },
-    {
-      "id": "cur-eef1cb6133c9f0",
-      "title": "Christmas with the Count Basie Orchestra",
-      "start": "2026-12-19T19:30:00-08:00",
-      "end": "2026-12-20T15:00:00-08:00",
-      "venue": "SFJAZZ Center (Miner Auditorium), 201 Franklin St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 75,
-        "max": 170,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/christmas-with-the-count-basie-orchestra/",
-      "source": "SFJAZZ",
-      "description": "The Count Basie Orchestra, led by Scotty Barnhart, swings through seasonal standards. Dec 19 at 7:30 p.m. and Dec 20 at 1 p.m.; $75-$170.",
-      "image": ""
-    },
-    {
-      "title": "Geeta Jayanti Recitation at ISKCON Tri-Central Valley",
-      "start": "2026-12-20",
-      "end": null,
-      "venue": "ISKCON Tri-Central Valley (Yogapeeth Center), 6711 Sierra Ct Suite B",
-      "city": "Dublin",
-      "category": "Community",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://www.iskcontricentralvalley.com/iskcon-festivals-calendar",
-      "source": "ISKCON Tri-Central Valley",
-      "description": "Gita Jayanti / Mokshada Ekadashi observance with an ISV Bhagavad-gita recitation session at the Dublin Yogapeeth Center. Exact session time not posted; confirm with the temple (925-230-8190).",
-      "image": "",
-      "id": "cur-50dbfcba11264454"
-    },
-    {
-      "id": "cur-9ec8b34a1d9750",
-      "title": "San Francisco Boys Chorus: Gloria! A Winter Celebration",
-      "start": "2026-12-20T16:00:00-08:00",
-      "end": null,
-      "venue": "Calvary Presbyterian Church, 2515 Fillmore St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 50,
-        "max": 75,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://sfbc.org/event/gloria-a-winter-celebration/",
-      "source": "San Francisco Boys Chorus",
-      "description": "The chorus's main holiday concert: every chorus level sings together with the San Francisco Academy Orchestra.",
-      "image": ""
-    },
-    {
-      "id": "cur-3fb964f5d213eb",
-      "title": "A Chanticleer Christmas",
-      "start": "2026-12-20T20:00:00-08:00",
-      "end": null,
-      "venue": "St. Ignatius Church, 650 Parker Ave",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.chanticleer.org/a-chanticleer-christmas-2026",
-      "source": "Chanticleer",
-      "description": "The Grammy-winning men's vocal ensemble's candlelit holiday program of carols and chant, its San Francisco stop on the Bay Area tour.",
       "image": ""
     },
     {
@@ -981,25 +808,6 @@
       "id": "cur-18ccbf5e3ba24a"
     },
     {
-      "id": "cur-6db92e1e86321c",
-      "title": "Dance-Along Nutcracker: A Dance-Along Toy Story",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "venue": "Yerba Buena Center for the Arts \u2013 Forum, 701 Mission St",
-      "city": "San Francisco",
-      "category": "Family",
-      "price": {
-        "min": 30,
-        "max": 30,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://dance-along-nutcracker.sfprideband.org/",
-      "source": "San Francisco Pride Band",
-      "description": "The 75-piece SF Pride Band's 40-plus-year holiday tradition: an original comic musical built around Tchaikovsky's score plus Toy Story and Barbie tunes, with cues for the audience to get up and dance (tutus encouraged). Shows Dec 19 at 3 & 7 p.m. and Dec 20 at 11 a.m. & 3 p.m.; about 2 hours, all ages.",
-      "image": ""
-    },
-    {
       "id": "cur-cbb18d43db34eb",
       "title": "Photosynthesis: Conservatory of Flowers Light Show",
       "start": "2026-10-01",
@@ -1075,21 +883,6 @@
       "image": ""
     },
     {
-      "id": "cur-6f05205cbd0af4",
-      "title": "Stapleton School of the Performing Arts: The Nutcracker",
-      "start": "2026-12-18T19:00:00-08:00",
-      "end": "2026-12-20T15:00:00-08:00",
-      "venue": "Palace of Fine Arts Theatre, 3301 Lyon St",
-      "city": "San Francisco",
-      "category": "Arts & Theatre",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.palaceoffinearts.org/event/stapleton-school-of-the-performing-arts-the-nutcracker/",
-      "source": "Palace of Fine Arts Theatre",
-      "description": "Stapleton School's 37th annual Nutcracker, a family holiday ballet. Performances Fri Dec 18 at 7 p.m. (doors 6 p.m.), Sat Dec 19 at 1 and 5 p.m., and Sun Dec 20 at 1 p.m.",
-      "image": ""
-    },
-    {
       "id": "cur-092628ac6a99be",
       "title": "Jodeci: 35th Anniversary Tour of Forever My Lady",
       "start": "2027-01-08T20:00:00-08:00",
@@ -1121,21 +914,6 @@
       "url": "https://www.sfjazz.org/tickets/productions/26-27/chris-botti/",
       "source": "SFJAZZ",
       "description": "Trumpeter Chris Botti's New Year residency at SFJAZZ, with eight shows Jan 7-12: evenings at 7:30 p.m. (7 p.m. on Sun Jan 10) and 3 p.m. matinees on Jan 9 and 10. These shows usually sell out early.",
-      "image": ""
-    },
-    {
-      "id": "cur-ad141e965e15ea",
-      "title": "ICDT! Frozen KIDS (December shows)",
-      "start": "2026-12-19T14:00:00-08:00",
-      "end": "2026-12-20T20:00:00-08:00",
-      "venue": "Village Theatre, 233 Front St",
-      "city": "Danville",
-      "category": "Arts & Theatre",
-      "price": "$12.50 + $2 fee",
-      "isFree": false,
-      "url": "https://www.icandothatpac.org/tickets",
-      "source": "I Can Do That! Performing Arts Center",
-      "description": "Final weekend of ICDT!'s Frozen KIDS, with performers ages 7-11: 2 and 7 p.m. on Sat Dec 19 and Sun Dec 20.",
       "image": ""
     },
     {
@@ -1260,21 +1038,6 @@
       "url": "https://www.bapc.photo/shifting-worlds/",
       "source": "Bay Area Photographers Collective",
       "description": "Opening night for a joint show by the Bay Area Photographers Collective and Yokohama's Samurai Foto, about change and impermanence in landscapes, architecture and abstraction. $5 for ages 13+, free for 12 and under. The show runs through March 28.",
-      "image": ""
-    },
-    {
-      "id": "cur-063b114b04757d",
-      "title": "MADE + FOUND Artist & Makers Holiday Market",
-      "start": "2026-12-19T12:00:00-08:00",
-      "end": "2026-12-20T17:00:00-08:00",
-      "venue": "KOHO Creative Hub, Japan Center East Mall, 1675 Post St",
-      "city": "San Francisco",
-      "category": "Community",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://kohosf.org/events/madeandfound2026",
-      "source": "KOHO Creative Hub",
-      "description": "More than 30 Japanese, Japanese American and AANHPI makers sell gifts across KOHO and the East Mall. Pick up a passport to collect stamps at shops around Japantown, and there are workshops, entertainment and a free gift-wrap station. Noon\u20135pm both days.",
       "image": ""
     },
     {
@@ -1470,21 +1233,6 @@
       "image": ""
     },
     {
-      "id": "cur-e61f88ad857ce2",
-      "title": "Winter Rooftop Faire at the Fairmont (Dec 18-20)",
-      "start": "2026-12-18T12:00:00-08:00",
-      "end": "2026-12-20T17:00:00-08:00",
-      "venue": "Fairmont San Francisco Rooftop Garden, 950 Mason St",
-      "city": "San Francisco",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.fairmont-san-francisco.com/events/winter-rooftop-faire-2026/",
-      "source": "Fairmont San Francisco",
-      "description": "Second weekend of the Fairmont's open-air holiday artisan market in its Nob Hill rooftop garden, with local makers, music and lights. Noon\u20135 p.m. daily.",
-      "image": ""
-    },
-    {
       "id": "cur-582b776d7ec224",
       "title": "Winter Walk SF: European-Style Holiday Market on Maiden Lane",
       "start": "2026-12-09T11:00:00-08:00",
@@ -1652,21 +1400,6 @@
       "description": "Day of workshops, song swaps and community performances across music and other art forms, ending with an evening concert. Registration required; volunteers attend free.",
       "image": "",
       "id": "cur-0b55e9bdc44710"
-    },
-    {
-      "title": "Sing-It-Yourself Messiah (47th year)",
-      "start": "2026-12-20T14:00:00-08:00",
-      "end": "2026-12-20T17:00:00-08:00",
-      "venue": "McKenna Theatre, SF State, 1600 Holloway Ave",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.goldengatesymphony.org/events/sing-it-yourself-messiah-sfsu-mckenna-theatre",
-      "source": "Golden Gate Symphony Orchestra & Chorus",
-      "description": "Audience sing-along of Handel's Messiah with the Golden Gate Symphony Orchestra & Chorus under Urs Leonhardt Steiner. Seasoned singers and first-timers welcome.",
-      "image": "",
-      "id": "cur-ffb9f0d3b89462"
     },
     {
       "title": "Arun Ramamurthy Trio: Carnatic Jazz",
@@ -2139,36 +1872,6 @@
       "image": ""
     },
     {
-      "id": "cur-0439f6bf161def",
-      "title": "David Murray Quartet",
-      "start": "2026-12-19T19:00:00-08:00",
-      "end": "2026-12-20T20:30:00-08:00",
-      "venue": "Joe Henderson Lab, SFJAZZ Center, 201 Franklin St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": "$35-$55",
-      "isFree": false,
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/david-murray-quartet/",
-      "source": "SFJAZZ",
-      "description": "Tenor sax titan David Murray with Marta Sanchez, Luke Stewart and Russell Carter. Sets at 7 and 8:30 p.m. Dec 19, 6 and 7:30 p.m. Dec 20.",
-      "image": ""
-    },
-    {
-      "id": "cur-1d0ba9e2a38a79",
-      "title": "Elf The Musical",
-      "start": "2026-12-15",
-      "end": "2026-12-20",
-      "venue": "Golden Gate Theatre, 1 Taylor St",
-      "city": "San Francisco",
-      "category": "Arts & Theatre",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.broadwaysf.com/events/elf-the-musical/golden-gate-theatre/",
-      "source": "BroadwaySF",
-      "description": "Touring production of the holiday musical about Buddy the elf. Check BroadwaySF for showtimes.",
-      "image": ""
-    },
-    {
       "id": "cur-fda728a0e5511c",
       "title": "The Outsiders",
       "start": "2026-12-09",
@@ -2605,21 +2308,6 @@
       "image": ""
     },
     {
-      "id": "cur-21e3157df5423a",
-      "title": "The Art of Korean Gift Wrapping: Holiday Bojagi Workshop",
-      "start": "2026-12-20T14:00:00-08:00",
-      "end": "2026-12-20T16:00:00-08:00",
-      "venue": "Asian Art Museum, 200 Larkin St",
-      "city": "San Francisco",
-      "category": "Arts",
-      "price": null,
-      "isFree": false,
-      "url": "https://calendar.asianart.org/event/sunday-the-art-of-korean-gift-wrapping-holiday-bojagi-workshop/",
-      "source": "Asian Art Museum",
-      "description": "Bojagi artist Judy Kim teaches how to wrap holiday gifts in traditional Korean cloth. Space is limited.",
-      "image": ""
-    },
-    {
       "id": "cur-a8830c7ffab2ba",
       "title": "Desi Comedy Fest: NorCal Tour",
       "start": "2027-01-17T19:00:00-08:00",
@@ -2951,36 +2639,6 @@
       "image": ""
     },
     {
-      "id": "cur-bb1f6d14a3f227",
-      "title": "Family Movie: The Santa Clause",
-      "start": "2026-12-20T14:00:00-08:00",
-      "end": "2026-12-20T15:45:00-08:00",
-      "venue": "Dublin Library, 200 Civic Plaza",
-      "city": "Dublin",
-      "category": "Family",
-      "price": null,
-      "isFree": true,
-      "url": "https://aclibrary.bibliocommons.com/v2/events/6ae92888377296003a508e30",
-      "source": "Alameda County Library",
-      "description": "Free family screening of the Tim Allen holiday comedy at the Dublin Library; blankets welcome.",
-      "image": ""
-    },
-    {
-      "id": "cur-402c3c785840c4",
-      "title": "Kitka: Wintersongs, Comfort & Joy",
-      "start": "2026-12-20T16:00:00-08:00",
-      "end": "2026-12-20T18:00:00-08:00",
-      "venue": "Old First Church, 1751 Sacramento St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "http://www.kitka.org/events/2026/6/21/oakland-ca-garden-of-memory-at-the-chapel-of-the-chimes-6rltm-86rjz-8zk5p-xsb2f-b279r-34cf4",
-      "source": "Kitka Women's Vocal Ensemble",
-      "description": "The women's vocal ensemble's 26th annual Wintersongs concert: seasonal songs from Balkan, Baltic, Caucasian and Slavic traditions, sung in close harmony. The San Francisco stop of its regional tour.",
-      "image": ""
-    },
-    {
       "id": "cur-40bbdf9cfe2d85",
       "title": "Pok\u00e9mon Party at San Ramon Library",
       "start": "2026-12-21T14:00:00-08:00",
@@ -3304,21 +2962,6 @@
       "image": ""
     },
     {
-      "id": "cur-86d6c4a9f09cb4",
-      "title": "Invisalign Bay Area Women's Classic",
-      "start": "2026-12-20",
-      "end": null,
-      "venue": "Chase Center, 1 Warriors Way",
-      "city": "San Francisco",
-      "category": "Sports",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.chasecenter.com/news/invisalign-bay-area-womens-classic-announcement-20261220/",
-      "source": "Chase Center",
-      "description": "Women's college basketball doubleheader on one ticket: Cal vs. Nebraska and Stanford vs. Ohio State. Check Chase Center for game times.",
-      "image": ""
-    },
-    {
       "id": "cur-d3a2a295f383c1",
       "title": "San Francisco Is Unrivaled (3-on-3 women's basketball)",
       "start": "2027-01-11T19:00:00-08:00",
@@ -3346,40 +2989,6 @@
       "url": "https://sridattasaimandir.org/temple/calendar/upcoming-events/",
       "source": "Sri Datta Sai Temple",
       "description": "Monthly Ganesha observance on Bahula Chaturthi with abhishekam and archana. Check the temple calendar for puja timings.",
-      "image": ""
-    },
-    {
-      "id": "cur-6a757775663c65",
-      "title": "The Mother Hips Annual Holiday Show",
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "venue": "Great American Music Hall, 859 O'Farrell St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 34,
-        "max": 37,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://gamh.com/calendar/",
-      "source": "Great American Music Hall",
-      "description": "The Bay Area rock band's three-show holiday run: Fri Dec 18 and Sat Dec 19 at 8 p.m., plus an acoustic matinee Sun Dec 20 at 1 p.m. A three-show pass is available.",
-      "image": ""
-    },
-    {
-      "id": "cur-c4015d6dc2201a",
-      "title": "Alyssa Edwards: A Very Alyssa Christmas",
-      "start": "2026-12-20T19:00:00-08:00",
-      "end": null,
-      "venue": "The Castro Theatre, 429 Castro St",
-      "city": "San Francisco",
-      "category": "Arts & Theatre",
-      "price": null,
-      "isFree": false,
-      "url": "https://thecastro.com/events/alyssa-edwards-271220",
-      "source": "The Castro Theatre",
-      "description": "Drag star Alyssa Edwards hosts a holiday show with special guest Lady Camden. 18+.",
       "image": ""
     },
     {
@@ -3676,36 +3285,6 @@
       "image": ""
     },
     {
-      "id": "cur-71f6b05c9d904d",
-      "title": "Fungus Among Us: Fungus Walk at Sycamore Grove",
-      "start": "2026-12-20T10:00:00-08:00",
-      "end": "2026-12-20T11:00:00-08:00",
-      "venue": "Sycamore Grove Park (Arroyo Rd entrance), 5049 Arroyo Rd",
-      "city": "Livermore",
-      "category": "Family",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://www.larpd.org/2026-12-20-larpd-lpl-fungus-among-us",
-      "source": "Livermore Area Recreation and Park District",
-      "description": "About a one-mile, partly off-trail walk with LARPD and the Livermore Public Library to spot winter fungi. For adults and teens; expect mud. Registration required (925-373-5505).",
-      "image": ""
-    },
-    {
-      "id": "cur-a1b104565c9ec6",
-      "title": "Ranger Program: Gift of Nature",
-      "start": "2026-12-20T10:00:00-08:00",
-      "end": "2026-12-20T12:00:00-08:00",
-      "venue": "Sycamore Grove Park (Wetmore Rd entrance), 1501 Wetmore Rd",
-      "city": "Livermore",
-      "category": "Family",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://www.larpd.org/2026-12-20-ranger-program-gift-of-nature",
-      "source": "Livermore Area Recreation and Park District",
-      "description": "Community gathering at the Native Garden by the Wetmore entrance with nature tabling, holiday card-making and drop-in ranger walks at 10, 10:45 and 11:30 a.m. Annual park passes on sale as gifts.",
-      "image": ""
-    },
-    {
       "id": "cur-fa92aa169a0f18",
       "title": "Ranger Program: River Otter Talk & Hike",
       "start": "2026-12-30T12:00:00-08:00",
@@ -3951,21 +3530,6 @@
       "url": "https://events.humanitix.com/bridging-the-gap-an-evening-of-indian-music",
       "source": "San Francisco Dharma Collective",
       "description": "Hindustani classical concert in the Mission: Ali Akbar College of Music artists Nazan Aktas (cello) and William Rossel (tabla) play afternoon and evening ragas in the Maihar and Lucknow gharana styles. In person only.",
-      "image": ""
-    },
-    {
-      "id": "cur-4060065b408187",
-      "title": "Allman Betts Family Revival: A Decade of Revival",
-      "start": "2026-12-19T19:30:00-08:00",
-      "end": "2026-12-20T23:00:00-08:00",
-      "venue": "The Fillmore, 1805 Geary Blvd",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.livenation.com/event/G5vYZ_8n0QnDC/allman-betts-family-revival-a-decade-of-revival",
-      "source": "The Fillmore",
-      "description": "Two nights (Dec 19-20, 7:30 p.m.) of the all-star Allman Brothers Band tribute led by Devon Allman and Duane Betts, celebrating ten years of the Revival.",
       "image": ""
     },
     {
@@ -4586,25 +4150,6 @@
       "url": "https://mcceastbay.org/event/pre-ramadan-bazar-family-festival-2027/",
       "source": "Muslim Community Center - East Bay",
       "description": "MCC East Bay's 11th annual pre-Ramadan bazaar in the center's parking lot, with a wide mix of vendors and family activities. Free.",
-      "image": ""
-    },
-    {
-      "id": "cur-8c33d210c196af",
-      "title": "Ramones X ft. Davey Havok",
-      "start": "2026-12-20T20:30:00-08:00",
-      "end": null,
-      "venue": "The Chapel, 777 Valencia St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 25,
-        "max": 30,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.thechapelsf.com/music/",
-      "source": "The Chapel",
-      "description": "Davey Havok of AFI fronts a Ramones tribute with Josh James, Brian McGee and Valeriano Saucedo; Living Eyes open. This is the second night (Dec 19 is sold out). All ages; doors 7:30 p.m.",
       "image": ""
     },
     {
@@ -6382,21 +5927,6 @@
       "image": ""
     },
     {
-      "id": "cur-77f2952590c51e",
-      "title": "Lorraine Hansberry Theatre: Soulful Christmas",
-      "start": "2026-12-17",
-      "end": "2026-12-20",
-      "venue": "Fort Mason Center for Arts & Culture, Southside Theater, 2 Marina Blvd",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://magictheatre.org/calendar/a-rashomon-j2a8z",
-      "source": "Magic Theatre",
-      "description": "The 12th year of Lorraine Hansberry Theatre's holiday concert, led by Dr. Yvonne Cobbs, with Christmas songs done as standards, R&B and gospel. Directed by Margo Hall.",
-      "image": ""
-    },
-    {
       "id": "cur-2d2b94cfd9d80a",
       "title": "Pollinated: A Salon Series at Magic Theatre",
       "start": "2027-01-27T19:00:00-08:00",
@@ -6409,21 +5939,6 @@
       "url": "https://magictheatre.org/calendar/pollinated",
       "source": "Magic Theatre",
       "description": "A new monthly salon on the fourth Wednesday, where artists, scientists, writers, activists and others talk outside their usual fields. 7 to 9:30 p.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-0254a20ad0d4f1",
-      "title": "SFMOMA Family Studio: Let's Build! (Dec 20)",
-      "start": "2026-12-20T10:00:00-08:00",
-      "end": "2026-12-20T13:00:00-08:00",
-      "venue": "SFMOMA, 151 Third St (Floor 2, Koret Education Center)",
-      "city": "San Francisco",
-      "category": "Family",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://www.sfmoma.org/event/family-studio-lets-build/",
-      "source": "SFMOMA",
-      "description": "Kids build a tiny dream house from SCRAP materials, inspired by the Building Outlaws show. Also a book raffle and blocks to play with. Free, no museum ticket needed.",
       "image": ""
     },
     {
@@ -8223,21 +7738,6 @@
       "image": ""
     },
     {
-      "id": "cur-04909e9fd6c279",
-      "title": "Tony Johnson's 230 Jones Street Literary Jazz Band",
-      "start": "2026-12-20T17:00:00-08:00",
-      "end": "2026-12-20T19:00:00-08:00",
-      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": "Sliding scale",
-      "isFree": false,
-      "url": "https://birdbeckett.com/event/230-jones-street_2026-12-20/",
-      "source": "Bird & Beckett Books & Records",
-      "description": "Tony Johnson's 230 Jones Street Literary Jazz Band, which plays Bird & Beckett three times a year, brings swing-to-bop jazz to the Sunday happy hour with Charlie McCarthy (tenor sax), Sam Cady (piano), Chuck Bennett (bass) and Johnson on drums. Sliding scale, BYOB, all ages.",
-      "image": ""
-    },
-    {
       "id": "cur-17eb23cc350a8e",
       "title": "Duncan James Memorial Quintet feat. Ned Boynton",
       "start": "2026-12-26T19:30:00-08:00",
@@ -8901,6 +8401,138 @@
       "url": "https://www.lvwine.org/events/2027/1/January.html",
       "source": "Livermore Valley Wine Community",
       "description": "Free Friday evening of live music by Against the Grain at Wood Family Vineyards; reservations required (credit card held, $10 no-show fee). Wine by the glass or bottle.",
+      "image": ""
+    },
+    {
+      "id": "cur-655303b9258c0720",
+      "title": "Howie Day",
+      "start": "2027-02-19T19:30:00-08:00",
+      "end": null,
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://almostfamous.wine/shows/",
+      "source": "Almost Famous Wine Company",
+      "description": "Singer-songwriter Howie Day, known for hits like 'Collide' and 'She Says', performs live at Almost Famous Wine Company. Show 7:30 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-9b6ca97a4ce156f3",
+      "title": "Creatures of Impulse | Face-Off 2027 (Feb 19)",
+      "start": "2027-02-19T19:00:00-08:00",
+      "end": null,
+      "venue": "Firehouse Arts Center, 4444 Railroad Ave",
+      "city": "Pleasanton",
+      "category": "Comedy",
+      "price": {
+        "min": 8,
+        "max": 8,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.firehousearts.org/calendar-event/creatures-of-impulse-face-off-2027/2027-02-19/",
+      "source": "Firehouse Arts Center",
+      "description": "The City of Pleasanton's improv troupe Creatures of Impulse returns with Face-Off, a high-energy improv showdown against local troupes in the quick-fire, game-based style of Whose Line Is It Anyway?, with audience participation and prizes. $8 (includes a $3 processing fee).",
+      "image": ""
+    },
+    {
+      "id": "cur-61b443011feeec0f",
+      "title": "Kids Night Out (Feb 19)",
+      "start": "2027-02-19T18:30:00-08:00",
+      "end": "2027-02-19T22:00:00-08:00",
+      "venue": "Valley Oak Room, 420 Front Street",
+      "city": "Danville",
+      "category": "Family",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.danville.ca.gov/Calendar.aspx?EID=4179",
+      "source": "Town of Danville",
+      "description": "Drop-off evening for kids whose parents want a night out, with games, crafts and a movie run by Town recreation staff. Register with the Town.",
+      "image": ""
+    },
+    {
+      "id": "cur-dd833b4a36c2af4a",
+      "title": "Teen Craft Party (Feb 19)",
+      "start": "2027-02-19T18:00:00-08:00",
+      "end": "2027-02-19T20:00:00-08:00",
+      "venue": "Teen Center at Los Cerros Middle School, 968 Blemer Rd",
+      "city": "Danville",
+      "category": "Family",
+      "price": null,
+      "isFree": true,
+      "url": "https://www.danville.ca.gov/Calendar.aspx?EID=4173",
+      "source": "Town of Danville",
+      "description": "Hangout for teens: help prep craft supplies for Town special events while earning volunteer hours, with music, snacks, pizza and drinks.",
+      "image": ""
+    },
+    {
+      "id": "cur-d52b17b8ca3af8ab",
+      "title": "Tommy Davidson at Tommy T's",
+      "start": "2027-02-19T19:30:00-08:00",
+      "end": "2027-02-21T21:00:00-08:00",
+      "venue": "Tommy T's Comedy Club, 5104 Hopyard Rd",
+      "city": "Pleasanton",
+      "category": "Comedy",
+      "price": null,
+      "isFree": false,
+      "url": "https://tommyts-com.seatengine.com/shows/393147",
+      "source": "Tommy T's Pleasanton",
+      "description": "Comedian and actor Tommy Davidson headlines a special event weekend: Fri Feb 19 7:30 & 9:45pm, Sat Feb 20 7 & 9:45pm, Sun Feb 21 7pm. Two-item food/drink minimum.",
+      "image": ""
+    },
+    {
+      "id": "cur-ce393b56ed351044",
+      "title": "International Guitar Night",
+      "start": "2027-02-19T20:00:00-08:00",
+      "end": null,
+      "venue": "Bankhead Theater, 2400 First St",
+      "city": "Livermore",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://livermorearts.org/events/international-guitar-night/",
+      "source": "Livermore Valley Arts",
+      "description": "International Guitar Night returns for its 16th consecutive year at the Bankhead with acoustic guitarists Luca Stricagnoli (Italy), Minnie Marks (Australia), Roxane Elfasci (France) and Grammy-winning Hawaiian slack key artist Jimi Kimo West. 8 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-c73cc27c1344adde",
+      "title": "Sound Bath at the Ruth Bancroft Garden (Feb 16)",
+      "start": "2027-02-16T18:00:00-08:00",
+      "end": "2027-02-16T19:00:00-08:00",
+      "venue": "The Ruth Bancroft Garden & Nursery, 1552 Bancroft Rd",
+      "city": "Walnut Creek",
+      "category": "Community",
+      "price": {
+        "min": 35,
+        "max": 52,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.ruthbancroftgarden.org/event/sound-bath-2-16/",
+      "source": "The Ruth Bancroft Garden & Nursery",
+      "description": "An hour of meditative sound bath with Bay Area Sound Bath in the dry garden. Arrive up to 30 minutes early to stroll the grounds; bring a mat and blanket if you have them. $35-$52.",
+      "image": ""
+    },
+    {
+      "id": "cur-c43ced0257c92348",
+      "title": "Mavis Staples",
+      "start": "2027-02-19T19:30:00-08:00",
+      "end": "2027-02-21T21:00:00-08:00",
+      "venue": "Miner Auditorium, SFJAZZ Center, 201 Franklin St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 55,
+        "max": 155,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.sfjazz.org/tickets/productions/26-27/mavis-staples/",
+      "source": "SFJAZZ",
+      "description": "Five-time Grammy winner and soul and gospel icon Mavis Staples plays three nights at SFJAZZ: Fri and Sat 7:30 p.m., Sun 7 p.m. $55-$155.",
       "image": ""
     }
   ]
