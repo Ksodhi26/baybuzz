@@ -1,6 +1,6 @@
 {
-  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-21 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-21",
+  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-22 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
+  "lastVerified": "2026-12-22",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -320,21 +320,6 @@
       "url": "https://www.lesherartscenter.org/Home/Components/Calendar/Event/21054/3094",
       "source": "Lesher Center for the Arts",
       "description": "Fantasy Forum Actors Ensemble's immersive holiday tradition: an elf leads families through Santa's workshop to help Mrs. Claus, then into Santa's office for a private visit and photos. Reserve a timed visit for up to six people.",
-      "image": ""
-    },
-    {
-      "id": "cur-38d80cf6d60da2",
-      "title": "An Evening with Peter Billingsley and A Christmas Story",
-      "start": "2026-12-21T19:30:00-08:00",
-      "end": null,
-      "venue": "Bankhead Theater, 2400 First St",
-      "city": "Livermore",
-      "category": "Film",
-      "price": null,
-      "isFree": false,
-      "url": "https://livermorearts.org/events/an-evening-with-peter-billingsley/",
-      "source": "Livermore Valley Arts",
-      "description": "Screening of A Christmas Story followed by a conversation and audience Q&A with Peter Billingsley, who played Ralphie.",
       "image": ""
     },
     {
@@ -959,21 +944,6 @@
       "url": "https://peoplescircustheatre.org/reindeer-games",
       "source": "People's Circus Theatre",
       "description": "Fourth year of the family holiday circus show mixing interactive games, circus acts and a story about Santa's reindeer. Previews Dec 15-16 at 7 p.m.; shows Dec 19-20, 22-23 and 26-27 at 11 a.m. and 2 p.m. About 90 minutes, all ages. Tickets from $20.",
-      "image": ""
-    },
-    {
-      "id": "cur-d407987c6778cd",
-      "title": "San Francisco Girls Chorus: Annual Winter Concert",
-      "start": "2026-12-21T19:00:00-08:00",
-      "end": "2026-12-21T20:00:00-08:00",
-      "venue": "Davies Symphony Hall, 201 Van Ness Ave",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.sfgirlschorus.org/performances",
-      "source": "San Francisco Girls Chorus",
-      "description": "The chorus's winter tradition returns to Davies Symphony Hall for an evening of seasonal songs and choral music.",
       "image": ""
     },
     {
@@ -1767,21 +1737,6 @@
       "id": "cur-3bca169284193b"
     },
     {
-      "id": "cur-e87e446c0e6452",
-      "title": "A Brass and Organ Christmas",
-      "start": "2026-12-21T19:30:00-08:00",
-      "end": "2026-12-21T21:00:00-08:00",
-      "venue": "Grace Cathedral, 1100 California St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://gracecathedral.org/calendar-events/a-brass-and-organ-christmas-2/",
-      "source": "Grace Cathedral",
-      "description": "The Bay Brass, made up of players from the SF Symphony, Ballet and Opera orchestras, plays old and new holiday music with the cathedral's 7,466-pipe organ.",
-      "image": ""
-    },
-    {
       "id": "cur-3ddca95cdc8f78",
       "title": "SF Symphony Chamber Series: Schumann & Shostakovich",
       "start": "2027-01-17T14:00:00-08:00",
@@ -1839,21 +1794,6 @@
       "url": "https://valleyconcertchorale.org/public-events",
       "source": "Valley Concert Chorale",
       "description": "Benefit piano recital by Daniel Glover remembering Beethoven, presented by Valley Concert Chorale.",
-      "image": ""
-    },
-    {
-      "id": "cur-6d6db225e7bd2b",
-      "title": "Winter Craft Festival at Dublin Library",
-      "start": "2026-12-21T15:00:00-08:00",
-      "end": "2026-12-21T17:00:00-08:00",
-      "venue": "Dublin Library, 200 Civic Plaza",
-      "city": "Dublin",
-      "category": "Family",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://aclibrary.bibliocommons.com/v2/events/6ae92872901b02002cc6fe43",
-      "source": "Alameda County Library",
-      "description": "Make a last-minute handmade gift, with a wrapping station and goody bags for all, while supplies last.",
       "image": ""
     },
     {
@@ -2215,21 +2155,6 @@
       "url": "https://www.harlemglobetrotters.com/world-tour/schedule/chase-center/",
       "source": "Harlem Globetrotters",
       "description": "The Globetrotters bring their trick shots, dunks and fan-interactive comedy basketball to Chase Center. Doors open an hour early for a pre-game party, and every ticket includes the post-game autograph session.",
-      "image": ""
-    },
-    {
-      "id": "cur-9a4365e2ba5dea",
-      "title": "Solstice Bells at Grace Cathedral",
-      "start": "2026-12-21T12:30:00-08:00",
-      "end": "2026-12-21T13:20:00-08:00",
-      "venue": "Grace Cathedral plaza, 1100 California St",
-      "city": "San Francisco",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://gracecathedral.org/calendar-events/solstice-bells/",
-      "source": "Grace Cathedral",
-      "description": "Mark the winter solstice with a carillon piece written for the global Solstice Bells project. Everyone is invited to gather on the plaza and bring a bell to ring along.",
       "image": ""
     },
     {
@@ -2639,21 +2564,6 @@
       "image": ""
     },
     {
-      "id": "cur-40bbdf9cfe2d85",
-      "title": "Pok\u00e9mon Party at San Ramon Library",
-      "start": "2026-12-21T14:00:00-08:00",
-      "end": "2026-12-21T15:00:00-08:00",
-      "venue": "San Ramon Library, 100 Montgomery St",
-      "city": "San Ramon",
-      "category": "Family",
-      "price": null,
-      "isFree": true,
-      "url": "https://ccclib.bibliocommons.com/v2/events/6aff88eec58b38184c07e4ce",
-      "source": "Contra Costa County Library",
-      "description": "Kids bring cards to trade and play (starter packs provided for those without), with costumes encouraged, a craft and bingo. No registration needed.",
-      "image": ""
-    },
-    {
       "id": "cur-1cc2774eb79d79",
       "title": "The Great Holiday Escape: Teen & Adult Escape Room",
       "start": "2026-12-29T10:00:00-08:00",
@@ -2989,21 +2899,6 @@
       "url": "https://sridattasaimandir.org/temple/calendar/upcoming-events/",
       "source": "Sri Datta Sai Temple",
       "description": "Monthly Ganesha observance on Bahula Chaturthi with abhishekam and archana. Check the temple calendar for puja timings.",
-      "image": ""
-    },
-    {
-      "id": "cur-9df1f90b0ca2d0",
-      "title": "Bitter Christmas (Pedro Almod\u00f3var)",
-      "start": "2026-12-21T19:30:00-08:00",
-      "end": null,
-      "venue": "The Castro Theatre, 429 Castro St",
-      "city": "San Francisco",
-      "category": "Film",
-      "price": null,
-      "isFree": false,
-      "url": "https://thecastro.com/events/bitter-christmas-261221",
-      "source": "The Castro Theatre",
-      "description": "Screening of Pedro Almod\u00f3var's Bitter Christmas, in Spanish with English subtitles. Rated R.",
       "image": ""
     },
     {
@@ -4956,21 +4851,6 @@
       "url": "https://livermoretemple.org/cms/wp-content/uploads/2026/12/dhanurmasapuja-andalkalyanam.pdf",
       "source": "Shiva-Vishnu Temple (HCCC)",
       "description": "The celestial wedding of Goddess Andal closes the temple's month of Dhanurmasa puja (daily 10 a.m. Thiruppavai worship, Dec 15-Jan 13). Edurkolu at 3 p.m., unjal seva 3:30, kalyanotsavam 4 p.m., prasadam 5:30.",
-      "image": ""
-    },
-    {
-      "id": "cur-a385424df7cfa8",
-      "title": "Pradosha Puja at Sri Datta Sai Temple (Dec 21)",
-      "start": "2026-12-21T19:00:00-08:00",
-      "end": null,
-      "venue": "Sri Datta Sai Temple, 1901 San Ramon Valley Blvd",
-      "city": "San Ramon",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://sridattasaimandir.org/temple/calendar/upcoming-events/",
-      "source": "Sri Datta Sai Temple",
-      "description": "Shiva Pradosha puja with abhishekam and archana at sunset on trayodashi, the 13th lunar day; usually begins around 7 p.m.",
       "image": ""
     },
     {
@@ -8533,6 +8413,89 @@
       "url": "https://www.sfjazz.org/tickets/productions/26-27/mavis-staples/",
       "source": "SFJAZZ",
       "description": "Five-time Grammy winner and soul and gospel icon Mavis Staples plays three nights at SFJAZZ: Fri and Sat 7:30 p.m., Sun 7 p.m. $55-$155.",
+      "image": ""
+    },
+    {
+      "id": "cur-5eb49f06f311b42d",
+      "title": "SF Chinese New Year Parade",
+      "start": "2027-02-20T17:15:00-08:00",
+      "end": null,
+      "venue": "Starts at 2nd & Market St",
+      "city": "San Francisco",
+      "category": "Festivals",
+      "price": null,
+      "isFree": true,
+      "url": "https://chineseparade.com/",
+      "source": "Chinese Chamber of Commerce of San Francisco",
+      "description": "One of the few remaining illuminated night parades in North America and the biggest Lunar New Year parade outside Asia, with dancers, dragons, floats and more, stepping off at 5:15 p.m. from 2nd and Market and ending at Kearny and Columbus. Free to watch along the route; bleacher tickets available.",
+      "image": ""
+    },
+    {
+      "id": "cur-87040a434de5b3f2",
+      "title": "Chinese New Year Community Street Fair",
+      "start": "2027-02-20T10:00:00-08:00",
+      "end": "2027-02-21T17:00:00-08:00",
+      "venue": "Grant Ave between California St and Broadway, Chinatown",
+      "city": "San Francisco",
+      "category": "Festivals",
+      "price": null,
+      "isFree": true,
+      "url": "https://chineseparade.com/communityfair/",
+      "source": "Chinese Chamber of Commerce of San Francisco",
+      "description": "Weekend street fair in Chinatown with more than 120 booths and concessions, plus folk dancing, opera, drumming and more on the entertainment stage, and photo ops with giant puppets and the parade dragon. Sat 10 a.m.-4:30 p.m., Sun 9 a.m.-5 p.m.; non-smoking event.",
+      "image": ""
+    },
+    {
+      "id": "cur-f228d905cbdfe9a5",
+      "title": "Diablo Ballet: A Midsummer Night's Dream",
+      "start": "2027-02-12T19:30:00-08:00",
+      "end": "2027-02-13T19:30:00-08:00",
+      "venue": "Lesher Center for the Arts",
+      "city": "Walnut Creek",
+      "category": "Arts & Theatre",
+      "price": null,
+      "isFree": false,
+      "url": "https://diabloballet.org/a-midsummer-nights-dream/",
+      "source": "Diablo Ballet",
+      "description": "Diablo Ballet performs Julia Adam's A Midsummer Night's Dream, set to Mendelssohn, alongside Balanchine's Valse Fantaisie and Paul Taylor's Company B. Feb 12 at 7:30 p.m.; Feb 13 at 2 p.m. and 7:30 p.m. Early-bird pricing ends Jan 13.",
+      "image": ""
+    },
+    {
+      "id": "cur-3e88ee584ada67f3",
+      "title": "Jewelry Making Workshop \u2013 Epoxy Clay and Hearts (Jan 16)",
+      "start": "2027-01-16T10:00:00-08:00",
+      "end": "2027-01-16T12:00:00-08:00",
+      "venue": "Bothwell Arts Center, 2466 8th St",
+      "city": "Livermore",
+      "category": "Arts",
+      "price": {
+        "min": 55,
+        "max": 55,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://livermorearts.org/events/jewelry-making-workshop-jan-2027/",
+      "source": "Livermore Valley Arts",
+      "description": "Adults-only (18+) workshop making hearts from epoxy clay rolled in seed beads, with heart pendants to decorate on an epoxy clay background. All materials included; $55.",
+      "image": ""
+    },
+    {
+      "id": "cur-ea52193ccad0bc49",
+      "title": "Jewelry Making Workshop \u2013 Intro to Jewelry Making (Feb 20)",
+      "start": "2027-02-20T10:00:00-08:00",
+      "end": "2027-02-20T12:00:00-08:00",
+      "venue": "Bothwell Arts Center, 2466 8th St",
+      "city": "Livermore",
+      "category": "Arts",
+      "price": {
+        "min": 55,
+        "max": 55,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://livermorearts.org/events/jewelry-making-workshop-feb-2027/",
+      "source": "Livermore Valley Arts",
+      "description": "Adults-only (18+) beginner workshop making pendants, earrings and/or bracelets while practicing pliers work with jump rings, clasps, chains and connectors. All materials provided; $55.",
       "image": ""
     }
   ]
