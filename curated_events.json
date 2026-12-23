@@ -1,6 +1,6 @@
 {
-  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-22 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-22",
+  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-23 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
+  "lastVerified": "2026-12-23",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -320,74 +320,6 @@
       "url": "https://www.lesherartscenter.org/Home/Components/Calendar/Event/21054/3094",
       "source": "Lesher Center for the Arts",
       "description": "Fantasy Forum Actors Ensemble's immersive holiday tradition: an elf leads families through Santa's workshop to help Mrs. Claus, then into Santa's office for a private visit and photos. Reserve a timed visit for up to six people.",
-      "image": ""
-    },
-    {
-      "id": "cur-bee4e040c7ee27",
-      "title": "Combo Tezeta: Cumbia Christmas",
-      "start": "2026-12-22T19:00:00-08:00",
-      "end": null,
-      "venue": "SFJAZZ Center, 201 Franklin St (Joe Henderson Lab)",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 30,
-        "max": 50,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/combo-tezeta/",
-      "source": "SFJAZZ",
-      "description": "East Bay seven-piece Combo Tezeta plays a holiday set of instrumental cumbias, chichas and musica tropical. Sets at 7 and 8:30 p.m.; pay-what-you-wish general admission.",
-      "image": ""
-    },
-    {
-      "id": "cur-98926d9a243b4a",
-      "title": "Campana Sobre Campana: Christmas in Mexico",
-      "start": "2026-12-22T19:30:00-08:00",
-      "end": null,
-      "venue": "Bankhead Theater, 2400 First St",
-      "city": "Livermore",
-      "category": "Music",
-      "price": "Tickets required",
-      "isFree": false,
-      "url": "https://livermorearts.org/events/campana-sobre-campana/",
-      "source": "Livermore Valley Arts",
-      "description": "Mariachi Garibaldi de Jaime Cu\u00e9llar and Ballet Folkl\u00f3rico del R\u00edo Grande celebrate Posadas, the Reyes Magos and Mexican holiday traditions.",
-      "image": ""
-    },
-    {
-      "id": "cur-5eb7a8ff08d3f0",
-      "title": "Holidays with the Tommy Dorsey Orchestra",
-      "start": "2026-12-22T19:30:00-08:00",
-      "end": null,
-      "venue": "Davies Symphony Hall, 201 Van Ness Ave",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Tommy-Dorsey-Orchestra",
-      "source": "San Francisco Symphony",
-      "description": "The Tommy Dorsey Orchestra, led by Jeff Bush with vocalist Hayden Grove, swings through holiday favorites (the Symphony does not perform).",
-      "image": ""
-    },
-    {
-      "id": "cur-84ed457fc1a8ec",
-      "title": "Maurice MOBETTA Brown Holiday Spectacular",
-      "start": "2026-12-22T19:30:00-08:00",
-      "end": null,
-      "venue": "SFJAZZ Center (Miner Auditorium), 201 Franklin St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 45,
-        "max": 85,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/maurice-mobetta-brown-holiday-spectacular/",
-      "source": "SFJAZZ",
-      "description": "Trumpeter Maurice \"Mobetta\" Brown brings his jazz, funk and hip-hop holiday jam to SFJAZZ, with a dance floor option; $45-$85.",
       "image": ""
     },
     {
@@ -3943,21 +3875,6 @@
       "image": ""
     },
     {
-      "id": "cur-7bae12c64717b1",
-      "title": "Torpedo Wharf + Otoliths + Send for Help",
-      "start": "2026-12-22T20:00:00-08:00",
-      "end": null,
-      "venue": "Brick & Mortar Music Hall, 1710 Mission St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.brickandmortarmusic.com/",
-      "source": "Brick & Mortar Music Hall",
-      "description": "Three-band local bill just before Christmas. Doors 7:30 p.m., show 8 p.m.; all ages.",
-      "image": ""
-    },
-    {
       "id": "cur-99ac9417f5bdc7",
       "title": "La Reezy: Skiddle Bandana Tour",
       "start": "2027-01-16T21:00:00-08:00",
@@ -4355,25 +4272,6 @@
       "url": "https://www.greatstartheater.org/champagne-cabaret-holiday/web",
       "source": "Great Star Theater",
       "description": "A grown-up holiday circus-cabaret in Chinatown's century-old theater, about Santa landing in the wrong chimney. Select dates Dec 10-Jan 2 (including NYE); doors 7 p.m., show 8 p.m., about 90 minutes. Ages 18+.",
-      "image": ""
-    },
-    {
-      "id": "cur-16aaa6377d9b74",
-      "title": "Who Slew Auntie Roo? Holiday Horror Movie Party",
-      "start": "2026-12-22T20:00:00-08:00",
-      "end": "2026-12-22T22:00:00-08:00",
-      "venue": "Great Star Theater, 636 Jackson St",
-      "city": "San Francisco",
-      "category": "Film",
-      "price": {
-        "min": 25,
-        "max": 25,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.greatstartheater.org/who-slew-auntie-roo/web",
-      "source": "Great Star Theater",
-      "description": "DJ Dank's Movie Party screens the 1972 Shelley Winters horror film with trivia, prizes and holiday drag performances. $25; 21+.",
       "image": ""
     },
     {
@@ -8496,6 +8394,96 @@
       "url": "https://livermorearts.org/events/jewelry-making-workshop-feb-2027/",
       "source": "Livermore Valley Arts",
       "description": "Adults-only (18+) beginner workshop making pendants, earrings and/or bracelets while practicing pliers work with jump rings, clasps, chains and connectors. All materials provided; $55.",
+      "image": ""
+    },
+    {
+      "id": "cur-42199bd0adc5d054",
+      "title": "Social Affair Trivia Night (Feb 4)",
+      "start": "2027-02-04T19:00:00-08:00",
+      "end": "2027-02-04T22:00:00-08:00",
+      "venue": "Social Affair, City Center Bishop Ranch, 6000 Bollinger Canyon Rd",
+      "city": "San Ramon",
+      "category": "Nightlife",
+      "price": null,
+      "isFree": false,
+      "url": "https://citycenterbishopranch.com/events/social-affair-trivia-night-6/",
+      "source": "City Center Bishop Ranch",
+      "description": "Team trivia night with drinks at Social Affair; winning team takes home a bottle and bragging rights.",
+      "image": ""
+    },
+    {
+      "id": "cur-80c6090ae05e6ef5",
+      "title": "Kids Day Out (Jan 4)",
+      "start": "2027-01-04T09:00:00-08:00",
+      "end": "2027-01-04T15:00:00-08:00",
+      "venue": "Swain House, 1025 La Gonda Way",
+      "city": "Danville",
+      "category": "Family",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.danville.ca.gov/Calendar.aspx?EID=4174",
+      "source": "Town of Danville",
+      "description": "School-break day camp run by Town recreation staff with season-themed arts and crafts, games and activities. Pre-registration required.",
+      "image": ""
+    },
+    {
+      "id": "cur-e3a9ebec796dfdd0",
+      "title": "Aca-word: Bay Area A Cappella",
+      "start": "2027-01-16T19:30:00-08:00",
+      "end": "2027-01-16T21:15:00-08:00",
+      "venue": "Lesher Center for the Arts, 1601 Civic Dr",
+      "city": "Walnut Creek",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.lesherartscenter.org/events/music",
+      "source": "Lesher Center for the Arts",
+      "description": "A Bay Area a cappella showcase of pop hits, with the audience encouraged to dance and sing along. 7:30 to 9:15 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-c230cc1003eec830",
+      "title": "Tony LaRussa's Stars to the Rescue",
+      "start": "2027-01-30T19:00:00-08:00",
+      "end": "2027-01-30T21:30:00-08:00",
+      "venue": "Lesher Center for the Arts, 1601 Civic Dr",
+      "city": "Walnut Creek",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.lesherartscenter.org/events/music",
+      "source": "Lesher Center for the Arts",
+      "description": "An evening of entertainment supporting animal welfare with Tony La Russa's Rescue Champions. 7 to 9:30 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-06e34b1cae30725f",
+      "title": "Billy Nation: The Music of Billy Joel",
+      "start": "2027-02-20T19:30:00-08:00",
+      "end": "2027-02-20T21:30:00-08:00",
+      "venue": "Lesher Center for the Arts, 1601 Civic Dr",
+      "city": "Walnut Creek",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.lesherartscenter.org/events/music",
+      "source": "Lesher Center for the Arts",
+      "description": "A tribute concert celebrating the music of Billy Joel. 7:30 to 9:30 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-4d0550917171bfda",
+      "title": "Family Concert: Our Natural World",
+      "start": "2027-02-21T14:00:00-08:00",
+      "end": "2027-02-21T15:00:00-08:00",
+      "venue": "Lesher Center for the Arts, 1601 Civic Dr",
+      "city": "Walnut Creek",
+      "category": "Family",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.lesherartscenter.org/events/family",
+      "source": "Lesher Center for the Arts",
+      "description": "A family concert featuring music from Jurassic Park, Carnival of the Animals and more. 2 to 3 p.m.",
       "image": ""
     }
   ]
