@@ -1,0 +1,4 @@
+# Stockton is outside the Bay Area: its old city page now points to the city hub.
+/events/stockton /events/ 301
+/events/stockton/ /events/ 301
+/events/stockton/index.html /events/ 301

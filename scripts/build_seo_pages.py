@@ -12,6 +12,12 @@ Writes (all committed to the repo, served as-is by Cloudflare Pages):
 Run from anywhere:  python scripts/build_seo_pages.py
 Only uses the Python standard library. Re-running it deletes and rebuilds the generated folders,
 so cities that drop below the threshold disappear cleanly.
+
+Published-page registry (scripts/published_city_pages.json): once a Bay Area city page (or its
+kid-friendly / free-events page) has been published, it stays published even if the city's upcoming
+event count later dips below the threshold. This keeps URLs that Google has seen in sitemap.xml from
+turning into 404s. Pages with no upcoming events show a short "nothing listed right now" note plus
+links to nearby cities. Cities outside the Bay Area (see EXCLUDED_CITIES) never get a page.
 """
 from __future__ import annotations
 
@@ -36,6 +42,8 @@ MIN_SUBPAGE_EVENTS = 5      # kid-friendly / free pages need at least this many 
 LIST_LIMIT = 40             # events rendered as HTML per page
 JSONLD_LIMIT = 10           # events described with schema.org Event JSON-LD per page
 GENERATED_DIRS = ["events", "kid-friendly", "free-events", "this-weekend"]
+REGISTRY = Path(__file__).resolve().parent / "published_city_pages.json"
+EXCLUDED_CITIES = {"Stockton"}   # not in the Bay Area; /events/stockton/ 301s to /events/ via _redirects
 
 CATEGORY_EMOJI = {
     "Music": "🎸", "Sports": "🏟️", "Arts & Theatre": "🎭", "Family": "🎈", "Comedy": "🤣",
@@ -451,9 +459,35 @@ def main() -> int:
     for e in events:
         if e.get("city"):
             by_city.setdefault(e["city"], []).append(e)
-    cities = [c for c in CORE_CITIES] + sorted(
+    # Registry of pages published before: seeded from git history, grown automatically below, and
+    # merged with whatever city folders are on disk right now (before they are cleared).
+    registry: dict[str, set] = {}
+    if REGISTRY.exists():
+        for c, folders in json.loads(REGISTRY.read_text(encoding="utf-8")).items():
+            registry.setdefault(c, set()).update(folders)
+    disk_slugs: dict[str, set] = {}
+    for folder in ("events", "kid-friendly", "free-events"):
+        d = ROOT / folder
+        if d.exists():
+            for sub in d.iterdir():
+                if sub.is_dir() and (sub / "index.html").exists():
+                    disk_slugs.setdefault(sub.name, set()).add(folder)
+
+    known_names = set(CORE_CITIES) | set(registry) | set(by_city)
+    slug_to_name: dict[str, str] = {}
+    for c in sorted(known_names, key=lambda c: (c not in CORE_CITIES, c not in registry, c)):
+        slug_to_name.setdefault(slugify(c), c)
+    for slug, folders in disk_slugs.items():
+        c = slug_to_name.get(slug) or " ".join(w.capitalize() for w in slug.split("-"))
+        registry.setdefault(c, set()).update(folders)
+    for c in EXCLUDED_CITIES:
+        registry.pop(c, None)
+
+    qualifying = [c for c in CORE_CITIES] + sorted(
         (c for c, evs in by_city.items() if len(evs) >= MIN_CITY_EVENTS and c not in CORE_CITIES),
         key=lambda c: -len(by_city[c]))
+    kept = sorted((c for c in registry if c not in qualifying), key=lambda c: (-len(by_city.get(c, [])), c))
+    cities = [c for c in qualifying + kept if c not in EXCLUDED_CITIES]
     slugs = {c: slugify(c) for c in cities}
 
     wk = weekend_range(today)
@@ -469,8 +503,9 @@ def main() -> int:
     kid_pages, free_pages = {}, {}
     for c in cities:
         evs = by_city.get(c, [])
-        kid_pages[c] = sum(1 for e in evs if e["_kid"]) >= MIN_SUBPAGE_EVENTS
-        free_pages[c] = sum(1 for e in evs if e.get("isFree")) >= MIN_SUBPAGE_EVENTS
+        prev = registry.get(c, set())
+        kid_pages[c] = sum(1 for e in evs if e["_kid"]) >= MIN_SUBPAGE_EVENTS or "kid-friendly" in prev
+        free_pages[c] = sum(1 for e in evs if e.get("isFree")) >= MIN_SUBPAGE_EVENTS or "free-events" in prev
 
     city_links = [(c, f"/events/{slugs[c]}/") for c in cities]
 
@@ -539,7 +574,11 @@ def main() -> int:
                         else [("BayBuzz", "/"), ("Events", "/events/"), (c, f"/events/{s}/"), (crumb, None)]),
                 weekend=wk, weekend_label=weekend_label,
                 app_href=app, app_label="🔎 Open in the app", events=lst, today=today, intro=intro,
-                empty_msg=f"No upcoming events found in {esc(c)} right now — check back soon.",
+                empty_msg=(f"No upcoming {'' if kind is None else ('kid-friendly ' if kind == 'kid' else 'free ')}"
+                           f"events are listed in {esc(c)} right now — check back soon, or try "
+                           + (f'<a href="/events/{s}/">all events in {esc(c)}</a>, ' if kind is not None else "")
+                           + '<a href="/this-weekend/">this weekend around the Bay</a> or '
+                             '<a href="/events/">events in other Bay Area cities</a>.'),
                 link_groups=groups, updated=updated, total=total)))
 
     # this weekend
@@ -607,6 +646,18 @@ def main() -> int:
         sm.append(f"  <url>\n    <loc>{esc(SITE + p)}</loc>\n    <lastmod>{lastmod}</lastmod>\n    <changefreq>{freq}</changefreq>\n    <priority>{prio}</priority>\n  </url>")
     sm.append("</urlset>\n")
     (ROOT / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
+
+    # remember every page published by this run so it stays published later
+    for c in cities:
+        reg = registry.setdefault(c, set())
+        reg.add("events")
+        if kid_pages[c]:
+            reg.add("kid-friendly")
+        if free_pages[c]:
+            reg.add("free-events")
+    order = {"events": 0, "kid-friendly": 1, "free-events": 2}
+    REGISTRY.write_text(json.dumps({c: sorted(registry[c], key=order.get) for c in sorted(registry)},
+                                   indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     n_city = len(cities)
     print(f"SEO pages: {len(pages)} total — {n_city} city, {sum(kid_pages.values())} kid-friendly, "

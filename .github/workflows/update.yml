@@ -42,7 +42,7 @@ jobs:
         run: |
           git config user.name "baybuzz-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add events.json sitemap.xml
+          git add events.json sitemap.xml scripts/published_city_pages.json
           git add -A events/ kid-friendly/ free-events/ this-weekend/
           if git diff --cached --quiet; then
             echo "No changes to events.json or SEO pages."
