@@ -1,6 +1,6 @@
 {
-  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-23 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-23",
+  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-24 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
+  "lastVerified": "2026-12-24",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -229,40 +229,6 @@
       "image": ""
     },
     {
-      "id": "cur-2d75cb091d1417",
-      "title": "Lights of Livermore Trolley Tour",
-      "start": "2026-12-05T18:00:00-08:00",
-      "end": "2026-12-23T20:30:00-08:00",
-      "venue": "Livermore Wine Trolley, Downtown Livermore",
-      "city": "Livermore",
-      "category": "Family",
-      "price": {
-        "min": 35,
-        "max": 35,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.livermorewinetrolley.com/experiences/lights-of-livermore-family",
-      "source": "Livermore Wine Trolley",
-      "description": "About one-hour decorated trolley ride from downtown Livermore past popular holiday light displays. Nightly departures at 6 and 7:30 p.m., Dec 5-23; kids 4 and under ride free on a lap.",
-      "image": ""
-    },
-    {
-      "id": "cur-d6c677b0776709",
-      "title": "Center REP: A Christmas Carol",
-      "start": "2026-12-09",
-      "end": "2026-12-23",
-      "venue": "Lesher Center for the Arts",
-      "city": "Walnut Creek",
-      "category": "Arts & Theatre",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.centerrep.org/what-s-on/26-27-season/a-christmas-carol",
-      "source": "Center REP",
-      "description": "Center REP and AXIS Dance Company's digitally immersive adaptation by Harrison David Rivers, directed by Jared Mezzocchi, with young Tim Cratchit at center stage. About 2 hours; ages 6+.",
-      "image": ""
-    },
-    {
       "id": "cur-b067c3f9ee287d",
       "title": "Smuin's The Christmas Ballet",
       "start": "2026-12-10",
@@ -278,21 +244,6 @@
       "image": ""
     },
     {
-      "id": "cur-e7514bcfd2969f",
-      "title": "Grace Cathedral: A Cathedral Christmas",
-      "start": "2026-12-12",
-      "end": "2026-12-23",
-      "venue": "Grace Cathedral, 1100 California St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://gracecathedral.org/christmas/",
-      "source": "Grace Cathedral",
-      "description": "The Grace Cathedral Choir of Men and Boys with full orchestra and the 7,466-pipe organ. Dec 12, 13, 19 and 20 at 3 p.m.; Dec 23 at 7:30 p.m. About 90 minutes.",
-      "image": ""
-    },
-    {
       "id": "cur-022a2d9b3fbe1c",
       "title": "Ayyappa Maha Padi Puja Celebrations",
       "start": "2026-12-25T15:30:00-08:00",
@@ -305,70 +256,6 @@
       "url": "https://www.livermoretemple.org/",
       "source": "Shiva-Vishnu Temple (HCCC)",
       "description": "Afternoon-to-evening Maha Padi Puja for Lord Ayyappa, honoring the 18 sacred steps decorated with flowers and lamps. The highlight of the temple's Mandala season, at the Livermore Shiva-Vishnu Temple.",
-      "image": ""
-    },
-    {
-      "id": "cur-d84c080745f538",
-      "title": "A Visit to the North Pole",
-      "start": "2026-12-16",
-      "end": "2026-12-23T20:00:00-08:00",
-      "venue": "Lesher Center for the Arts, 1601 Civic Dr",
-      "city": "Walnut Creek",
-      "category": "Family",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.lesherartscenter.org/Home/Components/Calendar/Event/21054/3094",
-      "source": "Lesher Center for the Arts",
-      "description": "Fantasy Forum Actors Ensemble's immersive holiday tradition: an elf leads families through Santa's workshop to help Mrs. Claus, then into Santa's office for a private visit and photos. Reserve a timed visit for up to six people.",
-      "image": ""
-    },
-    {
-      "id": "cur-8bb04651bf9bc2",
-      "title": "The Grand Kyiv Ballet: The Nutcracker - Symphony of Lights",
-      "start": "2026-12-23T19:00:00-08:00",
-      "end": null,
-      "venue": "Palace of Fine Arts Theatre, 3301 Lyon St",
-      "city": "San Francisco",
-      "category": "Arts & Theatre",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.palaceoffinearts.org/event/the-grand-kyiv-ballet-presents-the-nutcracker-symphony-of-lights/",
-      "source": "Palace of Fine Arts Theatre",
-      "description": "Tchaikovsky's Nutcracker reimagined with glowing costumes and light design by the touring Grand Kyiv Ballet. Doors 6 p.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-9679da42841c5f",
-      "title": "Holly Jolly Pops with the SF Symphony",
-      "start": "2026-12-23T19:30:00-08:00",
-      "end": null,
-      "venue": "Davies Symphony Hall, 201 Van Ness Ave",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Holly-Jolly-Pops",
-      "source": "San Francisco Symphony",
-      "description": "Orchestra and Chorus holiday pops with vocalists Ashley Brown and Christian Dante White, plus a visit from Santa. Under-18 tickets half off.",
-      "image": ""
-    },
-    {
-      "id": "cur-0405bfaeafe6dc",
-      "title": "Marcus Shelby New Orchestra: Duke Ellington's Nutcracker Suite feat. Tiffany Austin",
-      "start": "2026-12-23T19:30:00-08:00",
-      "end": null,
-      "venue": "SFJAZZ Center, 201 Franklin St (Miner Auditorium)",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 55,
-        "max": 125,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/marcus-shelby-new-orchestra-nutcracker-suite/",
-      "source": "SFJAZZ",
-      "description": "Bassist Marcus Shelby's big band plays Ellington and Strayhorn's 1960 jazz Nutcracker Suite with vocalist Tiffany Austin, plus holiday music and spirituals.",
       "image": ""
     },
     {
@@ -1729,21 +1616,6 @@
       "image": ""
     },
     {
-      "id": "cur-4be0a2421906f7",
-      "title": "Team Gingerbread Competition (teens)",
-      "start": "2026-12-23T14:00:00-08:00",
-      "end": "2026-12-23T15:30:00-08:00",
-      "venue": "San Ramon Library, 100 Montgomery St",
-      "city": "San Ramon",
-      "category": "Family",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://ccclib.bibliocommons.com/v2/events/6ab17a4886d845003117be5d",
-      "source": "Contra Costa County Library",
-      "description": "Teens team up to build the sturdiest, best-looking gingerbread house in an hour, judged by a teen panel, with hot cocoa and a holiday movie. Supplies provided.",
-      "image": ""
-    },
-    {
       "id": "cur-fda728a0e5511c",
       "title": "The Outsiders",
       "start": "2026-12-09",
@@ -1801,36 +1673,6 @@
       "url": "https://www.broadwaysf.com/events/wicked-in-concert/orpheum-theatre/",
       "source": "BroadwaySF",
       "description": "Screening of the Wicked film with live musical accompaniment. Check BroadwaySF for show time.",
-      "image": ""
-    },
-    {
-      "id": "cur-fbfdb148f47197",
-      "title": "World Ballet Company: The Nutcracker",
-      "start": "2026-12-23",
-      "end": null,
-      "venue": "Curran Theatre, 445 Geary St",
-      "city": "San Francisco",
-      "category": "Family",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.broadwaysf.com/events/wbc-nutcracker/curran-theater/",
-      "source": "BroadwaySF",
-      "description": "Touring World Ballet Company performs the holiday classic. Check BroadwaySF for show time.",
-      "image": ""
-    },
-    {
-      "id": "cur-7984be73180336",
-      "title": "Group Satyanarayana Vratam (Pournami) at Sri Datta Sai Temple",
-      "start": "2026-12-23",
-      "end": null,
-      "venue": "Sri Datta Sai Temple, 1901 San Ramon Valley Blvd",
-      "city": "San Ramon",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://sridattasaimandir.org/temple/calendar/upcoming-events/",
-      "source": "Sri Datta Sai Temple",
-      "description": "The temple's monthly full-moon group Sri Satyanarayana Swamy Vratam, where families perform the puja together. Check the temple calendar for timing and sponsorship details.",
       "image": ""
     },
     {
@@ -3965,25 +3807,6 @@
       "image": ""
     },
     {
-      "id": "cur-3ea73738aed37f",
-      "title": "The Fabulous Bud E. Luv Christmas Extravaganza",
-      "start": "2026-12-23T20:00:00-08:00",
-      "end": null,
-      "venue": "The Chapel, 777 Valencia St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 28,
-        "max": 33,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.thechapelsf.com/music/",
-      "source": "The Chapel",
-      "description": "San Francisco lounge crooner Bud E. Luv brings his annual holiday show to the Mission, with Lady OFLO. All ages; doors 7 p.m.",
-      "image": ""
-    },
-    {
       "id": "cur-11b1867baf63a5",
       "title": "Chuck Prophet",
       "start": "2026-12-26T20:00:00-08:00",
@@ -4974,21 +4797,6 @@
       "url": "https://www.bedfordgallery.org/",
       "source": "Bedford Gallery",
       "description": "Evening gallery talk with curator Ann Trinca and photographers Ari Salomon and Shigeru Yoshida about the new exhibition Shifting Worlds: A Photography Exchange.",
-      "image": ""
-    },
-    {
-      "id": "cur-2f8fc358146744",
-      "title": "Datta Jayanti at Sri Datta Sai Temple",
-      "start": "2026-12-23",
-      "end": null,
-      "venue": "Sri Datta Sai Temple, 1901 San Ramon Valley Blvd",
-      "city": "San Ramon",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://sridattasaimandir.org/temple/calendar/upcoming-events/",
-      "source": "Sri Datta Sai Temple",
-      "description": "Birth anniversary of Lord Dattatreya, the temple's presiding deity, observed on Margasira Pournami. The monthly group Satyanarayana Vratam is held the same evening at 7 p.m.",
       "image": ""
     },
     {
@@ -7803,25 +7611,6 @@
       "image": ""
     },
     {
-      "id": "cur-15febbd7eba169",
-      "title": "The Alex Lucero Band",
-      "start": "2026-12-23T19:30:00-08:00",
-      "end": null,
-      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
-      "city": "Livermore",
-      "category": "Music",
-      "price": {
-        "min": 18,
-        "max": 18,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.lvwine.org/events/2026/12/December.html",
-      "source": "Livermore Valley Wine Community",
-      "description": "Dynamic soul and Americana act from Santa Cruz, which has supported Chaka Khan, Michael McDonald and Monophonics, plays Almost Famous Wine Company. $18; food from Your Taco Guy.",
-      "image": ""
-    },
-    {
       "id": "cur-16286700269c96",
       "title": "The Last Laugh: End-of-Year Comedy Night at McGrail",
       "start": "2026-12-30T19:00:00-08:00",
@@ -8484,6 +8273,130 @@
       "url": "https://www.lesherartscenter.org/events/family",
       "source": "Lesher Center for the Arts",
       "description": "A family concert featuring music from Jurassic Park, Carnival of the Animals and more. 2 to 3 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-3fe85b14f082654f",
+      "title": "Spontaneous Mind Over Matter",
+      "start": "2027-01-30T19:15:00-08:00",
+      "end": "2027-01-30T20:45:00-08:00",
+      "venue": "Lesher Center for the Arts, 1601 Civic Dr",
+      "city": "Walnut Creek",
+      "category": "Comedy",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.lesherartscenter.org/events/comedy",
+      "source": "Lesher Center for the Arts",
+      "description": "An evening of improv comedy and drama from Spontaneous Mind at the Lesher Center, 7:15 to 8:45 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-6daeceb32fa75e1f",
+      "title": "Burlap, Barbed Wire, and the Moon: Ha Chong-Hyun and the Making of a Modern World",
+      "start": "2027-01-21T18:45:00-08:00",
+      "end": "2027-01-21T19:45:00-08:00",
+      "venue": "Asian Art Museum, 200 Larkin St",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": null,
+      "isFree": false,
+      "url": "https://calendar.asianart.org/event/burlap-barbed-wire-and-the-moon-ha-chong-hyun-and-the-making-of-a-modern-world/",
+      "source": "Asian Art Museum",
+      "description": "Assistant Curator of Korean Art Yoon-Jee Choi traces Ha Chong-Hyun's development through the 1980s and the intertwined histories of Korea and the United States, from the 1969 moon landing to the burlap aid sacks behind his Conjunction series. A Thursday Night talk, 6:45 to 7:45 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-38474bcea6a15c53",
+      "title": "The Art of Miao Batik: Tradition, Stories & Indigo",
+      "start": "2027-01-24T14:00:00-08:00",
+      "end": "2027-01-24T17:00:00-08:00",
+      "venue": "Asian Art Museum, 200 Larkin St",
+      "city": "San Francisco",
+      "category": "Arts",
+      "price": null,
+      "isFree": false,
+      "url": "https://calendar.asianart.org/event/sunday-the-art-of-miao-batik-tradition-stories-indigo-january-24/",
+      "source": "Asian Art Museum",
+      "description": "A Sundays at the Asian Art Museum program on the wax-resist indigo batik of the Miao people of Guizhou, China, with a live demonstration and cultural talk by researcher Xiaomei Wang (2 to 3 p.m.) and a hands-on batik workshop with artist Kuen Kuen Liu Spichiger (3 to 5 p.m.). Recommended for ages 10 and up; presented with the Bridgeway Cultural Foundation.",
+      "image": ""
+    },
+    {
+      "id": "cur-a1cc55339a14d0b2",
+      "title": "The Wailin' Jennys",
+      "start": "2027-02-26T20:00:00-08:00",
+      "end": null,
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://livermorearts.org/events/the-wailin-jennys/",
+      "source": "Livermore Valley Arts",
+      "description": "The Juno Award-winning Canadian folk trio brings its three-part harmonies and roots sound, blending folk, Americana, pop and bluegrass, to the Bankhead. 8 p.m.; sold out online, call the box office.",
+      "image": ""
+    },
+    {
+      "id": "cur-fb232c0e800c6c00",
+      "title": "Starman SF \u2013 The Premier Bowie Concert Experience",
+      "start": "2027-02-26T19:30:00-08:00",
+      "end": null,
+      "venue": "Firehouse Arts Center, 4444 Railroad Ave",
+      "city": "Pleasanton",
+      "category": "Music",
+      "price": {
+        "min": 31,
+        "max": 38,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.firehousearts.org/calendar-event/starman-sf/",
+      "source": "Firehouse Arts Center",
+      "description": "San Francisco's Starman SF pays tribute to David Bowie, from the glam-rock era of Ziggy Stardust to the dance hits of the 1980s and beyond. 7:30 p.m.; $31-$38.",
+      "image": ""
+    },
+    {
+      "id": "cur-caf9db5262137688",
+      "title": "Life and Adventures: An Improvised One-Person Show",
+      "start": "2027-02-26",
+      "end": "2027-02-27",
+      "venue": "Lesher Center for the Arts, 1601 Civic Dr",
+      "city": "Walnut Creek",
+      "category": "Comedy",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.lesherartscenter.org/events/comedy",
+      "source": "Lesher Center for the Arts",
+      "description": "A completely improvised one-person show at the Lesher Center, running Feb 26-27, 2027.",
+      "image": ""
+    },
+    {
+      "id": "cur-68d15d668b68cebc",
+      "title": "LVO: La Fanciulla del West (Girl of the Golden West)",
+      "start": "2027-02-27T16:00:00-08:00",
+      "end": "2027-03-07T14:00:00-08:00",
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "category": "Arts & Theatre",
+      "price": null,
+      "isFree": false,
+      "url": "https://livermorearts.org/events/lvo-la-fanciulla-del-west-by-puccini/",
+      "source": "Livermore Valley Arts / Livermore Valley Opera",
+      "description": "Livermore Valley Opera presents Puccini's Gold Rush romance, in which Minnie, a fearless saloon owner, falls for a mysterious stranger with a dangerous past. Performances Feb 27 (4 and 7:30 p.m.), Feb 28 (2 p.m.) and Mar 6-7 (2 p.m.).",
+      "image": ""
+    },
+    {
+      "id": "cur-8995041f887c46ad",
+      "title": "Black History Month Celebration (Cultural Celebration Series)",
+      "start": "2027-02-27T13:00:00-08:00",
+      "end": "2027-02-27T15:00:00-08:00",
+      "venue": "Pleasanton Library",
+      "city": "Pleasanton",
+      "category": "Community",
+      "price": "Free",
+      "isFree": true,
+      "url": "https://www.firehousearts.org/programs/cultural-celebration/",
+      "source": "City of Pleasanton / Firehouse Arts Center",
+      "description": "The City of Pleasanton's free, family-friendly Black History Month celebration, part of its Cultural Celebration Series, 1 to 3 p.m. at the Pleasanton Library.",
       "image": ""
     }
   ]
