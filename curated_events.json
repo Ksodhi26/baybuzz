@@ -1,6 +1,6 @@
 {
-  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-24 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-24",
+  "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-25 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
+  "lastVerified": "2026-12-25",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -226,21 +226,6 @@
       "url": "https://www.sfballet.org/productions/nutcracker/",
       "source": "San Francisco Ballet",
       "description": "Helgi Tomasson's Nutcracker, set in San Francisco, returns to the Opera House with the SF Ballet Orchestra. Sensory-friendly performance Dec 27 at 11 a.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-b067c3f9ee287d",
-      "title": "Smuin's The Christmas Ballet",
-      "start": "2026-12-10",
-      "end": "2026-12-24",
-      "venue": "Blue Shield of California Theater, Yerba Buena Center for the Arts",
-      "city": "San Francisco",
-      "category": "Arts & Theatre",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.smuinballet.org/events/christmas-ballet-2026/",
-      "source": "Smuin Contemporary Ballet",
-      "description": "Smuin's holiday ballet revue returns to San Francisco Dec 10-24, with 2 p.m. matinees and 7:30 p.m. evening shows on select dates, an ASL-interpreted performance and LGBTQ+ Night on Dec 22.",
       "image": ""
     },
     {
@@ -639,21 +624,6 @@
       "url": "https://gggp.org/venue/conservatory-of-flowers/",
       "source": "Gardens of Golden Gate Park",
       "description": "An hour-long meditative sound bath by Blue Muse & the Celestial Voice among the Conservatory's orchids, a calm way to wind down between the holidays.",
-      "image": ""
-    },
-    {
-      "id": "cur-76ad5a24076cfc",
-      "title": "Christmas Eve Carols & Mass at the Presidio Chapel",
-      "start": "2026-12-24T19:00:00-08:00",
-      "end": "2026-12-24T20:30:00-08:00",
-      "venue": "Presidio Chapel, 130 Fisher Loop",
-      "city": "San Francisco",
-      "category": "Community",
-      "price": null,
-      "isFree": true,
-      "url": "https://presidio.gov/explore/events/christmas-eve-mass-at-the-presidio-chapel/",
-      "source": "Interfaith Center at the Presidio",
-      "description": "Open-to-all Christmas Eve in the Presidio's hilltop chapel: carols at 7 p.m. followed by Mass at 7:30 p.m.",
       "image": ""
     },
     {
@@ -2676,36 +2646,6 @@
       "image": ""
     },
     {
-      "id": "cur-51f8877eaf1a24",
-      "title": "Oakland Interfaith Gospel Choir: Christmas Eve",
-      "start": "2026-12-24T19:00:00-08:00",
-      "end": null,
-      "venue": "Great American Music Hall, 859 O'Farrell St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://gamh.com/calendar/",
-      "source": "Great American Music Hall",
-      "description": "The Oakland Interfaith Gospel Choir's Christmas Eve shows at the music hall, with an early set at 7 p.m. and a late set at 9:30 p.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-0a0b04eff4e223",
-      "title": "San Francisco Gay Men's Chorus: Home for the Holidays at the Castro",
-      "start": "2026-12-24T15:00:00-08:00",
-      "end": null,
-      "venue": "The Castro Theatre, 429 Castro St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://thecastro.com/events/san-francisco-gay-mens-chorus-261224-1",
-      "source": "The Castro Theatre",
-      "description": "SFGMC's Christmas Eve tradition: three Holiday Spectacular shows at the Castro (3, 5:30 and 8 p.m.) with sing-along favorites and holiday sparkle. All ages; everyone needs a ticket.",
-      "image": ""
-    },
-    {
       "id": "cur-49ad9cc1c936ed",
       "title": "Jerry's Middle Finger",
       "start": "2026-12-26",
@@ -3679,25 +3619,6 @@
       "image": ""
     },
     {
-      "id": "cur-df14ed8b2a85b6",
-      "title": "A Christmas Swingin' Spectacular with Lavay Smith and Her Red Hot Skillet Lickers",
-      "start": "2026-12-24T18:30:00-08:00",
-      "end": null,
-      "venue": "Biscuits and Blues, 401 Mason St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 39,
-        "max": null,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.biscuitsandblues.com/find-a-show/20261224lavaysmith",
-      "source": "Biscuits and Blues",
-      "description": "Christmas Eve with San Francisco's eight-piece swing and jump-blues band. Shows at 6:30 and 9 p.m.; from about $39.",
-      "image": ""
-    },
-    {
       "id": "cur-d3b355a03e9697",
       "title": "New Year's Eve with Sugaray Rayford",
       "start": "2026-12-31T20:00:00-08:00",
@@ -4542,21 +4463,6 @@
       "url": "https://www.clubfugazisf.com/jamboree",
       "source": "Club Fugazi",
       "description": "Thaddeus Phillips uses live cameras, miniatures and 80 vintage toys to tell a tale about film pioneer Georges M\u00e9li\u00e8s in 1925 Paris, a hybrid of theatre, puppetry and cinema.",
-      "image": ""
-    },
-    {
-      "id": "cur-c8b05be07e75b5",
-      "title": "Arudra Darsanam at the Livermore Temple",
-      "start": "2026-12-24T10:00:00-08:00",
-      "end": null,
-      "venue": "Shiva-Vishnu Temple (HCCC), 1232 Arrowhead Ave",
-      "city": "Livermore",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://livermoretemple.org/cms/wp-content/uploads/2026/12/arudra-darshanam-nataraja-abhishekam.pdf",
-      "source": "Shiva-Vishnu Temple (HCCC)",
-      "description": "The temple marks Arudra Darsanam, honoring Shiva as Nataraja: abhishekam at 10 a.m., then an evening procession and pallaki seva at 5 p.m. and archana, Natyanjali dance offering and aarti at 6 p.m.",
       "image": ""
     },
     {
@@ -7095,21 +7001,6 @@
       "image": ""
     },
     {
-      "id": "cur-93f060a175e96b",
-      "title": "Meyhouse Jazz: Darryl Rowe & Friends",
-      "start": "2026-12-24T17:00:00-08:00",
-      "end": "2026-12-24T22:00:00-08:00",
-      "venue": "Meyhouse, City Center Bishop Ranch, 6000 Bollinger Canyon Rd",
-      "city": "San Ramon",
-      "category": "Music",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://citycenterbishopranch.com/events/meyhouse-jazz-mads-tolling-bruce-forman/",
-      "source": "City Center Bishop Ranch / Meyhouse",
-      "description": "A holiday jazz evening with Darryl Rowe & Friends, featuring Christmas classics, holiday swing and Great American Songbook favorites. Admission is free; advance RSVP required. Food and drinks sold separately.",
-      "image": ""
-    },
-    {
       "id": "cur-01a7497d46fdf6",
       "title": "Meyhouse Jazz: Terrie Odabi",
       "start": "2026-12-26T17:00:00-08:00",
@@ -8397,6 +8288,81 @@
       "url": "https://www.firehousearts.org/programs/cultural-celebration/",
       "source": "City of Pleasanton / Firehouse Arts Center",
       "description": "The City of Pleasanton's free, family-friendly Black History Month celebration, part of its Cultural Celebration Series, 1 to 3 p.m. at the Pleasanton Library.",
+      "image": ""
+    },
+    {
+      "id": "cur-283cbbf4e8513b30",
+      "title": "Morning Ragas \u2013 Carnatic and Hindustani Classical Concert",
+      "start": "2027-01-24T09:00:00-08:00",
+      "end": "2027-01-24T11:00:00-08:00",
+      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": "$20",
+      "isFree": false,
+      "url": "https://birdbeckett.com/event/2027-01-24-ragas/",
+      "source": "Bird & Beckett Books & Records",
+      "description": "Bird & Beckett's monthly Sunday Morning Raga Series, co-presented with RootStock Arts, offers live Carnatic and Hindustani morning ragas from 9 to 11 a.m., music meant for those hours of the day.",
+      "image": ""
+    },
+    {
+      "id": "cur-48b678cf7ea335bb",
+      "title": "Guzheng Performance with Malina Mei",
+      "start": "2027-01-10T14:00:00-08:00",
+      "end": null,
+      "venue": "Asian Art Museum, 200 Larkin St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": "Included with general admission",
+      "isFree": false,
+      "url": "https://calendar.asianart.org/event/sunday-guzheng-performance-with-malina-mei-january-10/",
+      "source": "Asian Art Museum",
+      "description": "Malina Mei plays the guzheng, a traditional Chinese zither, at 2 p.m. as part of Sundays at the Asian Art Museum. The performance is included with general admission.",
+      "image": ""
+    },
+    {
+      "id": "cur-fd32d48e5805a114",
+      "title": "GCA Bay Area Kite Festival 2027",
+      "start": "2027-01-16T10:30:00-08:00",
+      "end": "2027-01-16T15:30:00-08:00",
+      "venue": "1110 Stevenson Blvd",
+      "city": "Fremont",
+      "category": "Festivals",
+      "price": "$25 members / $30 non-members",
+      "isFree": false,
+      "url": "https://gcabayarea.org/events/01m96nt5ebcw0vm3gx0jbbh6ma",
+      "source": "Gujarati Cultural Association of Bay Area",
+      "description": "The Gujarati Cultural Association of Bay Area hosts its 2027 kite festival from 10:30 a.m. to 3:30 p.m. in Fremont. Kite kits with a firki and five kites are $25 for members and $30 for non-members; the outdoor event may be rescheduled for weather or park conditions.",
+      "image": ""
+    },
+    {
+      "id": "cur-0461c496554c3f8c",
+      "title": "2nd Annual Livermore Downtown Wine & Chocolate Stroll",
+      "start": "2027-02-13T13:00:00-08:00",
+      "end": "2027-02-13T16:00:00-08:00",
+      "venue": "Downtown Livermore",
+      "city": "Livermore",
+      "category": "Food & Drink",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.livermoredowntown.com/events/wine-and-chocolate-stroll",
+      "source": "Livermore Downtown Inc.",
+      "description": "The second annual downtown stroll runs Saturday, Feb. 13, from 1 to 4 p.m., with Livermore Valley wines and chocolate at 18 or more participating downtown businesses.",
+      "image": ""
+    },
+    {
+      "id": "cur-544596b4411f3459",
+      "title": "Ballet Hisp\u00e1nico New York: MUJERES: Women in Motion",
+      "start": "2027-01-29T19:30:00-08:00",
+      "end": "2027-01-31T14:00:00-08:00",
+      "venue": "Blue Shield of California Theater at YBCA",
+      "city": "San Francisco",
+      "category": "Arts & Theatre",
+      "price": null,
+      "isFree": false,
+      "url": "https://ybca.org/event/ballet-hispanico-new-york-mujeres-women-in-motion/",
+      "source": "Yerba Buena Center for the Arts",
+      "description": "YBCA presents Ballet Hisp\u00e1nico New York in MUJERES: Women in Motion, a program honoring Latina choreographers and dancers. Performances are Jan. 29 and 30 at 7:30 p.m. and Jan. 31 at 2 p.m. at the Blue Shield of California Theater.",
       "image": ""
     }
   ]
