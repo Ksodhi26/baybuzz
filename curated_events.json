@@ -1,6 +1,6 @@
 {
   "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-25 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-25",
+  "lastVerified": "2026-12-26",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -226,21 +226,6 @@
       "url": "https://www.sfballet.org/productions/nutcracker/",
       "source": "San Francisco Ballet",
       "description": "Helgi Tomasson's Nutcracker, set in San Francisco, returns to the Opera House with the SF Ballet Orchestra. Sensory-friendly performance Dec 27 at 11 a.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-022a2d9b3fbe1c",
-      "title": "Ayyappa Maha Padi Puja Celebrations",
-      "start": "2026-12-25T15:30:00-08:00",
-      "end": "2026-12-25T19:30:00-08:00",
-      "venue": "Shiva-Vishnu Temple, 1232 Arrowhead Ave",
-      "city": "Livermore",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.livermoretemple.org/",
-      "source": "Shiva-Vishnu Temple (HCCC)",
-      "description": "Afternoon-to-evening Maha Padi Puja for Lord Ayyappa, honoring the 18 sacred steps decorated with flowers and lamps. The highlight of the temple's Mandala season, at the Livermore Shiva-Vishnu Temple.",
       "image": ""
     },
     {
@@ -861,21 +846,6 @@
       "url": "https://birdbeckett.com/events-calendar/category/live-music/list/?tribe-bar-date=2026-12-20",
       "source": "Bird & Beckett Books & Records",
       "description": "NYC-based Latin and Brazilian drummer Annette Aguilar, who has San Francisco roots, comes home with her seven-piece band, which includes violinist Anthony Blea.",
-      "image": ""
-    },
-    {
-      "id": "cur-83ab3fc68ee01a",
-      "title": "Shri Adhyayana Utsavam at the Livermore Temple",
-      "start": "2026-12-11",
-      "end": "2026-12-25",
-      "venue": "Shiva-Vishnu Temple, 1232 Arrowhead Ave",
-      "city": "Livermore",
-      "category": "Community",
-      "price": null,
-      "isFree": true,
-      "url": "https://www.livermoretemple.org/",
-      "source": "Hindu Community and Cultural Center (Livermore Temple)",
-      "description": "The Vaishnava festival of recitation of the Divya Prabandham runs in two parts: Pagal Pathu (Dec 11-18) and Iraa Pathu (Dec 19-25), with Vaikunta Ekadasi falling on Dec 19.",
       "image": ""
     },
     {
@@ -8363,6 +8333,279 @@
       "url": "https://ybca.org/event/ballet-hispanico-new-york-mujeres-women-in-motion/",
       "source": "Yerba Buena Center for the Arts",
       "description": "YBCA presents Ballet Hisp\u00e1nico New York in MUJERES: Women in Motion, a program honoring Latina choreographers and dancers. Performances are Jan. 29 and 30 at 7:30 p.m. and Jan. 31 at 2 p.m. at the Blue Shield of California Theater.",
+      "image": ""
+    },
+    {
+      "id": "cur-f8f2be2fc1b135fc",
+      "title": "Noise Pop Festival 2027",
+      "start": "2027-02-18",
+      "end": "2027-02-28",
+      "venue": "Multiple venues across San Francisco",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.noisepopfest.com/",
+      "source": "Noise Pop",
+      "description": "The 2027 edition of Noise Pop, San Francisco's long-running independent music and arts festival (since 1993): 11 days, 160+ artists and 80+ events across 25+ SF venues. Badges covering every festival show, party and happy hour are on sale now, along with individual show tickets.",
+      "image": ""
+    },
+    {
+      "id": "cur-32bcd1c3afbb8648",
+      "title": "Tinsley Ellis at Almost Famous Wine Company",
+      "start": "2027-02-20T19:30:00-08:00",
+      "end": "2027-02-20T21:30:00-08:00",
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 29,
+        "max": 29,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/2/February.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Blues-rock guitarist Tinsley Ellis, on tour behind his newest contemporary acoustic blues album, plays Almost Famous Wine Company from 7:30 to 9:30 p.m. $29.",
+      "image": ""
+    },
+    {
+      "id": "cur-ec37ccc12e6a7be9",
+      "title": "Super Groove at Las Positas Vineyards",
+      "start": "2027-02-05T18:00:00-08:00",
+      "end": "2027-02-05T20:30:00-08:00",
+      "venue": "Las Positas Vineyards, 1828 Wetmore Rd",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 5,
+        "max": 5,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/2/February.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Super Groove, a tribute to 311, Sublime and the Kooks, plays Las Positas Vineyards from 6 to 8:30 p.m. $5.",
+      "image": ""
+    },
+    {
+      "id": "cur-3fc6db7c8a19159a",
+      "title": "Winter Ukulele Jam with Steve Kritzer at Charles R Vineyards",
+      "start": "2027-01-02T12:00:00-08:00",
+      "end": "2027-01-02T15:00:00-08:00",
+      "venue": "Charles R Vineyards, 8195 Crane Ridge Rd",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 5,
+        "max": 5,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/1/January.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "A winter ukulele jam led by Steve Kritzer in the cozy Charles R Vineyards tasting room, with reserved seating and live tunes, from noon to 3 p.m. $5 per person.",
+      "image": ""
+    },
+    {
+      "id": "cur-449fd90ddb58d85b",
+      "title": "Don't Let Scammers Win: Protect Yourself and Your Finances (55+)",
+      "start": "2027-02-10T18:30:00-08:00",
+      "end": "2027-02-10T20:00:00-08:00",
+      "venue": "Danville Senior Center, Community Hall, 115 E. Prospect Ave",
+      "city": "Danville",
+      "category": "Talks",
+      "price": "Free",
+      "isFree": true,
+      "url": "https://www.danville.ca.gov/DocumentCenter/View/13594/Winter-2027-Activity-Guide",
+      "source": "Town of Danville",
+      "description": "A free educational evening for adults 55 and up on scam awareness, staying one step ahead of criminals and protecting your finances, led by Town volunteers and sponsored by A New Wrinkle. 6:30-8 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-652ecce51b5e839b",
+      "title": "Introduction to American Mahjong (55+)",
+      "start": "2027-02-22T14:00:00-08:00",
+      "end": "2027-02-22T16:30:00-08:00",
+      "venue": "Danville Senior Center, Art Room, 115 E. Prospect Ave",
+      "city": "Danville",
+      "category": "Community",
+      "price": "$35 residents / $40 non-residents",
+      "isFree": false,
+      "url": "https://www.danville.ca.gov/DocumentCenter/View/13594/Winter-2027-Activity-Guide",
+      "source": "Town of Danville",
+      "description": "Jean Melgar teaches adults 55 and up the fundamentals of American Mahjong: tile identification, game play, the National Mah Jongg League card and etiquette, with hands-on practice. 2-4:30 p.m.; $35 residents / $40 non-residents. Bring your own 2026 NMJL card or pay an optional $15 materials fee.",
+      "image": ""
+    },
+    {
+      "id": "cur-35046a79f7b3b6cf",
+      "title": "Creatures of Impulse | Face-Off 2027 (Feb 20)",
+      "start": "2027-02-20T19:00:00-08:00",
+      "end": null,
+      "venue": "Firehouse Arts Center, 4444 Railroad Ave",
+      "city": "Pleasanton",
+      "category": "Comedy",
+      "price": {
+        "min": 8,
+        "max": 8,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.firehousearts.org/calendar-event/creatures-of-impulse-face-off-2027/2027-02-20/",
+      "source": "Firehouse Arts Center",
+      "description": "The City of Pleasanton's improv troupe Creatures of Impulse returns with Face-Off, a high-energy improv showdown against local troupes in the quick-fire, game-based style of Whose Line Is It Anyway?, with audience participation and prizes. $8 (includes a $3 processing fee).",
+      "image": ""
+    },
+    {
+      "id": "cur-084e9cc4bfcb8d10",
+      "title": "AJNC Band at Las Positas Vineyards",
+      "start": "2027-02-20T18:00:00-08:00",
+      "end": "2027-02-20T20:30:00-08:00",
+      "venue": "Las Positas Vineyards, 1828 Wetmore Rd",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 5,
+        "max": 5,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/2/February.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "AJNC, a Bay Area trio playing jazz rock, funk, soul and R&B, performs at Las Positas Vineyards from 6 to 8:30 p.m. $5.",
+      "image": ""
+    },
+    {
+      "id": "cur-7421ae84e99c74c1",
+      "title": "New Shoes Blues Band at Las Positas Vineyards",
+      "start": "2027-02-06T18:00:00-08:00",
+      "end": "2027-02-06T20:30:00-08:00",
+      "venue": "Las Positas Vineyards, 1828 Wetmore Rd",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 5,
+        "max": 5,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/2/February.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "New Shoes Blues Band plays traditional blues at Las Positas Vineyards from 6 to 8:30 p.m. $5.",
+      "image": ""
+    },
+    {
+      "id": "cur-e3e639a93662f25e",
+      "title": "Mahjong Night at Sakura Winery",
+      "start": "2027-02-12T17:00:00-08:00",
+      "end": "2027-02-12T20:00:00-08:00",
+      "venue": "Sakura Winery, 2111 Research Dr #6",
+      "city": "Livermore",
+      "category": "Community",
+      "price": {
+        "min": 10,
+        "max": 10,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/2/February.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "An evening of mahjong at Sakura Winery from 5 to 8 p.m. $10.",
+      "image": ""
+    },
+    {
+      "id": "cur-0f7f94c6f6f6c3d7",
+      "title": "The Mother Hips at Almost Famous Wine Company",
+      "start": "2027-02-25T19:30:00-08:00",
+      "end": null,
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 40,
+        "max": 40,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/2/February.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "California rock band The Mother Hips, praised by Rolling Stone as \"divinely inspired\" and known for legendary live shows, plays Almost Famous Wine Company at 7:30 p.m. $40.",
+      "image": ""
+    },
+    {
+      "id": "cur-18708c5bda51f312",
+      "title": "A Tribute to the Queens of Country at Almost Famous Wine Company",
+      "start": "2027-02-26T19:30:00-08:00",
+      "end": null,
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 29,
+        "max": 29,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/2/February.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Rachel Steele stars in a high-energy tribute to the great female country artists from the 1980s to today, from Dolly Parton and Reba to Carrie Underwood and Lainey Wilson, at Almost Famous Wine Company at 7:30 p.m. Bee Stax Boutique custom hat bar on site. $29.",
+      "image": ""
+    },
+    {
+      "id": "cur-b16a1edb4d734390",
+      "title": "Frequency the Band at Las Positas Vineyards",
+      "start": "2027-02-26T18:00:00-08:00",
+      "end": "2027-02-26T20:30:00-08:00",
+      "venue": "Las Positas Vineyards, 1828 Wetmore Rd",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 5,
+        "max": 5,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/2/February.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Frequency the Band plays classic hits from the '60s, '70s, '80s and '90s at Las Positas Vineyards from 6 to 8:30 p.m. $5.",
+      "image": ""
+    },
+    {
+      "id": "cur-73a2a0aeae4591d3",
+      "title": "The Bell Brothers at Las Positas Vineyards",
+      "start": "2027-02-27T18:00:00-08:00",
+      "end": "2027-02-27T20:30:00-08:00",
+      "venue": "Las Positas Vineyards, 1828 Wetmore Rd",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 5,
+        "max": 5,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/2/February.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "The Bell Brothers play a fusion of country, rock and Americana at Las Positas Vineyards from 6 to 8:30 p.m. $5.",
+      "image": ""
+    },
+    {
+      "id": "cur-343d40ed5acece87",
+      "title": "Idlewild with opener Thirsty at Almost Famous Wine Company",
+      "start": "2027-02-27T19:30:00-08:00",
+      "end": "2027-02-27T21:30:00-08:00",
+      "venue": "Almost Famous Wine Company, 2271 S. Vasco Rd, Suite D",
+      "city": "Livermore",
+      "category": "Music",
+      "price": {
+        "min": 18,
+        "max": 18,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.lvwine.org/events/2027/2/February.html",
+      "source": "Livermore Valley Wine Community",
+      "description": "Livermore's Southern rock supergroup Idlewild headlines Almost Famous Wine Company, with acoustic duo Thirsty opening, 7:30-9:30 p.m. $18.",
       "image": ""
     }
   ]
