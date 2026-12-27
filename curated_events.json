@@ -1,6 +1,6 @@
 {
   "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-25 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-27",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -79,21 +79,6 @@
       "image": ""
     },
     {
-      "id": "cur-40f0889969bc32",
-      "title": "Ayyappa Mandala Puja Season at the Livermore Temple",
-      "start": "2026-11-16",
-      "end": "2026-12-26",
-      "venue": "Shiva-Vishnu Temple, 1232 Arrowhead Ave",
-      "city": "Livermore",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.livermoretemple.org/",
-      "source": "Shiva-Vishnu Temple (HCCC)",
-      "description": "Six weeks of pujas for Lord Ayyappa. Sunday bhajans at 3 p.m. on Nov 29 and Dec 6. The Maha Padi Puja is on Dec 25 (3:30 to 7:30 p.m.) and the Irumudi day is Dec 26. Check the temple's flyers for daily timings.",
-      "image": ""
-    },
-    {
       "id": "cur-9142eb17d925c39b",
       "title": "Glow (winter exhibition)",
       "start": "2026-11-19",
@@ -135,7 +120,7 @@
       "isFree": false,
       "url": "https://gggp.org/lightscape/",
       "source": "Gardens of Golden Gate Park",
-      "description": "A reimagined after-dark light trail with new art, color and music. Timed entry; adult tickets from $32, ages 5\u201317 from $20, 4 and under free. Popular nights sell out, so buy ahead.",
+      "description": "A reimagined after-dark light trail with new art, color and music. Timed entry; adult tickets from $32, ages 5–17 from $20, 4 and under free. Popular nights sell out, so buy ahead.",
       "image": ""
     },
     {
@@ -150,7 +135,7 @@
       "isFree": true,
       "url": "https://www.sfspca.org/press-releases/the-san-francisco-spca-celebrates-40-years-of-holiday-magic-with-iconic-windows-at-macys-union-square-and-name-your-price-adoptions/",
       "source": "San Francisco SPCA",
-      "description": "40th year of the holiday windows filled with adoptable puppies and kittens, Wed\u2013Sun noon\u20135 p.m. Name-your-price adoptions for animals over 5 months. Macy's closed Nov. 26 and Dec. 25.",
+      "description": "40th year of the holiday windows filled with adoptable puppies and kittens, Wed–Sun noon–5 p.m. Name-your-price adoptions for animals over 5 months. Macy's closed Nov. 26 and Dec. 25.",
       "image": ""
     },
     {
@@ -427,7 +412,7 @@
       "isFree": false,
       "url": "https://www.firehousearts.org/calendar-event/pytc-shrek-the-musical-kids/",
       "source": "Firehouse Arts Center / PYTC",
-      "description": "Pleasanton Youth Theatre Company presents Shrek the Musical KIDS with multiple performances Jan 16\u201324, 2027.",
+      "description": "Pleasanton Youth Theatre Company presents Shrek the Musical KIDS with multiple performances Jan 16–24, 2027.",
       "image": "",
       "id": "cur-bf90d0be5e7baf"
     },
@@ -442,7 +427,7 @@
       "isFree": false,
       "url": "https://livermorearts.org/events/tvtc-come-from-away/",
       "source": "Livermore Valley Arts / Tri-Valley Theatre Company",
-      "description": "Critically acclaimed musical based on the true story of Gander, Newfoundland welcoming 7,000 stranded travelers on 9/11. Runs Jan 16\u201324, 2027.",
+      "description": "Critically acclaimed musical based on the true story of Gander, Newfoundland welcoming 7,000 stranded travelers on 9/11. Runs Jan 16–24, 2027.",
       "image": "",
       "id": "cur-3338ffa6cae47f"
     },
@@ -627,21 +612,6 @@
       "image": ""
     },
     {
-      "id": "cur-e5f4c9fd3707f5",
-      "title": "Ali Wong Live",
-      "start": "2026-12-18T19:00:00-08:00",
-      "end": "2026-12-26T21:00:00-08:00",
-      "venue": "The Masonic, 1111 California St",
-      "city": "San Francisco",
-      "category": "Comedy",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.livenation.com/event/G5vYZ_A5ZMtw6/ali-wong-live",
-      "source": "The Masonic (Live Nation)",
-      "description": "Bay Area native Ali Wong's holiday-season stand-up run: Dec 18, 19 (4 and 7 p.m.), 20, 22, 23 and 26, with 7 p.m. shows. Several dates are already sold out, so check availability first.",
-      "image": ""
-    },
-    {
       "id": "cur-092628ac6a99be",
       "title": "Jodeci: 35th Anniversary Tour of Forever My Lady",
       "start": "2027-01-08T20:00:00-08:00",
@@ -786,7 +756,7 @@
     },
     {
       "id": "cur-506df1ad05d7b5",
-      "title": "Azzedine Ala\u00efa: Sculpting Fashion",
+      "title": "Azzedine Alaïa: Sculpting Fashion",
       "start": "2026-11-21T09:30:00-08:00",
       "end": "2027-04-11T17:15:00-07:00",
       "venue": "Legion of Honor, 100 34th Ave",
@@ -796,7 +766,7 @@
       "isFree": false,
       "url": "https://www.famsf.org/exhibitions/azzedine-alaia-sculpting-fashion",
       "source": "Fine Arts Museums of San Francisco",
-      "description": "The first major US retrospective of the Tunisian-born Paris couturier, famous for sculpting fabric close to the body, along with pieces by Balenciaga, Schiaparelli and Vionnet from his own collection. Open Tuesday\u2013Sunday.",
+      "description": "The first major US retrospective of the Tunisian-born Paris couturier, famous for sculpting fabric close to the body, along with pieces by Balenciaga, Schiaparelli and Vionnet from his own collection. Open Tuesday–Sunday.",
       "image": ""
     },
     {
@@ -846,25 +816,6 @@
       "url": "https://birdbeckett.com/events-calendar/category/live-music/list/?tribe-bar-date=2026-12-20",
       "source": "Bird & Beckett Books & Records",
       "description": "NYC-based Latin and Brazilian drummer Annette Aguilar, who has San Francisco roots, comes home with her seven-piece band, which includes violinist Anthony Blea.",
-      "image": ""
-    },
-    {
-      "id": "cur-696cf46d396b15",
-      "title": "Kung Pao Kosher Comedy (34th annual)",
-      "start": "2026-12-24T17:00:00-08:00",
-      "end": "2026-12-26T22:30:00-08:00",
-      "venue": "Imperial Palace Restaurant, 818 Washington St (Chinatown)",
-      "city": "San Francisco",
-      "category": "Comedy",
-      "price": {
-        "min": 70,
-        "max": 95,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.koshercomedy.com/",
-      "source": "Kung Pao Kosher Comedy",
-      "description": "The long-running tradition of Jewish comedy on Christmas in a Chinese restaurant. Two shows a night Dec 24-26: a dinner show (5 p.m. dinner, 6 p.m. show, $95) and an 8:30 p.m. cocktail show ($70). Livestream tickets also offered.",
       "image": ""
     },
     {
@@ -958,7 +909,7 @@
       "isFree": false,
       "url": "https://www.nightsofwonder.com/",
       "source": "RASA / Transamerica Pyramid Center",
-      "description": "First-year holiday market under the redwoods next to the Transamerica Pyramid. Twelve nights, Thursday\u2013Sunday, 6\u201310 p.m., with gift chalets, Santa, a tree lighting, live music and movie nights. A 21+ late session runs Fridays and Saturdays, 10 p.m.\u20132 a.m.",
+      "description": "First-year holiday market under the redwoods next to the Transamerica Pyramid. Twelve nights, Thursday–Sunday, 6–10 p.m., with gift chalets, Santa, a tree lighting, live music and movie nights. A 21+ late session runs Fridays and Saturdays, 10 p.m.–2 a.m.",
       "image": ""
     },
     {
@@ -1522,7 +1473,7 @@
       "isFree": false,
       "url": "https://gracecathedral.org/calendar-events/the-genesis-project/2027-01-21/",
       "source": "Grace Cathedral",
-      "description": "Artist Emma Fineman's site-specific piece for SF Art Week mixes dance, sound, film and big movable paintings that reimagine the Book of Genesis next to the cathedral's murals. Three nights only, Jan 21\u201323.",
+      "description": "Artist Emma Fineman's site-specific piece for SF Art Week mixes dance, sound, film and big movable paintings that reimagine the Book of Genesis next to the cathedral's murals. Three nights only, Jan 21–23.",
       "image": ""
     },
     {
@@ -1537,7 +1488,7 @@
       "isFree": false,
       "url": "https://www.sfsymphony.org/getmedia/3f811780-58d1-4a0c-879f-2539bc3fbd66/2026-27-Season-Calendar-updated-10-16-26.pdf",
       "source": "San Francisco Symphony",
-      "description": "Marin Alsop conducts the West Coast premiere of John Adams's The Rock You Stand On, Barber's Violin Concerto with Nemanja Radulovi\u0107, and Shostakovich's Fifth Symphony. The program repeats Jan 24 at 2 p.m.",
+      "description": "Marin Alsop conducts the West Coast premiere of John Adams's The Rock You Stand On, Barber's Violin Concerto with Nemanja Radulović, and Shostakovich's Fifth Symphony. The program repeats Jan 24 at 2 p.m.",
       "image": ""
     },
     {
@@ -2052,7 +2003,7 @@
       "isFree": false,
       "url": "https://sfperformances.org/performances/2627/elisabeth-brauss.html",
       "source": "San Francisco Performances",
-      "description": "German pianist Elisabeth Brauss makes her Bay Area debut with Mozart's Sonata K. 331, Bart\u00f3k Bagatelles, Debussy, Brahms and Schumann's Carnaval.",
+      "description": "German pianist Elisabeth Brauss makes her Bay Area debut with Mozart's Sonata K. 331, Bartók Bagatelles, Debussy, Brahms and Schumann's Carnaval.",
       "image": ""
     },
     {
@@ -2086,7 +2037,7 @@
       "isFree": false,
       "url": "https://sfsketchfest2027.sched.com/event/2daOe",
       "source": "SF Sketchfest",
-      "description": "Broad City co-creators and stars Ilana Glazer and Abbi Jacobson reunite for conversation and clips, moderated by Dulc\u00e9 Sloan.",
+      "description": "Broad City co-creators and stars Ilana Glazer and Abbi Jacobson reunite for conversation and clips, moderated by Dulcé Sloan.",
       "image": ""
     },
     {
@@ -2264,17 +2215,17 @@
     },
     {
       "id": "cur-eae32235ece8b5",
-      "title": "Comedy Night at \u00d8L Beercafe (January)",
+      "title": "Comedy Night at ØL Beercafe (January)",
       "start": "2027-01-07T19:30:00-08:00",
       "end": "2027-01-07T20:30:00-08:00",
-      "venue": "\u00d8L Beercafe & Bottle Shop, 1541 Giammona Dr",
+      "venue": "ØL Beercafe & Bottle Shop, 1541 Giammona Dr",
       "city": "Walnut Creek",
       "category": "Comedy",
       "price": null,
       "isFree": true,
       "url": "https://walnutcreekdowntown.com/do/l-beer-cafe-comedy-night",
       "source": "Walnut Creek Downtown",
-      "description": "The first 2027 edition of the monthly tips-only stand-up hour at \u00d8L Beercafe, with local and traveling comedians.",
+      "description": "The first 2027 edition of the monthly tips-only stand-up hour at ØL Beercafe, with local and traveling comedians.",
       "image": ""
     },
     {
@@ -2373,7 +2324,7 @@
     },
     {
       "id": "cur-397ff57fc233d7",
-      "title": "Japanese Osh\u014dgatsu New Year Gathering",
+      "title": "Japanese Oshōgatsu New Year Gathering",
       "start": "2027-01-02T16:00:00-08:00",
       "end": "2027-01-02T17:30:00-08:00",
       "venue": "Theatre of Yugen / NOHspace, 2840 Mariposa St",
@@ -2402,7 +2353,7 @@
       "isFree": false,
       "url": "https://www.voicesofmusic.org/concerts.html",
       "source": "Voices of Music",
-      "description": "Soprano Andr\u00e9a Walker makes her Voices of Music debut in a program built around Elizabethan and early Renaissance viols, with music from Bohemia, England, France and Spain.",
+      "description": "Soprano Andréa Walker makes her Voices of Music debut in a program built around Elizabethan and early Renaissance viols, with music from Bohemia, England, France and Spain.",
       "image": ""
     },
     {
@@ -2601,21 +2552,6 @@
       "image": ""
     },
     {
-      "id": "cur-c969090ae986b6",
-      "title": "Sankatahara Chaturthi at Sri Datta Sai Temple",
-      "start": "2026-12-26",
-      "end": null,
-      "venue": "Sri Datta Sai Temple, 1901 San Ramon Valley Blvd",
-      "city": "San Ramon",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://sridattasaimandir.org/temple/calendar/upcoming-events/",
-      "source": "Sri Datta Sai Temple",
-      "description": "Monthly Ganesha observance on Bahula Chaturthi with abhishekam and archana. Check the temple calendar for puja timings.",
-      "image": ""
-    },
-    {
       "id": "cur-49ad9cc1c936ed",
       "title": "Jerry's Middle Finger",
       "start": "2026-12-26",
@@ -2766,7 +2702,7 @@
       "isFree": false,
       "url": "https://birdbeckett.com/events-calendar/category/live-music/list/?tribe-bar-date=2027-01-16",
       "source": "Bird & Beckett Books & Records",
-      "description": "Cuban and traditional salsa, m\u00fasica t\u00edpica and folkloric music in the Glen Park bookshop.",
+      "description": "Cuban and traditional salsa, música típica and folkloric music in the Glen Park bookshop.",
       "image": ""
     },
     {
@@ -3158,7 +3094,7 @@
     },
     {
       "id": "cur-a2d4ef0f13ab9a",
-      "title": "Paco Versailles: The Az\u00facar Tour 2027",
+      "title": "Paco Versailles: The Azúcar Tour 2027",
       "start": "2027-01-23T20:00:00-08:00",
       "end": null,
       "venue": "The Fillmore, 1805 Geary Blvd",
@@ -3168,7 +3104,7 @@
       "isFree": false,
       "url": "https://www.livenation.com/event/G5vYZ_KxWsAtF/paco-versailles-the-azucar-tour-2027",
       "source": "The Fillmore",
-      "description": "Paco Versailles brings The Az\u00facar Tour 2027 to the Fillmore.",
+      "description": "Paco Versailles brings The Azúcar Tour 2027 to the Fillmore.",
       "image": ""
     },
     {
@@ -3334,21 +3270,6 @@
       "url": "https://www.augusthallsf.com/events/sf-sketchfest-the-george-lucas-talk-show/",
       "source": "August Hall",
       "description": "The cult comedy talk show hosted by Connor Ratliff in character as George Lucas comes to August Hall as part of SF Sketchfest. Doors 9 p.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-6d03fb386347c8",
-      "title": "Winter Wonderland Kwanzaa Celebration at Thrive City",
-      "start": "2026-12-26T12:00:00-08:00",
-      "end": null,
-      "venue": "Thrive City at Chase Center",
-      "city": "San Francisco",
-      "category": "Festivals",
-      "price": null,
-      "isFree": true,
-      "url": "https://www.chasecenter.com/events/winter-wonderland-kwanzaa-celebration-20261226/",
-      "source": "Chase Center / Thrive City",
-      "description": "Kwanzaa celebration on the Thrive City plaza with live music from Soji Sai Afrobeats, cultural performances, arts and crafts stations and photo ops.",
       "image": ""
     },
     {
@@ -3698,25 +3619,6 @@
       "image": ""
     },
     {
-      "id": "cur-11b1867baf63a5",
-      "title": "Chuck Prophet",
-      "start": "2026-12-26T20:00:00-08:00",
-      "end": null,
-      "venue": "The Chapel, 777 Valencia St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 30,
-        "max": 33,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.thechapelsf.com/music/",
-      "source": "The Chapel",
-      "description": "The San Francisco roots-rock songwriter plays a post-Christmas hometown show. All ages; doors 7 p.m.",
-      "image": ""
-    },
-    {
       "id": "cur-0101f06fca7b8b",
       "title": "The Lemon Twigs: New Year's Eve",
       "start": "2026-12-31T21:00:00-08:00",
@@ -3751,12 +3653,12 @@
       "isFree": false,
       "url": "https://www.thechapelsf.com/music/",
       "source": "The Chapel",
-      "description": "Bay Area R&B and garage band The Loved Ones celebrate a new record, with The Vesuvians featuring Karina Denik\u00e9 and DJ Russell Quan. All ages; doors 7 p.m.",
+      "description": "Bay Area R&B and garage band The Loved Ones celebrate a new record, with The Vesuvians featuring Karina Deniké and DJ Russell Quan. All ages; doors 7 p.m.",
       "image": ""
     },
     {
       "id": "cur-e37996dc3c4f7c",
-      "title": "Western Standard Time Ska Orchestra ft. Karina Denik\u00e9",
+      "title": "Western Standard Time Ska Orchestra ft. Karina Deniké",
       "start": "2027-01-08T21:00:00-08:00",
       "end": null,
       "venue": "The Chapel, 777 Valencia St",
@@ -3770,7 +3672,7 @@
       "isFree": false,
       "url": "https://www.thechapelsf.com/music/",
       "source": "The Chapel",
-      "description": "A big-band ska night with Karina Denik\u00e9 (NOFX), plus The Tectonics, The Singapore Selector and Sir Rudy Blackout. All ages; doors 8 p.m.",
+      "description": "A big-band ska night with Karina Deniké (NOFX), plus The Tectonics, The Singapore Selector and Sir Rudy Blackout. All ages; doors 8 p.m.",
       "image": ""
     },
     {
@@ -4432,7 +4334,7 @@
       "isFree": false,
       "url": "https://www.clubfugazisf.com/jamboree",
       "source": "Club Fugazi",
-      "description": "Thaddeus Phillips uses live cameras, miniatures and 80 vintage toys to tell a tale about film pioneer Georges M\u00e9li\u00e8s in 1925 Paris, a hybrid of theatre, puppetry and cinema.",
+      "description": "Thaddeus Phillips uses live cameras, miniatures and 80 vintage toys to tell a tale about film pioneer Georges Méliès in 1925 Paris, a hybrid of theatre, puppetry and cinema.",
       "image": ""
     },
     {
@@ -4798,7 +4700,7 @@
     },
     {
       "id": "cur-a464125a52cb35",
-      "title": "C\u00e9cile McLorin Salvant",
+      "title": "Cécile McLorin Salvant",
       "start": "2027-02-04T19:30:00-08:00",
       "end": "2027-02-07T21:00:00-08:00",
       "venue": "SFJAZZ Center, Miner Auditorium, 201 Franklin St",
@@ -4817,7 +4719,7 @@
     },
     {
       "id": "cur-289965068cab9a",
-      "title": "Esm\u00e9 Quartet with Robert Greenberg: Schoenberg's Verkl\u00e4rte Nacht",
+      "title": "Esmé Quartet with Robert Greenberg: Schoenberg's Verklärte Nacht",
       "start": "2027-02-06T10:00:00-08:00",
       "end": null,
       "venue": "Herbst Theatre, 401 Van Ness Ave",
@@ -4831,7 +4733,7 @@
       "isFree": false,
       "url": "https://sfperformances.org/performances/2627/saturday-morning-4.html",
       "source": "San Francisco Performances",
-      "description": "Saturday-morning concert-lecture: music historian Robert Greenberg guides the audience through Schoenberg's Verkl\u00e4rte Nacht, which the Esm\u00e9 Quartet then performs in full. Tickets $70-$90.",
+      "description": "Saturday-morning concert-lecture: music historian Robert Greenberg guides the audience through Schoenberg's Verklärte Nacht, which the Esmé Quartet then performs in full. Tickets $70-$90.",
       "image": ""
     },
     {
@@ -5306,7 +5208,7 @@
       "isFree": false,
       "url": "https://grayarea.org/event/landing-party-first-encounters-ai/",
       "source": "Gray Area",
-      "description": "Four writers from the anthology First Encounters with AI, edited by Nina Begu\u0161, each present with an artist who made new work in response to their essay, followed by Q&A and a book signing. Doors 6:30 p.m., program 7 to 9.",
+      "description": "Four writers from the anthology First Encounters with AI, edited by Nina Beguš, each present with an artist who made new work in response to their essay, followed by Q&A and a book signing. Doors 6:30 p.m., program 7 to 9.",
       "image": ""
     },
     {
@@ -5559,7 +5461,7 @@
     },
     {
       "id": "cur-41e6df63946e02",
-      "title": "SH\u0100HERI with BOLERO!",
+      "title": "SHĀHERI with BOLERO!",
       "start": "2027-01-02T21:00:00-08:00",
       "end": null,
       "venue": "The Independent, 628 Divisadero St",
@@ -5850,21 +5752,6 @@
       "url": "https://emeraldsanramon.com/events/new-years-eve",
       "source": "Emerald San Ramon",
       "description": "Ring in 2027 Bollywood-style with the Andaaz live band, a DJ, an LED dance floor, dinner and one drink included. Early-bird $99 adults ($49 ages 5-13) through Dec 18, then $110 ($59); kids 5 and under free. Open seating.",
-      "image": ""
-    },
-    {
-      "id": "cur-7da3792924ef9f",
-      "title": "Saturday Storytime: Noon Year's Eve at Danville Library",
-      "start": "2026-12-26T11:00:00-08:00",
-      "end": "2026-12-26T11:45:00-08:00",
-      "venue": "Danville Library, 400 Front St",
-      "city": "Danville",
-      "category": "Family",
-      "price": null,
-      "isFree": true,
-      "url": "https://ccclib.bibliocommons.com/v2/events/6aac8697607483003827bf95",
-      "source": "Contra Costa County Library",
-      "description": "A New Year's-themed family storytime with stories, songs, party favors, a treat and a bubble-wrap stomp to count down to noon. Free, all ages, no registration.",
       "image": ""
     },
     {
@@ -6778,7 +6665,7 @@
       "isFree": false,
       "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Chamber-Legion-2",
       "source": "San Francisco Symphony",
-      "description": "SF Symphony Concertmaster Alexander Barantschik (playing the 1742 Guarneri del Ges\u00f9 violin), cellist Peter Wyrick and pianist Anton Nel perform piano trios by Hummel, Beethoven and Brahms.",
+      "description": "SF Symphony Concertmaster Alexander Barantschik (playing the 1742 Guarneri del Gesù violin), cellist Peter Wyrick and pianist Anton Nel perform piano trios by Hummel, Beethoven and Brahms.",
       "image": ""
     },
     {
@@ -6865,7 +6752,7 @@
       "isFree": true,
       "url": "https://www.sfmoma.org/free-second-sundays/",
       "source": "SFMOMA",
-      "description": "Launch of SFMOMA's monthly Free Second Sundays for residents of all nine Bay Area counties (sponsored by LoveFrom), with free general admission, family art-making and opening weekend of Go Your Own Way: Northern California Craft, 1945\u201380. Reserve tickets online one week in advance.",
+      "description": "Launch of SFMOMA's monthly Free Second Sundays for residents of all nine Bay Area counties (sponsored by LoveFrom), with free general admission, family art-making and opening weekend of Go Your Own Way: Northern California Craft, 1945–80. Reserve tickets online one week in advance.",
       "image": ""
     },
     {
@@ -6899,7 +6786,7 @@
       "isFree": true,
       "url": "https://aclibrary.bibliocommons.com/v2/events?locations=DUB&page=5",
       "source": "Alameda County Library",
-      "description": "Free drawing workshop for kids ages 3\u20137 in the Virginia Bennett Room, building drawing skills through letters and numbers with all supplies provided (limited to 24 children).",
+      "description": "Free drawing workshop for kids ages 3–7 in the Virginia Bennett Room, building drawing skills through letters and numbers with all supplies provided (limited to 24 children).",
       "image": ""
     },
     {
@@ -6933,7 +6820,7 @@
       "isFree": false,
       "url": "https://www.sfballet.org/productions/titans-of-choreography/",
       "source": "San Francisco Ballet",
-      "description": "Triple bill of contemporary ballet featuring Hans van Manen's Grosse Fuge, Christopher Wheeldon's Within the Golden Hour, and Akram Khan's Dust, which fuses South Asian and Western movement. Performances run Feb 16\u201321.",
+      "description": "Triple bill of contemporary ballet featuring Hans van Manen's Grosse Fuge, Christopher Wheeldon's Within the Golden Hour, and Akram Khan's Dust, which fuses South Asian and Western movement. Performances run Feb 16–21.",
       "image": ""
     },
     {
@@ -6953,7 +6840,7 @@
     },
     {
       "id": "cur-0b8964ff550e6d",
-      "title": "Ciar\u00e1n at Great American Music Hall",
+      "title": "Ciarán at Great American Music Hall",
       "start": "2027-02-16T21:00:00-08:00",
       "end": "2027-02-17T23:30:00-08:00",
       "venue": "Great American Music Hall, 859 O'Farrell St",
@@ -6968,21 +6855,6 @@
       "url": "https://gamh.com/ciaran-2-nights/",
       "source": "Great American Music Hall",
       "description": "Two-night San Francisco run presented by Goldenvoice on Feb 16 and Feb 17; doors at 8 p.m., show at 9 p.m. ($25 advance, $30 door).",
-      "image": ""
-    },
-    {
-      "id": "cur-01a7497d46fdf6",
-      "title": "Meyhouse Jazz: Terrie Odabi",
-      "start": "2026-12-26T17:00:00-08:00",
-      "end": "2026-12-26T22:00:00-08:00",
-      "venue": "Meyhouse, City Center Bishop Ranch, 6000 Bollinger Canyon Rd",
-      "city": "San Ramon",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://citycenterbishopranch.com/events/meyhouse-jazz-jeff-denson/",
-      "source": "City Center Bishop Ranch / Meyhouse",
-      "description": "Terrie Odabi blends blues, soul and jazz in an evening of heartfelt originals and soulful storytelling. Two seatings at 5:00 and 8:00 p.m.; tickets cover the performance only, food and drinks sold separately.",
       "image": ""
     },
     {
@@ -7182,25 +7054,6 @@
       "url": "https://www.kheerbhawaniusa.org/event-details/new-years-pooja-bhajans",
       "source": "Mata Kheer Bhawani Cultural Center",
       "description": "New Year gathering with Sri Ganesh and Navgreh poojas and special prayers for peace, prosperity and happiness, performed by Pandit Mahadeva Sastry, followed by devotional bhajans sung by community devotees and prasad. RSVP requested.",
-      "image": ""
-    },
-    {
-      "id": "cur-17eb23cc350a8e",
-      "title": "Duncan James Memorial Quintet feat. Ned Boynton",
-      "start": "2026-12-26T19:30:00-08:00",
-      "end": "2026-12-26T21:30:00-08:00",
-      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 20,
-        "max": 30,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://birdbeckett.com/event/duncan-james_2026-12-26/",
-      "source": "Bird & Beckett Books & Records",
-      "description": "A tribute to late San Francisco jazz guitarist Duncan James, who played Bird & Beckett on the last Sunday of each year, by a quintet of longtime friends and collaborators led by guitarist Ned Boynton, with tenor sax, piano, bass and drums.",
       "image": ""
     },
     {
@@ -8010,7 +7863,7 @@
     },
     {
       "id": "cur-3e88ee584ada67f3",
-      "title": "Jewelry Making Workshop \u2013 Epoxy Clay and Hearts (Jan 16)",
+      "title": "Jewelry Making Workshop – Epoxy Clay and Hearts (Jan 16)",
       "start": "2027-01-16T10:00:00-08:00",
       "end": "2027-01-16T12:00:00-08:00",
       "venue": "Bothwell Arts Center, 2466 8th St",
@@ -8029,7 +7882,7 @@
     },
     {
       "id": "cur-ea52193ccad0bc49",
-      "title": "Jewelry Making Workshop \u2013 Intro to Jewelry Making (Feb 20)",
+      "title": "Jewelry Making Workshop – Intro to Jewelry Making (Feb 20)",
       "start": "2027-02-20T10:00:00-08:00",
       "end": "2027-02-20T12:00:00-08:00",
       "venue": "Bothwell Arts Center, 2466 8th St",
@@ -8198,7 +8051,7 @@
     },
     {
       "id": "cur-fb232c0e800c6c00",
-      "title": "Starman SF \u2013 The Premier Bowie Concert Experience",
+      "title": "Starman SF – The Premier Bowie Concert Experience",
       "start": "2027-02-26T19:30:00-08:00",
       "end": null,
       "venue": "Firehouse Arts Center, 4444 Railroad Ave",
@@ -8262,7 +8115,7 @@
     },
     {
       "id": "cur-283cbbf4e8513b30",
-      "title": "Morning Ragas \u2013 Carnatic and Hindustani Classical Concert",
+      "title": "Morning Ragas – Carnatic and Hindustani Classical Concert",
       "start": "2027-01-24T09:00:00-08:00",
       "end": "2027-01-24T11:00:00-08:00",
       "venue": "Bird & Beckett Books & Records, 653 Chenery St",
@@ -8322,7 +8175,7 @@
     },
     {
       "id": "cur-544596b4411f3459",
-      "title": "Ballet Hisp\u00e1nico New York: MUJERES: Women in Motion",
+      "title": "Ballet Hispánico New York: MUJERES: Women in Motion",
       "start": "2027-01-29T19:30:00-08:00",
       "end": "2027-01-31T14:00:00-08:00",
       "venue": "Blue Shield of California Theater at YBCA",
@@ -8332,7 +8185,7 @@
       "isFree": false,
       "url": "https://ybca.org/event/ballet-hispanico-new-york-mujeres-women-in-motion/",
       "source": "Yerba Buena Center for the Arts",
-      "description": "YBCA presents Ballet Hisp\u00e1nico New York in MUJERES: Women in Motion, a program honoring Latina choreographers and dancers. Performances are Jan. 29 and 30 at 7:30 p.m. and Jan. 31 at 2 p.m. at the Blue Shield of California Theater.",
+      "description": "YBCA presents Ballet Hispánico New York in MUJERES: Women in Motion, a program honoring Latina choreographers and dancers. Performances are Jan. 29 and 30 at 7:30 p.m. and Jan. 31 at 2 p.m. at the Blue Shield of California Theater.",
       "image": ""
     },
     {
@@ -8607,6 +8460,55 @@
       "source": "Livermore Valley Wine Community",
       "description": "Livermore's Southern rock supergroup Idlewild headlines Almost Famous Wine Company, with acoustic duo Thirsty opening, 7:30-9:30 p.m. $18.",
       "image": ""
+    },
+    {
+      "title": "Bloodmobile Blood Drive at the Livermore Temple",
+      "start": "2027-01-16T11:00:00-08:00",
+      "end": "2027-01-16T14:15:00-08:00",
+      "venue": "Shiva-Vishnu Temple parking lot, 1232 Arrowhead Ave",
+      "city": "Livermore",
+      "category": "Community",
+      "price": null,
+      "isFree": true,
+      "url": "https://livermoretemple.org/cms/wp-content/uploads/2026/12/blood-drive-jan16.pdf",
+      "source": "Hindu Community and Cultural Center (Livermore Temple)",
+      "description": "Community blood drive hosted by the Livermore Temple, with a bloodmobile parked in the temple lot from 11 a.m. to 2:15 p.m.",
+      "image": "",
+      "id": "cur-69da322d93a42b"
+    },
+    {
+      "title": "Breakfast with Friends",
+      "start": "2027-01-13T09:00:00-08:00",
+      "end": "2027-01-13T10:30:00-08:00",
+      "venue": "Crumb's Breakfast, Lunch & Bar",
+      "city": "Danville",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.danville.ca.gov/Calendar.aspx?EID=4164",
+      "source": "Town of Danville",
+      "description": "A Town of Danville social morning with a hot breakfast and conversation. The fee covers breakfast and coffee or tea; register through the town.",
+      "image": "",
+      "id": "cur-78ab2ada013895"
+    },
+    {
+      "title": "Terence Blanchard",
+      "start": "2027-01-29T19:30:00-08:00",
+      "end": "2027-01-31T21:30:00-08:00",
+      "venue": "SFJAZZ Center, Miner Auditorium, 201 Franklin St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": {
+        "min": 45,
+        "max": 125,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.sfjazz.org/tickets/productions/26-27/terence-blanchard/",
+      "source": "SFJAZZ",
+      "description": "Grammy-winning trumpeter and composer Terence Blanchard, SFJAZZ's Executive Artistic Director, opens the year with a three-night residency. Fri and Sat at 7:30 p.m., Sun Jan 31 at 7 p.m.",
+      "image": "",
+      "id": "cur-007754639b43a9"
     }
   ]
 }
