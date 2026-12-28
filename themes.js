@@ -13,7 +13,7 @@
     halloween:    { emoji: "🎃", tagline: "Spooky season in the Bay 🎃", meta: "#ea580c" },
     thanksgiving: { emoji: "🍂", tagline: "Harvest happenings around the Bay 🍂", meta: "#b45309" },
     christmas:    { emoji: "✦", tagline: "Holiday season around the Bay", meta: "#14301f" },
-    newyear:      { emoji: "🎆", tagline: "New year, new adventures around the Bay ✨", meta: "#1e3a8a" },
+    newyear:      { emoji: "✦", tagline: "Ring in the new year around the Bay", meta: "#0b1226" },
     winter:       { emoji: "❄️", tagline: "Cozy winter outings around the Bay ☕", meta: "#1d4ed8" },
     valentine:    { emoji: "💗", tagline: "Love & lanterns around the Bay 💗🏮", meta: "#be123c" },
     spring:       { emoji: "🌸", tagline: "Spring is blooming around the Bay 🌸", meta: "#db2777" },
@@ -57,8 +57,8 @@
     if (md >= 1001 && md <= 1101) return "halloween";      // Oct 1 – Nov 1
     var tg = thanksgivingMd(t.year);
     if (md >= 1102 && md <= tg) return "thanksgiving";     // Nov 2 – Thanksgiving Day
-    if (md > tg && md <= 1231) return "christmas";         // day after Thanksgiving – Dec 31
-    if (md <= 114) return "newyear";                        // Jan 1 – Jan 14
+    if (md > tg && md <= 1226) return "christmas";         // day after Thanksgiving – Dec 26
+    if (md >= 1227 || md <= 106) return "newyear";          // Dec 27 – Jan 6
     var vStart = 210, vEnd = 301, lny = LNY[t.year];        // Feb 10 – Mar 1 (+ Lunar New Year window)
     if (lny) { vStart = Math.max(115, Math.min(vStart, addDays(lny, t.year, -3))); vEnd = Math.max(vEnd, addDays(lny, t.year, 14)); }
     if (md >= vStart && md <= vEnd) return "valentine";
@@ -115,7 +115,7 @@
     halloween: { motion: "float", items: [["bat"], ["pumpkin"], ["leaf", "#f97316"], ["candycorn"], ["bat"], ["ghost"], ["leaf", "#facc15"], ["pumpkin"], ["bat"], ["candycorn"], ["leaf", "#c2410c"], ["ghost"]] },
     thanksgiving: { motion: "fall", items: [["leaf", "#dc2626"], ["leaf", "#f59e0b"], ["acorn"], ["leaf", "#ea580c"], ["leaf", "#fde047"], ["leaf", "#b91c1c"], ["acorn"], ["leaf", "#f97316"], ["leaf", "#facc15"], ["leaf", "#dc2626"], ["acorn"], ["leaf", "#f59e0b"]] },
     christmas: { motion: "snow", items: [["dot", "#fff"], ["dot", "#fff"], ["dot", "#fef3c7"], ["dot", "#fff"], ["dot", "#fff"], ["dot", "#fef3c7"], ["dot", "#fff"], ["dot", "#fff"], ["dot", "#fff"]] },
-    newyear: { motion: "twinkle", items: [["sparkle", "#fde68a"], ["burst", "#facc15"], ["dot", "#fde047"], ["sparkle", "#fff"], ["burst", "#7dd3fc"], ["dot", "#fff"], ["sparkle", "#facc15"], ["burst", "#f9a8d4"], ["dot", "#fde68a"], ["sparkle", "#fff"], ["dot", "#facc15"], ["sparkle", "#fde68a"]] },
+    newyear: { motion: "twinkle", items: [["dot", "#f3dc9c"], ["dot", "#fff"], ["dot", "#f3dc9c"], ["dot", "#fef3c7"], ["dot", "#fff"], ["dot", "#f3dc9c"], ["dot", "#fff"], ["dot", "#fef3c7"], ["dot", "#f3dc9c"], ["dot", "#fff"]] },
     winter: { motion: "snow", items: [["flake"], ["dot", "#fff"], ["dot", "#e0f2fe"], ["flake"], ["dot", "#fff"], ["dot", "#bae6fd"], ["flake"], ["dot", "#fff"], ["dot", "#fff"], ["flake"]] },
     valentine: { motion: "rise", items: [["heart", "#fda4af"], ["heart", "#fff"], ["heart", "#f43f5e"], ["sparkle", "#fde68a"], ["heart", "#fecdd3"], ["heart", "#fb7185"], ["heart", "#fff"], ["sparkle", "#facc15"], ["heart", "#fda4af"], ["heart", "#f43f5e"]] },
     spring: { motion: "drift", items: [["flower", "#f9a8d4"], ["butterfly", "#c4b5fd"], ["flower", "#fde68a"], ["dot", "#fbcfe8"], ["flower", "#a5f3fc"], ["butterfly", "#fbcfe8"], ["flower", "#bbf7d0"], ["dot", "#fff"], ["flower", "#ddd6fe"], ["butterfly", "#fde68a"], ["flower", "#fecaca"], ["dot", "#fbcfe8"]] },
@@ -136,7 +136,7 @@
       summer: '<g class="td-sun"><circle cx="250" cy="64" r="40" fill="#fde047"/><g stroke="#fde047" stroke-width="7" stroke-linecap="round"><path d="M250 6v12M250 110v12M192 64h12M296 64h12M209 23l8 8M283 97l8 8M209 105l8-8M283 31l8-8"/></g></g><path d="M120 120q40-60 80 0z" fill="#f43f5e"/><path d="M160 60v5M160 90v100" stroke="#fff" stroke-width="4"/><path d="M120 120q10-14 20 0q10-14 20 0q10-14 20 0q10-14 20 0" fill="#fda4af"/>' + at(40, 150, 50, 50, "ball") + at(230, 160, 40, 40, "shell"),
       backtoschool: at(190, 40, 110, 110, "apple") + at(60, 140, 150, 45, "pencil") + '<rect x="80" y="40" width="80" height="60" rx="6" fill="#1e40af"/><rect x="84" y="44" width="72" height="52" rx="4" fill="#fff"/><path d="M92 58h56M92 70h56M92 82h40" stroke="#93c5fd" stroke-width="3" stroke-linecap="round"/>' + at(260, 160, 34, 34, "star", "#fde047") + at(30, 50, 40, 40, "leaf", "#f59e0b")
     };
-    if (n === "christmas") return ""; // photo hero instead of clip-art (see themes.css)
+    if (n === "christmas" || n === "newyear") return ""; // photo hero instead of clip-art (see themes.css)
     return '<svg class="td-art" viewBox="0 0 320 220" focusable="false">' + A[n] + "</svg>";
   }
   function rnd(seed) { return function () { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }; }
@@ -146,7 +146,7 @@
     var recipe = P[name], r = rnd(name.length * 7919 + 13), html = '<div class="td-particles">';
     recipe.items.forEach(function (it, i) {
       var x = ((i + r() * 0.8) / recipe.items.length * 100).toFixed(1), y = (5 + r() * 80).toFixed(1);
-      var s = (name === "christmas" ? 3 + r() * 4 : it[0] === "dot" ? 6 + r() * 6 : it[0] === "pencil" ? 40 : 18 + r() * 16).toFixed(1);
+      var s = (name === "christmas" || name === "newyear" ? 3 + r() * 4 : it[0] === "dot" ? 6 + r() * 6 : it[0] === "pencil" ? 40 : 18 + r() * 16).toFixed(1);
       html += '<span class="tp tp-' + it[0] + '" style="--x:' + x + "%;--y:" + y + "%;--s:" + s + "px;--dur:" + (name === "christmas" ? 14 + r() * 10 : 7 + r() * 7).toFixed(1) + "s;--delay:-" + (r() * 12).toFixed(1) + "s;--r:" + (r() * 360).toFixed(0) + 'deg">' + S[it[0]](it[1]) + "</span>";
     });
     html += "</div>" + art(name);
@@ -161,13 +161,17 @@
     }
   }
   function addPhotoCredit() {
-    if (name !== "christmas") return;
+    var CR = {
+      christmas: 'Hero photo: <a href="https://www.pexels.com/photo/san-francisco-cable-car-at-night-during-holidays-35120569/" target="_blank" rel="noopener">Stephen Leonardi / Pexels</a>',
+      newyear: 'Hero photo: <a href="https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_Fireworks_in_San_Francisco_(6682731795).jpg" target="_blank" rel="noopener">Mike Norton</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>)'
+    };
+    if (!CR[name]) return;
     var foot = d.querySelector(".site-footer .wrap");
     if (!foot || d.getElementById("theme-photo-credit")) return;
     var p = d.createElement("p");
     p.id = "theme-photo-credit";
     p.className = "theme-photo-credit small";
-    p.innerHTML = 'Hero photo: <a href="https://www.pexels.com/photo/san-francisco-cable-car-at-night-during-holidays-35120569/" target="_blank" rel="noopener">Stephen Leonardi / Pexels</a>';
+    p.innerHTML = CR[name];
     foot.appendChild(p);
   }
   function boot() { decorate(); addPhotoCredit(); }

@@ -108,14 +108,16 @@
   --count-hl: rgba(201, 162, 75, .42);
 }
 :root[data-theme="newyear"] {
-  --sunset: linear-gradient(120deg, #0b1437 0%, #1e3a8a 45%, #312e81 75%, #0f172a 100%);
-  --sunset-ink: linear-gradient(120deg, #172554 0%, #1e3a8a 50%, #312e81 100%);
-  --rainbow: linear-gradient(90deg, #ca8a04, #facc15, #fef3c7, #facc15, #ca8a04, #fde68a, #ca8a04);
-  --hot: #ca8a04; --orange: #ca8a04; --brand: #1e3a8a; --brand-ink: #172554;
-  --bg: #fffdf5; --bg-glow-1: rgba(250, 204, 21, .18); --bg-glow-2: rgba(30, 58, 138, .12); --bg-glow-3: rgba(167, 139, 250, .12);
-  --blob-1: #facc15; --blob-2: #3b82f6; --blob-3: #a78bfa;
-  --hl: linear-gradient(90deg, #fde68a, #facc15 50%, #fff); --hero-btn-ink: #172554;
-  --count-hl: rgba(250, 204, 21, .5);
+  --sunset: linear-gradient(120deg, #070d1f 0%, #0f1a36 50%, #1c2744 100%);
+  --sunset-ink: linear-gradient(120deg, #1c2a4f 0%, #14203f 100%);
+  --rainbow: linear-gradient(90deg, rgba(28, 42, 79, .9), #c9a24b 50%, rgba(28, 42, 79, .9));
+  --hot: #9a7425; --orange: #b8862b; --brand: #1c2a4f; --brand-ink: #111a33;
+  --bg: #f8f7f3; --bg-glow-1: rgba(201, 162, 75, .14); --bg-glow-2: rgba(28, 42, 79, .08); --bg-glow-3: rgba(148, 163, 184, .12);
+  --text: #141a26; --muted: #545b68; --line: rgba(20, 26, 38, .13);
+  --shadow-hover: 0 2px 4px rgba(0, 0, 0, .08), 0 24px 44px -16px rgba(17, 26, 51, .35);
+  --blob-1: #1c2a4f; --blob-2: #334155; --blob-3: #c9a24b;
+  --hl: linear-gradient(90deg, #f8e4b0, #f0d08a 55%, #f6dc9b); --hero-btn-ink: #111a33;
+  --count-hl: rgba(201, 162, 75, .42);
 }
 :root[data-theme="winter"] {
   --sunset: linear-gradient(120deg, #0c4a6e 0%, #1d4ed8 45%, #4338ca 78%, #1e1b4b 100%);
@@ -246,13 +248,91 @@
   }
 }
 
+/* ---------- New Year hero + components ---------- */
+:root[data-theme="newyear"] .hero {
+  background-color: #070b18;
+  background-image:
+    radial-gradient(ellipse 38% 85% at 73% 52%, rgba(255, 196, 110, .08), transparent 70%), linear-gradient(100deg, rgba(5, 9, 22, .97) 0%, rgba(6, 11, 26, .94) 26%, rgba(8, 14, 32, .86) 42%, rgba(8, 12, 28, .45) 68%, rgba(10, 14, 30, .28) 100%),
+    url("theme-assets/newyear-hero-desktop.jpg");
+  background-image:
+    radial-gradient(ellipse 38% 85% at 73% 52%, rgba(255, 196, 110, .08), transparent 70%), linear-gradient(100deg, rgba(5, 9, 22, .97) 0%, rgba(6, 11, 26, .94) 26%, rgba(8, 14, 32, .86) 42%, rgba(8, 12, 28, .45) 68%, rgba(10, 14, 30, .28) 100%),
+    image-set(url("theme-assets/newyear-hero-desktop.webp") type("image/webp"), url("theme-assets/newyear-hero-desktop.jpg") type("image/jpeg"));
+  background-size: cover; background-position: 68% 40%; background-repeat: no-repeat;
+}
+:root[data-theme="newyear"] .hero::after { background: linear-gradient(180deg, rgba(4, 8, 20, 0) 55%, rgba(4, 8, 20, .45) 100%); }
+:root[data-theme="newyear"] .hero-blobs { display: none; }
+:root[data-theme="newyear"] .hero-copy { position: relative; z-index: 1; }
+:root[data-theme="newyear"] .hero-copy::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  inset: -28px -48px -20px -60px;
+  background: linear-gradient(90deg, rgba(5, 9, 22, .82) 0%, rgba(5, 9, 22, .58) 62%, transparent 100%);
+  border-radius: 28px;
+}
+
+:root[data-theme="newyear"] .eyebrow { background: rgba(7, 12, 28, .5); border-color: rgba(240, 208, 138, .4); color: #fbf3df; }
+:root[data-theme="newyear"] .eyebrow::after { color: #f0d08a; }
+:root[data-theme="newyear"] .theme-tagline { color: #f7e1a8; font-size: .8rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; text-shadow: 0 1px 8px rgba(0, 0, 0, .55); }
+:root[data-theme="newyear"] .hero-title { text-shadow: none; filter: drop-shadow(0 2px 14px rgba(0, 0, 0, .55)); }
+:root[data-theme="newyear"] .sub { color: #fbf3df; text-shadow: 0 1px 10px rgba(0, 0, 0, .6); }
+:root[data-theme="newyear"] .hero-stats li { background: rgba(7, 12, 28, .55); border-color: rgba(240, 208, 138, .28); color: #fbf3df; }
+:root[data-theme="newyear"] .hero-stats strong { color: #fff; }
+:root[data-theme="newyear"] .btn-hero { background: linear-gradient(180deg, #f6dc9b, #dfae48); box-shadow: 0 10px 28px -10px rgba(0, 0, 0, .6); }
+:root[data-theme="newyear"] .btn-hero:hover { box-shadow: 0 14px 32px -10px rgba(0, 0, 0, .7); }
+:root[data-theme="newyear"] .btn-hero-ghost,
+:root[data-theme="newyear"] .social-row a { background: rgba(7, 12, 28, .35); border: 1.5px solid rgba(251, 243, 223, .75); color: #fbf3df; }
+:root[data-theme="newyear"] .btn-hero-ghost:hover,
+:root[data-theme="newyear"] .social-row a:hover, :root[data-theme="newyear"] .social-row a:focus-visible { background: rgba(251, 243, 223, .16); }
+:root[data-theme="newyear"] .social-row-footer a { background: transparent; border: 2px solid currentColor; color: inherit; }
+/* clean dividers: a thin gold line instead of the wavy rainbow and the multicolor filter underline */
+:root[data-theme="newyear"] .hero-wave { bottom: 0; height: 1px; opacity: .9; -webkit-mask: none; mask: none;
+  background: linear-gradient(90deg, transparent, #c9a24b 18%, #f3dc9c 50%, #c9a24b 82%, transparent); }
+:root[data-theme="newyear"] .filters::after { height: 1px; opacity: 1; background: linear-gradient(90deg, transparent, rgba(201, 162, 75, .85) 20%, rgba(201, 162, 75, .85) 80%, transparent); }
+:root[data-theme="newyear"] .site-footer { border-top-width: 2px; }
+:root[data-theme="newyear"] .theme-photo-credit { margin: 8px 0 0; font-size: .8rem; color: var(--muted); }
+:root[data-theme="newyear"] .theme-photo-credit a { color: inherit; text-underline-offset: 2px; }
+
+:root[data-theme="newyear"] hr.rainbow { height: 2px; }
+:root[data-theme="newyear"] .search-box input:focus,
+:root[data-theme="newyear"] .field select:focus,
+:root[data-theme="newyear"] .signup-form input:focus { box-shadow: 0 0 0 4px rgba(28, 42, 79, .22); }
+/* soft champagne glints: small blurred specks that fade in and out */
+:root[data-theme="newyear"] .tp-dot { opacity: .6; filter: blur(.5px); }
+:root[data-theme="newyear"] .motion-twinkle .tp { --anim: td-glint; }
+@keyframes td-glint {
+  0%, 100% { transform: scale(.6); opacity: 0; }
+  50% { transform: scale(1); opacity: .7; }
+}
+@media (max-width: 1180px) and (min-width: 721px) {
+  :root[data-theme="newyear"] .hero {
+    background-image:
+      linear-gradient(100deg, rgba(5, 9, 22, .93) 0%, rgba(6, 11, 26, .86) 55%, rgba(6, 10, 24, .6) 100%),
+      url("theme-assets/newyear-hero-desktop.jpg");
+    background-image:
+      linear-gradient(100deg, rgba(5, 9, 22, .93) 0%, rgba(6, 11, 26, .86) 55%, rgba(6, 10, 24, .6) 100%),
+      image-set(url("theme-assets/newyear-hero-desktop.webp") type("image/webp"), url("theme-assets/newyear-hero-desktop.jpg") type("image/jpeg"));
+    background-position: 68% 40%;
+  }
+}
+@media (max-width: 720px) {
+  :root[data-theme="newyear"] .hero {
+    background-image:
+      linear-gradient(180deg, rgba(5, 9, 22, .66) 0%, rgba(6, 11, 26, .5) 45%, rgba(6, 10, 24, .38) 100%),
+      url("theme-assets/newyear-hero-mobile.jpg");
+    background-image:
+      linear-gradient(180deg, rgba(5, 9, 22, .66) 0%, rgba(6, 11, 26, .5) 45%, rgba(6, 10, 24, .38) 100%),
+      image-set(url("theme-assets/newyear-hero-mobile.webp") type("image/webp"), url("theme-assets/newyear-hero-mobile.jpg") type("image/jpeg"));
+    background-position: center 30%;
+  }
+}
+
+
 /* ---------- dark mode: deeper backgrounds, lighter link/brand colors ---------- */
 @media (prefers-color-scheme: dark) {
   :root[data-theme] { --count-hl: rgba(255, 255, 255, .16); }
   :root[data-theme="halloween"]    { --bg: #120a1c; --brand: #fdba74; --brand-ink: #fed7aa; --bg-glow-1: rgba(249, 115, 22, .16); --bg-glow-2: rgba(126, 34, 206, .22); --bg-glow-3: rgba(250, 204, 21, .06); --count-hl: rgba(249, 115, 22, .4); }
   :root[data-theme="thanksgiving"] { --bg: #170d08; --brand: #fdba74; --brand-ink: #fde68a; --bg-glow-1: rgba(220, 38, 38, .16); --bg-glow-2: rgba(245, 158, 11, .14); --bg-glow-3: rgba(101, 163, 13, .08); --count-hl: rgba(245, 158, 11, .35); }
   :root[data-theme="christmas"]    { --bg: #09130f; --text: #f6f1e6; --muted: #bcc6bd; --line: rgba(255, 255, 255, .12); --glass: rgba(18, 36, 29, .66); --glass-strong: rgba(13, 28, 22, .93); --glass-line: rgba(255, 255, 255, .1); --field: #12261d; --brand: #f0d08a; --brand-ink: #f6e3b0; --bg-glow-1: rgba(201, 162, 75, .12); --bg-glow-2: rgba(20, 83, 45, .22); --bg-glow-3: rgba(142, 28, 45, .16); --count-hl: rgba(201, 162, 75, .32); --shadow-hover: 0 2px 4px rgba(0, 0, 0, .3), 0 24px 44px -14px rgba(201, 162, 75, .22); }
-  :root[data-theme="newyear"]      { --bg: #070b1f; --brand: #fcd34d; --brand-ink: #fde68a; --bg-glow-1: rgba(250, 204, 21, .12); --bg-glow-2: rgba(59, 130, 246, .18); --bg-glow-3: rgba(167, 139, 250, .14); --count-hl: rgba(202, 138, 4, .45); }
+  :root[data-theme="newyear"]      { --bg: #080c18; --text: #eef0f5; --muted: #b3bac8; --line: rgba(255, 255, 255, .12); --glass: rgba(20, 28, 48, .66); --glass-strong: rgba(14, 20, 36, .93); --glass-line: rgba(255, 255, 255, .1); --field: #131b30; --brand: #f0d08a; --brand-ink: #f6e3b0; --bg-glow-1: rgba(201, 162, 75, .12); --bg-glow-2: rgba(28, 42, 79, .3); --bg-glow-3: rgba(100, 116, 139, .14); --count-hl: rgba(201, 162, 75, .32); --shadow-hover: 0 2px 4px rgba(0, 0, 0, .3), 0 24px 44px -14px rgba(201, 162, 75, .22); }
   :root[data-theme="winter"]       { --bg: #08111f; --brand: #93c5fd; --brand-ink: #bfdbfe; --bg-glow-1: rgba(56, 189, 248, .14); --bg-glow-2: rgba(99, 102, 241, .18); --bg-glow-3: rgba(186, 230, 253, .08); --count-hl: rgba(56, 189, 248, .35); }
   :root[data-theme="valentine"]    { --bg: #1a0a10; --brand: #fda4af; --brand-ink: #fecdd3; --bg-glow-1: rgba(244, 63, 94, .18); --bg-glow-2: rgba(250, 204, 21, .08); --bg-glow-3: rgba(220, 38, 38, .14); --count-hl: rgba(244, 63, 94, .4); }
   :root[data-theme="spring"]       { --bg: #120c1a; --brand: #f0abfc; --brand-ink: #f5d0fe; --bg-glow-1: rgba(244, 114, 182, .16); --bg-glow-2: rgba(52, 211, 153, .12); --bg-glow-3: rgba(167, 139, 250, .16); --count-hl: rgba(244, 114, 182, .35); }
@@ -272,5 +352,6 @@
 @media (prefers-reduced-motion: reduce) {
   .tp { opacity: .7; transform: none; }
   .td-garland.td-glow { opacity: .5; }
-  :root[data-theme="christmas"] .theme-deco { display: none; }
+  :root[data-theme="christmas"] .theme-deco,
+  :root[data-theme="newyear"] .theme-deco { display: none; }
 }
