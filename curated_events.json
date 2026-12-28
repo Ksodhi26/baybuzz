@@ -1,6 +1,6 @@
 {
   "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-25 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-28",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -169,21 +169,6 @@
       "image": ""
     },
     {
-      "id": "cur-7434f62f3be618",
-      "title": "Panto in the Presidio: Alice in Wonderland",
-      "start": "2026-11-28T13:00:00-08:00",
-      "end": "2026-12-27T16:00:00-08:00",
-      "venue": "Presidio Theatre, 99 Moraga Ave",
-      "city": "San Francisco",
-      "category": "Arts & Theatre",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.presidiotheatre.org/show-details/alice-in-wonderland",
-      "source": "Presidio Theatre",
-      "description": "Holiday panto with pop songs, fairytale mashups, wild costumes and flying candy; 23 performances Nov 28-Dec 27.",
-      "image": ""
-    },
-    {
       "id": "cur-f202c24eca76a9",
       "title": "Dublin Tree Lane",
       "start": "2026-12-03",
@@ -196,51 +181,6 @@
       "url": "https://www.dublin.ca.gov/289/Holiday-Events",
       "source": "City of Dublin",
       "description": "Holiday trees decorated by local families, schools, groups and businesses, on display at the Civic Center from the Dec 3 tree lighting through Dec 31.",
-      "image": ""
-    },
-    {
-      "id": "cur-5cfb7e884dfaba",
-      "title": "San Francisco Ballet: Nutcracker",
-      "start": "2026-12-04",
-      "end": "2026-12-27",
-      "venue": "War Memorial Opera House",
-      "city": "San Francisco",
-      "category": "Arts & Theatre",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.sfballet.org/productions/nutcracker/",
-      "source": "San Francisco Ballet",
-      "description": "Helgi Tomasson's Nutcracker, set in San Francisco, returns to the Opera House with the SF Ballet Orchestra. Sensory-friendly performance Dec 27 at 11 a.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-dc88d6f499ceba",
-      "title": "Mochi Pounding (Omochitsuki)",
-      "start": "2026-12-27T14:00:00-08:00",
-      "end": "2026-12-27T16:00:00-08:00",
-      "venue": "Asian Art Museum, 200 Larkin St",
-      "city": "San Francisco",
-      "category": "Family",
-      "price": null,
-      "isFree": false,
-      "url": "https://calendar.asianart.org/event/sunday-mochi-pounding-omochitsuki/",
-      "source": "Asian Art Museum",
-      "description": "Ring in the Japanese New Year with a mochi-pounding demonstration, a turn at the wooden mallet and fresh mochi tastings. The museum now lists a single 2 p.m. session; included with general admission.",
-      "image": ""
-    },
-    {
-      "id": "cur-98dfc568d2fdb3",
-      "title": "Pacific Chamber Orchestra: Dreams & Magic",
-      "start": "2026-12-27T15:00:00-08:00",
-      "end": null,
-      "venue": "Bankhead Theater, 2400 First St",
-      "city": "Livermore",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://livermorearts.org/events/pco-dreams-magic/",
-      "source": "Livermore Valley Arts",
-      "description": "Maestro Lawrence Kohl and the orchestra play Disney favorites from Beauty and the Beast, The Little Mermaid and more, with Livermore's Nicole King, tenor Ken Christopher and the PCO Chorus.",
       "image": ""
     },
     {
@@ -582,21 +522,6 @@
       "image": ""
     },
     {
-      "id": "cur-d17008f3391155",
-      "title": "Sound Bath in the Orchid Pavilion (Dec 27)",
-      "start": "2026-12-27T17:00:00-08:00",
-      "end": "2026-12-27T18:00:00-08:00",
-      "venue": "Conservatory of Flowers, 100 John F Kennedy Dr, Golden Gate Park",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": "$45",
-      "isFree": false,
-      "url": "https://gggp.org/venue/conservatory-of-flowers/",
-      "source": "Gardens of Golden Gate Park",
-      "description": "An hour-long meditative sound bath by Blue Muse & the Celestial Voice among the Conservatory's orchids, a calm way to wind down between the holidays.",
-      "image": ""
-    },
-    {
       "id": "cur-a5b7f28e2ed54f",
       "title": "Noon Year's Eve Celebration",
       "start": "2026-12-31T10:30:00-08:00",
@@ -673,21 +598,6 @@
       "url": "https://www.ruthbancroftgarden.org/event/garden-of-dlights-themed-night-intergalactic-adventure-night/",
       "source": "The Ruth Bancroft Garden & Nursery",
       "description": "Sci-fi costume night at the Garden of D'Lights: come as your favorite galactic hero or villain. Timed entry at 5:30 and 6:30 p.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-4c2dd8eaa6e0b5",
-      "title": "Reindeer Games (People's Circus Theatre)",
-      "start": "2026-12-15T19:00:00-08:00",
-      "end": "2026-12-27T15:30:00-08:00",
-      "venue": "Creativity Theater, Children's Creativity Museum, 221 4th St",
-      "city": "San Francisco",
-      "category": "Family",
-      "price": null,
-      "isFree": false,
-      "url": "https://peoplescircustheatre.org/reindeer-games",
-      "source": "People's Circus Theatre",
-      "description": "Fourth year of the family holiday circus show mixing interactive games, circus acts and a story about Santa's reindeer. Previews Dec 15-16 at 7 p.m.; shows Dec 19-20, 22-23 and 26-27 at 11 a.m. and 2 p.m. About 90 minutes, all ages. Tickets from $20.",
       "image": ""
     },
     {
@@ -800,25 +710,6 @@
       "image": ""
     },
     {
-      "id": "cur-d5e7ffaa16101f",
-      "title": "Annette A. Aguilar & Beans on the Left",
-      "start": "2026-12-27T19:30:00-08:00",
-      "end": null,
-      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 25,
-        "max": 35,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://birdbeckett.com/events-calendar/category/live-music/list/?tribe-bar-date=2026-12-20",
-      "source": "Bird & Beckett Books & Records",
-      "description": "NYC-based Latin and Brazilian drummer Annette Aguilar, who has San Francisco roots, comes home with her seven-piece band, which includes violinist Anthony Blea.",
-      "image": ""
-    },
-    {
       "id": "cur-f631d3f60a5947",
       "title": "Live! From the Library: Behind the Scenes of Craft Brewing",
       "start": "2027-01-12T19:00:00-08:00",
@@ -895,36 +786,6 @@
       "url": "https://exhibitions.asianart.org/exhibitions/vishnus-cosmic-ocean/",
       "source": "Asian Art Museum",
       "description": "The nearly 20-foot West Mebon Reclining Vishnu, Southeast Asia's largest ancient bronze, from a temple in Angkor-era Cambodia. The museum is its only West Coast stop before it returns to Cambodia. Included with general admission. Museum closed Tuesdays and Wednesdays.",
-      "image": ""
-    },
-    {
-      "id": "cur-b34a46365effd0",
-      "title": "Nights of Wonder: Pyramid of Light",
-      "start": "2026-12-10T18:00:00-08:00",
-      "end": "2026-12-27T22:00:00-08:00",
-      "venue": "Redwood Park, Transamerica Pyramid Center, 600 Montgomery St",
-      "city": "San Francisco",
-      "category": "Festivals",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.nightsofwonder.com/",
-      "source": "RASA / Transamerica Pyramid Center",
-      "description": "First-year holiday market under the redwoods next to the Transamerica Pyramid. Twelve nights, Thursday–Sunday, 6–10 p.m., with gift chalets, Santa, a tree lighting, live music and movie nights. A 21+ late session runs Fridays and Saturdays, 10 p.m.–2 a.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-582b776d7ec224",
-      "title": "Winter Walk SF: European-Style Holiday Market on Maiden Lane",
-      "start": "2026-12-09T11:00:00-08:00",
-      "end": "2026-12-27T20:00:00-08:00",
-      "venue": "Maiden Lane, Union Square",
-      "city": "San Francisco",
-      "category": "Community",
-      "price": null,
-      "isFree": true,
-      "url": "https://visitunionsquaresf.com/winter-walk",
-      "source": "Union Square Alliance",
-      "description": "Free holiday market on Maiden Lane in Union Square, Dec 9-27, with rotating local vendors chosen by Patchwork, daily performances, a holiday bar and Santa visits. Open 11 a.m.-7 p.m. Mon-Wed and 11 a.m.-8 p.m. Thu-Sun; closes 5 p.m. Dec 24 and closed Christmas Day.",
       "image": ""
     },
     {
@@ -1353,21 +1214,6 @@
       "id": "cur-87809c880508d1"
     },
     {
-      "title": "Morning Ragas: Akshay Naresh (bansuri) with tabla",
-      "start": "2026-12-27T09:00:00-08:00",
-      "end": "2026-12-27T11:00:00-08:00",
-      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": "$20",
-      "isFree": false,
-      "url": "https://birdbeckett.com/event/morning-ragas-bansuri-player-akshay-naresh-with-tabla-accompaniment/",
-      "source": "Bird & Beckett Books & Records",
-      "description": "The monthly Sunday-morning raga series continues with Bay Area bansuri flutist Akshay Naresh, trained in both Hindustani and Carnatic music, playing morning ragas with tabla accompaniment.",
-      "image": "",
-      "id": "cur-f12957c66c148d"
-    },
-    {
       "title": "Carlos Reyes",
       "start": "2027-01-08T19:30:00-08:00",
       "end": null,
@@ -1504,21 +1350,6 @@
       "url": "https://valleyconcertchorale.org/public-events",
       "source": "Valley Concert Chorale",
       "description": "Benefit piano recital by Daniel Glover remembering Beethoven, presented by Valley Concert Chorale.",
-      "image": ""
-    },
-    {
-      "id": "cur-fda728a0e5511c",
-      "title": "The Outsiders",
-      "start": "2026-12-09",
-      "end": "2026-12-27",
-      "venue": "Orpheum Theatre, 1192 Market St",
-      "city": "San Francisco",
-      "category": "Arts & Theatre",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.broadwaysf.com/events/the-outsiders/orpheum-theatre/",
-      "source": "BroadwaySF",
-      "description": "The Tony-winning Broadway musical based on S.E. Hinton's novel. Check BroadwaySF for showtimes.",
       "image": ""
     },
     {
@@ -1718,21 +1549,6 @@
       "image": ""
     },
     {
-      "id": "cur-58083e5ec07563",
-      "title": "ISMO: Live!",
-      "start": "2026-12-27T19:00:00-08:00",
-      "end": null,
-      "venue": "Cobb's Comedy Club, 915 Columbus Ave",
-      "city": "San Francisco",
-      "category": "Comedy",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.cobbscomedy.com/",
-      "source": "Cobb's Comedy Club",
-      "description": "Finnish stand-up ISMO, famous for his bits on the quirks of English, brings his live show to North Beach.",
-      "image": ""
-    },
-    {
       "id": "cur-5c71dfb4ab3adf",
       "title": "Greg Proops: Live Album Recording",
       "start": "2026-12-30T18:30:00-08:00",
@@ -1865,21 +1681,6 @@
       "url": "https://www.lesherartscenter.org/events/music",
       "source": "Lesher Center for the Arts",
       "description": "A Santana tribute band plays the Latin-rock classics, joined by Grammy-winning Santana vocalist Tony Lindsay as special guest.",
-      "image": ""
-    },
-    {
-      "id": "cur-be91e0a3794a98",
-      "title": "Glow Festival at the Exploratorium",
-      "start": "2026-12-26T11:00:00-08:00",
-      "end": "2026-12-27T16:00:00-08:00",
-      "venue": "Exploratorium (Pier 15)",
-      "city": "San Francisco",
-      "category": "Family",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.exploratorium.edu/visit/calendar",
-      "source": "Exploratorium",
-      "description": "A two-day holiday-week celebration of light tied to the Glow winter exhibition, with luminous crafts, glowing sea creatures and a giant LED Connect 4.",
       "image": ""
     },
     {
@@ -2549,21 +2350,6 @@
       "url": "https://www.unrivaled.basketball/news/unrivaled-to-play-first-ever-games-in-san-francisco-during-season-three-opening-weekend-35x1jcjq37qx",
       "source": "Unrivaled",
       "description": "Unrivaled, the 3-on-3 league of WNBA stars, plays its first-ever San Francisco games: a back-to-back doubleheader during opening week of season three.",
-      "image": ""
-    },
-    {
-      "id": "cur-49ad9cc1c936ed",
-      "title": "Jerry's Middle Finger",
-      "start": "2026-12-26",
-      "end": "2026-12-27",
-      "venue": "Great American Music Hall, 859 O'Farrell St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://gamh.com/calendar/",
-      "source": "Great American Music Hall",
-      "description": "Two nights of the Jerry Garcia Band tribute group playing the post-Christmas weekend. Shows at 8 p.m.",
       "image": ""
     },
     {
@@ -3450,25 +3236,6 @@
       "url": "https://www.cafedunord.com/shows/2027-01-30-the-arcadian-wild",
       "source": "Cafe du Nord",
       "description": "Nashville indie-folk trio The Arcadian Wild, blending folk, progressive bluegrass and vocal harmony, upstairs in the Swedish American Hall. Doors 8 p.m., show 9 p.m.; 21+.",
-      "image": ""
-    },
-    {
-      "id": "cur-71571fc6b274ac",
-      "title": "Bottom of the Hill Farewell Weekend: Bay Area Bands Blowout",
-      "start": "2026-12-26T16:30:00-08:00",
-      "end": "2026-12-27T23:59:00-08:00",
-      "venue": "Bottom of the Hill, 1233 17th St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 10,
-        "max": 10,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.bottomofthehill.com/calendar.html",
-      "source": "Bottom of the Hill",
-      "description": "The venue's founding owners close out 35 years with two afternoons-into-night of short sets from favorite Bay Area bands (Sutros, Luke Sweeney, Mark Eitzel, Cowboy Beauty Queen and many more). Doors 4 p.m., music 4:30 p.m.; $10; all ages.",
       "image": ""
     },
     {
@@ -7057,21 +6824,6 @@
       "image": ""
     },
     {
-      "id": "cur-b670eb938a1393",
-      "title": "Jam Session hosted by the Vince Lateano Trio (Dec 27)",
-      "start": "2026-12-27T17:00:00-08:00",
-      "end": "2026-12-27T19:00:00-08:00",
-      "venue": "Bird & Beckett Books & Records, 653 Chenery St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": "Sliding scale",
-      "isFree": false,
-      "url": "https://birdbeckett.com/event/jam-session_2026-12-20/",
-      "source": "Bird & Beckett Books & Records",
-      "description": "The Vince Lateano Trio (Ben Stolorow, piano; Peter Barshay, bass; Vince Lateano, drums) hosts an open jazz jam session at the Sunday happy hour, moved this month to the fourth Sunday. Sliding scale, BYOB, all ages.",
-      "image": ""
-    },
-    {
       "id": "cur-6deb827dc74363",
       "title": "Craig Handy Saxophone Masterclass with the Joe Warner Trio",
       "start": "2027-01-03T20:00:00-08:00",
@@ -8509,6 +8261,81 @@
       "description": "Grammy-winning trumpeter and composer Terence Blanchard, SFJAZZ's Executive Artistic Director, opens the year with a three-night residency. Fri and Sat at 7:30 p.m., Sun Jan 31 at 7 p.m.",
       "image": "",
       "id": "cur-007754639b43a9"
+    },
+    {
+      "title": "Writer Series with Local Authors: The Editing and Revision Process",
+      "start": "2027-01-12T18:00:00-08:00",
+      "end": "2027-01-12T19:30:00-08:00",
+      "venue": "Danville Library, Mt. Diablo Room, 400 Front St",
+      "city": "Danville",
+      "category": "Talks",
+      "price": "Free",
+      "isFree": true,
+      "url": "https://ccclib.bibliocommons.com/v2/events/6aa0c3dfa3fb9722897b2d54",
+      "source": "Contra Costa County Library",
+      "description": "Part four of the Danville Library's writing series, presented with the California Writers Club, Mt. Diablo Branch. A panel of local authors discusses editing and revision in a moderated conversation, followed by audience Q&A and time to meet the authors and buy signed books.",
+      "image": "",
+      "id": "cur-2d3e19578de8da"
+    },
+    {
+      "title": "Year of the Fire Goat - Lunar New Year Celebration",
+      "start": "2027-02-04T16:00:00-08:00",
+      "end": "2027-02-04T17:00:00-08:00",
+      "venue": "San Ramon Library, Children's Area, 100 Montgomery St",
+      "city": "San Ramon",
+      "category": "Family",
+      "price": "Free",
+      "isFree": true,
+      "url": "https://ccclib.bibliocommons.com/v2/events/6b21ce7b7197864279d23a08",
+      "source": "Contra Costa County Library",
+      "description": "A Lunar New Year celebration for kids and families in the San Ramon Library Children's Area, with a dance performance by students from the Diablo Valley Chinese Student Association plus a calligraphy demonstration and activity.",
+      "image": "",
+      "id": "cur-68e53ebcfbcfc7"
+    },
+    {
+      "title": "Baking with Black Excellence (teens)",
+      "start": "2027-02-04T18:00:00-08:00",
+      "end": "2027-02-04T19:00:00-08:00",
+      "venue": "Walnut Creek Library, Oak View Room, 1644 N. Broadway",
+      "city": "Walnut Creek",
+      "category": "Family",
+      "price": "Free",
+      "isFree": true,
+      "url": "https://ccclib.bibliocommons.com/v2/events/6b1069f87716d90049f1b6d7",
+      "source": "Contra Costa County Library",
+      "description": "A Black History Month cookie-decorating session for teens with Jaqueline, owner of You Dough Girl, exploring the cultural inspiration behind the designs and Black culture and entrepreneurship. Free; registration required.",
+      "image": "",
+      "id": "cur-1abedd4136786e"
+    },
+    {
+      "title": "Lincoln: Fact or Fiction",
+      "start": "2027-02-13T13:00:00-08:00",
+      "end": "2027-02-13T14:00:00-08:00",
+      "venue": "Dougherty Station Library, 17017 Bollinger Canyon Rd",
+      "city": "San Ramon",
+      "category": "Talks",
+      "price": "Free",
+      "isFree": true,
+      "url": "https://ccclib.bibliocommons.com/v2/events/6b2c4201a2cc91003a589ad4",
+      "source": "Contra Costa County Library",
+      "description": "Author and professor emeritus Gerald S. Henig separates fact from fiction about Abraham Lincoln, focusing on his personal life as well as his presidency. Free, but registration is required; sponsored by the Friends of the San Ramon Library.",
+      "image": "",
+      "id": "cur-c72a564727ff42"
+    },
+    {
+      "title": "In-Gallery Performance: Black Banjo Reclamation Project",
+      "start": "2027-01-20T19:00:00-08:00",
+      "end": null,
+      "venue": "YBCA, Gallery 1, 701 Mission St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": "Free",
+      "isFree": true,
+      "url": "https://ybca.org/event/in-gallery-performance-black-banjo-reclamation-project-1-20-27/",
+      "source": "Yerba Buena Center for the Arts",
+      "description": "The Black Banjo Reclamation Project performs inside the exhibition Dread Scott: The Body Politic, bringing the banjo's musical traditions into dialogue with Scott's exploration of Black history and cultural memory. Music starts promptly at 7 p.m. Free with RSVP; seating is limited.",
+      "image": "",
+      "id": "cur-e0be34c00869f7"
     }
   ]
 }
