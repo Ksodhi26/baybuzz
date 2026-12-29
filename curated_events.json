@@ -1,6 +1,6 @@
 {
   "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-25 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-29",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -3892,21 +3892,6 @@
       "url": "https://www.sfsymphony.org/getmedia/3f811780-58d1-4a0c-879f-2539bc3fbd66/2026-27-Season-Calendar-updated-10-16-26.pdf",
       "source": "San Francisco Symphony",
       "description": "Russian pianist Dmitry Shishkin plays Prokofiev's Romeo and Juliet pieces, three Schubert Impromptus and Pletnev's piano arrangement of the Nutcracker Suite, part of the Shenson Spotlight Series.",
-      "image": ""
-    },
-    {
-      "id": "cur-aa9b2feaea04e0",
-      "title": "The Jinkx & DeLa Holiday Show",
-      "start": "2026-12-27",
-      "end": "2026-12-28",
-      "venue": "Golden Gate Theatre, 1 Taylor St",
-      "city": "San Francisco",
-      "category": "Comedy",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.broadwaysf.com/events/the-jinkx-and-dela-holiday-show/golden-gate-theatre/",
-      "source": "BroadwaySF",
-      "description": "Drag stars Jinkx Monsoon and BenDeLaCreme bring their campy holiday variety show of songs and sketches to the Golden Gate Theatre for two nights.",
       "image": ""
     },
     {
@@ -8336,6 +8321,142 @@
       "description": "The Black Banjo Reclamation Project performs inside the exhibition Dread Scott: The Body Politic, bringing the banjo's musical traditions into dialogue with Scott's exploration of Black history and cultural memory. Music starts promptly at 7 p.m. Free with RSVP; seating is limited.",
       "image": "",
       "id": "cur-e0be34c00869f7"
+    },
+    {
+      "id": "cur-07a97d2fdc5409",
+      "title": "Sri Sarada Devi's Birthday and Kalpataru Day",
+      "start": "2027-01-01T10:00:00-08:00",
+      "end": null,
+      "venue": "Vedanta Society New Temple Auditorium, 2323 Vallejo St",
+      "city": "San Francisco",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://sfvedanta.org/",
+      "source": "Vedanta Society of Northern California",
+      "description": "The Vedanta Society celebrates Sri Sarada Devi's birthday, New Year's Day and Kalpataru Day with a puja, fire ceremony, devotional singing, readings, flower offerings and a prasad luncheon. Also available to watch online.",
+      "image": ""
+    },
+    {
+      "id": "cur-df8f0297e26b62",
+      "title": "Vedanta Winter Retreat",
+      "start": "2027-01-09T10:00:00-08:00",
+      "end": "2027-01-10",
+      "venue": "Vedanta Society New Temple, Vivekananda Hall, 2323 Vallejo St",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": {
+        "min": 0,
+        "max": 0,
+        "currency": "USD"
+      },
+      "isFree": true,
+      "url": "https://sfvedanta.org/retreat/",
+      "source": "Vedanta Society of Northern California",
+      "description": "Swami Tattwamayananda leads a weekend of talks, Q&A and meditation on Vedanta: Ancient Wisdom for a Changing World. Morning and afternoon sessions on Saturday, morning session on Sunday. Free; required RSVP by January 5, 2027.",
+      "image": ""
+    },
+    {
+      "id": "cur-3c557004ca27f7",
+      "title": "Swami Vivekananda for the Age of Artificial Intelligence",
+      "start": "2027-01-17T11:00:00-08:00",
+      "end": null,
+      "venue": "Vedanta Society New Temple Auditorium, 2323 Vallejo St",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": null,
+      "isFree": false,
+      "url": "https://sfvedanta.org/",
+      "source": "Vedanta Society of Northern California",
+      "description": "Swami Tattwamayananda gives a Sunday lecture on Swami Vivekananda for the Age of Artificial Intelligence, followed by a Q&A in Vivekananda Hall. All are welcome.",
+      "image": ""
+    },
+    {
+      "id": "cur-1b2c4b891ca1c8",
+      "title": "Swami Vivekananda's Birthday",
+      "start": "2027-01-30T10:00:00-08:00",
+      "end": null,
+      "venue": "Vedanta Society New Temple, 2323 Vallejo St",
+      "city": "San Francisco",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://sfvedanta.org/",
+      "source": "Vedanta Society of Northern California",
+      "description": "The Vedanta Society observes Swami Vivekananda's birthday with a puja, chanting, meditation, devotional music, readings, flower offerings and a prasad luncheon. Also available to watch online.",
+      "image": ""
+    },
+    {
+      "id": "cur-da51bc848a7469",
+      "title": "SF Art Week Kickoff",
+      "start": "2027-01-16T17:00:00-08:00",
+      "end": "2027-01-16T21:00:00-08:00",
+      "venue": "YBCA, Grand Lobby, Galleries and Forum, 701 Mission St",
+      "city": "San Francisco",
+      "category": "Arts",
+      "price": {
+        "min": 0,
+        "max": 0,
+        "currency": "USD"
+      },
+      "isFree": true,
+      "url": "https://ybca.org/event/sf-art-week-2027-kickoff-opening-for-barbara-stauffacher-solomon/",
+      "source": "Yerba Buena Center for the Arts",
+      "description": "YBCA's official SF Art Week kickoff and the opening of Barbara Stauffacher Solomon: Why? Why Not?, with drinks, dancing, an artmaking workshop, a DJ set and drag performances. Free with RSVP.",
+      "image": ""
+    },
+    {
+      "id": "cur-2d19494c9ecc00",
+      "title": "Hindi Storytime",
+      "start": "2027-01-14T16:00:00-08:00",
+      "end": "2027-01-14T16:30:00-08:00",
+      "venue": "San Ramon Library, 100 Montgomery St",
+      "city": "San Ramon",
+      "category": "Family",
+      "price": null,
+      "isFree": false,
+      "url": "https://ccclib.bibliocommons.com/v2/events/6b21eb8ca2cc91003a56c908",
+      "source": "Contra Costa County Library",
+      "description": "Stories and rhymes in Hindi, best for children ages 2-9. All ages and abilities are welcome.",
+      "image": ""
+    },
+    {
+      "id": "cur-b27da27529b2dd",
+      "title": "ABC to Drawing at Dublin Library",
+      "start": "2027-01-10T14:00:00-08:00",
+      "end": "2027-01-10T15:00:00-08:00",
+      "venue": "Dublin Library, Virginia Bennett Room, 200 Civic Plaza",
+      "city": "Dublin",
+      "category": "Family",
+      "price": {
+        "min": 0,
+        "max": 0,
+        "currency": "USD"
+      },
+      "isFree": true,
+      "url": "https://aclibrary.bibliocommons.com/v2/events/6a57b0cbdaaaf4f51a1fd903",
+      "source": "Alameda County Library",
+      "description": "Free drawing workshop for kids ages 3-7, building drawing skills through letters and numbers with all supplies provided (limited to 24 children).",
+      "image": ""
+    },
+    {
+      "id": "cur-70ebe3e9717866",
+      "title": "Paws In Need Curbside Crab Feed Fundraiser",
+      "start": "2027-02-06T13:00:00-08:00",
+      "end": "2027-02-06T16:00:00-08:00",
+      "venue": "73 Rickenbacker Circle",
+      "city": "Livermore",
+      "category": "Food & Drink",
+      "price": {
+        "min": 80,
+        "max": 80,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://paws-in-need.org/spotlight/2027-annual-crab-feed-fundraiser/",
+      "source": "Paws In Need",
+      "description": "Curbside pickup of a take-out meal with clam chowder, Caesar salad, pasta, crab, bread and dessert; proceeds help pay medical costs for community animals. $80 per person; buy tickets by January 27, 2027.",
+      "image": ""
     }
   ]
 }
