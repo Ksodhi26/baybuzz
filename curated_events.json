@@ -1,6 +1,6 @@
 {
   "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-25 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-29",
+  "lastVerified": "2026-12-30",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -181,21 +181,6 @@
       "url": "https://www.dublin.ca.gov/289/Holiday-Events",
       "source": "City of Dublin",
       "description": "Holiday trees decorated by local families, schools, groups and businesses, on display at the Civic Center from the Dec 3 tree lighting through Dec 31.",
-      "image": ""
-    },
-    {
-      "id": "cur-fa6d940cb488f7",
-      "title": "Rafiki Kwanzaa Celebration",
-      "start": "2026-12-29T13:00:00-08:00",
-      "end": "2026-12-29T16:00:00-08:00",
-      "venue": "Rafiki Coalition for Health and Wellness, 601 Cesar Chavez St",
-      "city": "San Francisco",
-      "category": "Community",
-      "price": null,
-      "isFree": false,
-      "url": "https://rafikicoalition.org/event/rafiki-kwanzaa-celebration/",
-      "source": "Rafiki Coalition for Health and Wellness",
-      "description": "Learn the history of Kwanzaa, with music and drumming, African dance and a Kwanzaa feast in the Bayview.",
       "image": ""
     },
     {
@@ -3236,25 +3221,6 @@
       "url": "https://www.cafedunord.com/shows/2027-01-30-the-arcadian-wild",
       "source": "Cafe du Nord",
       "description": "Nashville indie-folk trio The Arcadian Wild, blending folk, progressive bluegrass and vocal harmony, upstairs in the Swedish American Hall. Doors 8 p.m., show 9 p.m.; 21+.",
-      "image": ""
-    },
-    {
-      "id": "cur-3bb8d1fcaba127",
-      "title": "Man or Astro-man? and The Subsonics (Bottom of the Hill farewell week)",
-      "start": "2026-12-28T21:00:00-08:00",
-      "end": "2026-12-29T23:59:00-08:00",
-      "venue": "Bottom of the Hill, 1233 17th St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": {
-        "min": 40,
-        "max": 40,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.bottomofthehill.com/calendar.html",
-      "source": "Bottom of the Hill",
-      "description": "Two nights (Dec 28-29) of surf-punk from Man or Astro-man? with garage-punk band The Subsonics, part of the owners' farewell week. Doors 8 p.m., music 9 p.m.; $40; all ages.",
       "image": ""
     },
     {
@@ -8456,6 +8422,327 @@
       "url": "https://paws-in-need.org/spotlight/2027-annual-crab-feed-fundraiser/",
       "source": "Paws In Need",
       "description": "Curbside pickup of a take-out meal with clam chowder, Caesar salad, pasta, crab, bread and dessert; proceeds help pay medical costs for community animals. $80 per person; buy tickets by January 27, 2027.",
+      "image": ""
+    },
+    {
+      "id": "cur-2f81c572c31ba6",
+      "title": "Hanuman Jayanthi at the Livermore Temple",
+      "start": "2027-01-06T08:00:00-08:00",
+      "end": "2027-01-06T19:30:00-08:00",
+      "venue": "Shiva-Vishnu Temple, 1232 Arrowhead Ave",
+      "city": "Livermore",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://livermoretemple.org/cms/wp-content/uploads/2026/12/hanuman-jayanthi-jan.pdf",
+      "source": "Shiva-Vishnu Temple, Livermore",
+      "description": "The Livermore temple marks the birth of Hanuman with a Sundara Kanda homam from 9 a.m., followed by an evening abhishekam and offerings of bananas, betel leaves and mangoes.",
+      "image": ""
+    },
+    {
+      "id": "cur-58ac0bad3c6eca",
+      "title": "Ayyappa Makara Deepa Puja at the Livermore Temple",
+      "start": "2027-01-14T18:00:00-08:00",
+      "end": "2027-01-14T19:15:00-08:00",
+      "venue": "Shiva-Vishnu Temple, 1232 Arrowhead Ave",
+      "city": "Livermore",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://livermoretemple.org/cms/wp-content/uploads/2026/12/ayyappa-makara-deepa-puja.pdf",
+      "source": "Shiva-Vishnu Temple, Livermore",
+      "description": "An evening puja for Lord Ayyappa on Makar Sankranti, with archana, devotional chants and aarti, ending with Harivarasanam and prasadam.",
+      "image": ""
+    },
+    {
+      "id": "cur-3b0a6e80f92669",
+      "title": "Ayyappa Makara Deepa Weekend Bhajans at the Livermore Temple",
+      "start": "2027-01-17T14:00:00-08:00",
+      "end": "2027-01-17T17:15:00-08:00",
+      "venue": "Shiva-Vishnu Temple, 1232 Arrowhead Ave",
+      "city": "Livermore",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://livermoretemple.org/cms/wp-content/uploads/2026/12/ayyappa-makara-deepa-puja.pdf",
+      "source": "Shiva-Vishnu Temple, Livermore",
+      "description": "The weekend portion of the temple's Makar Sankranti observances for Lord Ayyappa: abhishekam at 2 p.m., bhajans from 3 to 5 p.m., and closing aarti and prasadam.",
+      "image": ""
+    },
+    {
+      "id": "cur-1961b3a3814dd3",
+      "title": "Thai Poosam at the Livermore Temple",
+      "start": "2027-01-22T10:00:00-08:00",
+      "end": "2027-01-22T13:00:00-08:00",
+      "venue": "Shiva-Vishnu Temple, 1232 Arrowhead Ave",
+      "city": "Livermore",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://livermoretemple.org/cms/wp-content/uploads/2026/12/thai-poosam.pdf",
+      "source": "Shiva-Vishnu Temple, Livermore",
+      "description": "A Tamil festival honoring Lord Muruga, featuring a Kavadi procession, a 108-kalasa abhishekam at 11 a.m., and special decorations and prasadam at noon.",
+      "image": ""
+    },
+    {
+      "id": "cur-4006ef2becbb4d",
+      "title": "Yoga on the Labyrinth: New Year's Eve",
+      "start": "2026-12-31T17:30:00-08:00",
+      "end": "2026-12-31T19:00:00-08:00",
+      "venue": "Grace Cathedral, 1100 California Street",
+      "city": "San Francisco",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://gracecathedral.org/calendar-events/yoga-on-the-labyrinth-new-years-eve/",
+      "source": "Grace Cathedral",
+      "description": "A candlelit yoga session led by Darren Main with music by Mirabai to close out 2026. Tickets required; doors open at 5 p.m., and entry closes 15 minutes after the start.",
+      "image": ""
+    },
+    {
+      "id": "cur-8aeff722825db6",
+      "title": "Interfaith Service Remembering Dr. Martin Luther King, Jr.",
+      "start": "2027-01-17T15:00:00-08:00",
+      "end": "2027-01-17T16:00:00-08:00",
+      "venue": "Grace Cathedral, 1100 California Street",
+      "city": "San Francisco",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://gracecathedral.org/calendar-events/interfaith-service-remembering-the-rev-dr-martin-luther-king-jr-in-person-and-livestream-2/",
+      "source": "Grace Cathedral",
+      "description": "Grace Cathedral and the NorCal MLK Foundation bring together interfaith leaders for an annual service on the theme Justice, Joy, and Beloved Community, with music by Stanford Talisman. A forum follows; available in person and by livestream.",
+      "image": ""
+    },
+    {
+      "id": "cur-c888b1a23330ee",
+      "title": "San Francisco Botanical Garden: Free New Year's Day",
+      "start": "2027-01-01T07:30:00-08:00",
+      "end": "2027-01-01T17:00:00-08:00",
+      "venue": "San Francisco Botanical Garden, Golden Gate Park",
+      "city": "San Francisco",
+      "category": "Family",
+      "price": {
+        "min": 0,
+        "max": 0,
+        "currency": "USD"
+      },
+      "isFree": true,
+      "url": "https://gggp.org/event/free-day-san-francisco-botanical-garden-20/",
+      "source": "Golden Gate Park Gardens",
+      "description": "Start 2027 with free admission to this 55-acre garden, home to more than 8,000 kinds of plants. Last entry is at 4 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-7bf8fc624b7572",
+      "title": "New Year's Eve featuring Fog City Swing with Jerry Kennedy",
+      "start": "2026-12-31T20:00:00-08:00",
+      "end": "2027-01-01T00:30:00-08:00",
+      "venue": "Dawn Club, 10 Annie St",
+      "city": "San Francisco",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://yerbabuena.org/do/new-years-eve-featuring-fog-city-swing-with-jerry-kennedy",
+      "source": "Yerba Buena",
+      "description": "Live jazz, French 75 cocktails and a champagne toast bring in the new year at Dawn Club. Seated and general admission bar options are offered. Ages 21 and up.",
+      "image": ""
+    },
+    {
+      "id": "cur-23f318629a85dc",
+      "title": "Richmond District Lunar New Year Good Luck Parade & Night Market 2027",
+      "start": "2027-01-23T15:00:00-08:00",
+      "end": "2027-01-23T20:00:00-08:00",
+      "venue": "Balboa Street, 34th to 40th Avenue",
+      "city": "San Francisco",
+      "category": "Festivals",
+      "price": null,
+      "isFree": false,
+      "url": "https://richmondsf.org/event/lunar-new-year-2027/",
+      "source": "The Richmond Neighborhood Center",
+      "description": "Six blocks of Balboa Street fill with food vendors, community booths, family activities and performances for the Year of the Sheep. The parade runs 4:30-5:30 p.m., and a street show follows at 6:30 p.m.",
+      "image": ""
+    },
+    {
+      "id": "cur-96cf0e6060b0cd",
+      "title": "Valentine's Day Weddings at San Francisco City Hall",
+      "start": "2027-02-12T09:00:00-08:00",
+      "end": "2027-02-12T16:00:00-08:00",
+      "venue": "San Francisco City Hall, 1 Dr. Carlton B. Goodlett Place",
+      "city": "San Francisco",
+      "category": "Community",
+      "price": {
+        "min": 113,
+        "max": 113,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.sf.gov/event-valentines-day-weddings/",
+      "source": "City and County of San Francisco",
+      "description": "The County Clerk presents Valentine's wedding ceremonies for more than 200 couples, with up to six guests per couple, a photo booth and a cafe pop-up. Appointment and marriage license required; $113 ceremony fee plus a separate $129 license fee.",
+      "image": ""
+    },
+    {
+      "id": "cur-6d911e4fb62738",
+      "title": "Joybound Unleash the LOVE: Festival, Adopt-a-thon & Fun Run",
+      "start": "2027-02-06T10:00:00-08:00",
+      "end": "2027-02-06T15:00:00-08:00",
+      "venue": "Joybound People & Pets, 2890 Mitchell Drive",
+      "city": "Walnut Creek",
+      "category": "Family",
+      "price": {
+        "min": 0,
+        "max": 0,
+        "currency": "USD"
+      },
+      "isFree": true,
+      "url": "https://joybound.org/event/unleash-the-love-2027/",
+      "source": "Joybound People & Pets",
+      "description": "Meet adoptable cats and dogs and enjoy food trucks, live music and kids' activities at the free festival from 11 a.m. to 3 p.m. An optional 10 a.m. fun run or walk costs $25 for adults and $15 for children.",
+      "image": ""
+    },
+    {
+      "id": "cur-b1c5dd92d9bd1b",
+      "title": "Valentine's Succulent Wreath Workshop",
+      "start": "2027-02-07T10:00:00-08:00",
+      "end": null,
+      "venue": "Ruth Bancroft Garden, 1552 Bancroft Rd",
+      "city": "Walnut Creek",
+      "category": "Arts",
+      "price": {
+        "min": 50,
+        "max": 65,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.ruthbancroftgarden.org/event/valentines-wreath/",
+      "source": "Ruth Bancroft Garden",
+      "description": "Make a living succulent wreath to give as a Valentine's gift or keep for yourself, starting at 10 a.m. Tickets are $50 for members and $65 for others.",
+      "image": ""
+    },
+    {
+      "id": "cur-2d8c91f696de07",
+      "title": "Bamville Card Show",
+      "start": "2027-01-30T10:00:00-08:00",
+      "end": "2027-01-31T17:00:00-08:00",
+      "venue": "Alameda County Fairgrounds & Event Center, 2005 Valley Avenue",
+      "city": "Pleasanton",
+      "category": "Community",
+      "price": {
+        "min": 16.07,
+        "max": 17.85,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://alamedacountyfair.com/alameda-county-fairgrounds-events-calendar/",
+      "source": "Alameda County Fairgrounds",
+      "description": "More than 250 vendors offer sports cards, Pokémon, Magic and other collectible cards, with food vendors on site. Open 10 a.m.-5 p.m. both days; children 12 and under enter free with a paying adult.",
+      "image": ""
+    },
+    {
+      "id": "cur-8f5bbbba5edc1c",
+      "title": "2027 Pacific Bonsai Expo",
+      "start": "2027-02-06T09:00:00-08:00",
+      "end": "2027-02-07T16:00:00-08:00",
+      "venue": "Alameda County Fairgrounds & Event Center, 2005 Valley Avenue",
+      "city": "Pleasanton",
+      "category": "Arts",
+      "price": {
+        "min": 65,
+        "max": 65,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://alamedacountyfair.com/alameda-county-fairgrounds-events-calendar/",
+      "source": "Alameda County Fairgrounds",
+      "description": "A juried exhibition of over 80 bonsai trees, plus programs and more than 50 vendors selling bonsai materials. General admission $65; children 16 and under free with a paying adult.",
+      "image": ""
+    },
+    {
+      "id": "cur-ae2414273b0539",
+      "title": "The Fly Fishing Show",
+      "start": "2027-02-26T10:00:00-08:00",
+      "end": "2027-02-28T16:30:00-08:00",
+      "venue": "Alameda County Fairgrounds & Event Center, 2005 Valley Avenue",
+      "city": "Pleasanton",
+      "category": "Sports",
+      "price": {
+        "min": 5,
+        "max": 50,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://alamedacountyfair.com/alameda-county-fairgrounds-events-calendar/",
+      "source": "Alameda County Fairgrounds",
+      "description": "A three-day fly fishing show for beginners through experienced anglers, with fly-tying and casting demonstrations, seminars and gear vendors. General admission $25; children 5 and under free.",
+      "image": ""
+    },
+    {
+      "id": "cur-2466bbe9a22789",
+      "title": "Understanding Medicare at Dublin Library",
+      "start": "2027-01-20T13:30:00-08:00",
+      "end": "2027-01-20T14:30:00-08:00",
+      "venue": "Dublin Library, Virginia Bennett Room, 200 Civic Plaza",
+      "city": "Dublin",
+      "category": "Talks",
+      "price": {
+        "min": 0,
+        "max": 0,
+        "currency": "USD"
+      },
+      "isFree": true,
+      "url": "https://dublin.ca.gov/m/calendar/event/detail/8062",
+      "source": "City of Dublin",
+      "description": "HICAP of Legal Assistance for Seniors explains Medicare eligibility, costs, supplemental coverage and prescription drug benefits. Free drop-in presentation; no registration needed.",
+      "image": ""
+    },
+    {
+      "id": "cur-b544bbd7b580a1",
+      "title": "Family Movie: Ella Enchanted at Dublin Library",
+      "start": "2027-01-30T14:30:00-08:00",
+      "end": "2027-01-30T16:15:00-08:00",
+      "venue": "Dublin Library, Virginia Bennett Room, 200 Civic Plaza",
+      "city": "Dublin",
+      "category": "Family",
+      "price": {
+        "min": 0,
+        "max": 0,
+        "currency": "USD"
+      },
+      "isFree": true,
+      "url": "https://aclibrary.bibliocommons.com/v2/events/6b0e367b6aa6bd003a318e85",
+      "source": "Alameda County Library",
+      "description": "A free family screening of the fairy-tale film Ella Enchanted. Bring a blanket if you'd like to sit on the floor.",
+      "image": ""
+    },
+    {
+      "id": "cur-28d9ce8fe76e39",
+      "title": "Is My Child's Speech on Track?",
+      "start": "2027-01-06T15:30:00-08:00",
+      "end": "2027-01-06T16:30:00-08:00",
+      "venue": "San Ramon Library, Upstairs Program Room, 100 Montgomery St",
+      "city": "San Ramon",
+      "category": "Talks",
+      "price": null,
+      "isFree": false,
+      "url": "https://ccclib.bibliocommons.com/v2/events/6b11ef8f14ad16002cb835a9",
+      "source": "Contra Costa County Library",
+      "description": "Speech-language pathologist Leah Schwenk helps parents understand children's speech and language milestones, recognize signs that extra support may help, and encourage communication at home.",
+      "image": ""
+    },
+    {
+      "id": "cur-97bf0b1ec3e148",
+      "title": "Library Love Activity Bags at Danville Library",
+      "start": "2027-02-11",
+      "end": "2027-02-11",
+      "venue": "Danville Library, 400 Front St",
+      "city": "Danville",
+      "category": "Family",
+      "price": null,
+      "isFree": false,
+      "url": "https://ccclib.bibliocommons.com/v2/events/6aac8982607483003827c02b",
+      "source": "Contra Costa County Library",
+      "description": "Young readers can pick up a Valentine's activity bag containing crafts, activity sheets and small surprises. Available starting February 11 while supplies last, two per family.",
       "image": ""
     }
   ]
