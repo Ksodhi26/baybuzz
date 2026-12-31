@@ -1,6 +1,6 @@
 {
   "_help": "Hand-curated events for cities whose calendars block automated access. Each entry was checked on or before 2026-12-25 against the organizer's or venue's own public page, linked in 'url'. scripts/update_events.py merges this file into events.json, drops past events and removes duplicates. Edit freely; keep ISO dates in Pacific time.",
-  "lastVerified": "2026-12-30",
+  "lastVerified": "2026-12-31",
   "events": [
     {
       "id": "cur-aa1d84bf5182d5",
@@ -1534,21 +1534,6 @@
       "image": ""
     },
     {
-      "id": "cur-5c71dfb4ab3adf",
-      "title": "Greg Proops: Live Album Recording",
-      "start": "2026-12-30T18:30:00-08:00",
-      "end": null,
-      "venue": "Punch Line Comedy Club, 444 Battery St",
-      "city": "San Francisco",
-      "category": "Comedy",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.punchlinecomedyclub.com/",
-      "source": "Punch Line Comedy Club",
-      "description": "Bay Area-raised comic Greg Proops (Whose Line Is It Anyway?) records a live comedy album at the Punch Line.",
-      "image": ""
-    },
-    {
       "id": "cur-0a776d0d8ca0ea",
       "title": "Jerrod Carmichael On Stage",
       "start": "2027-01-12T19:00:00-08:00",
@@ -2015,36 +2000,6 @@
       "image": ""
     },
     {
-      "id": "cur-1cc2774eb79d79",
-      "title": "The Great Holiday Escape: Teen & Adult Escape Room",
-      "start": "2026-12-29T10:00:00-08:00",
-      "end": "2026-12-30T17:00:00-08:00",
-      "venue": "Dublin Library, 200 Civic Plaza",
-      "city": "Dublin",
-      "category": "Family",
-      "price": null,
-      "isFree": true,
-      "url": "https://aclibrary.bibliocommons.com/v2/events/6af25877fb96d55bb889e9f8",
-      "source": "Alameda County Library",
-      "description": "A Home Alone-themed escape room for ages 13+: groups of up to eight solve puzzles to trap the Wet Bandits. Hour-long sessions run throughout Dec. 29 and 30; registration opens Dec. 14.",
-      "image": ""
-    },
-    {
-      "id": "cur-d6bea7a491f5bc",
-      "title": "San Francisco Chamber Orchestra: Rising Stars, A New Year's Celebration",
-      "start": "2026-12-30T19:30:00-08:00",
-      "end": "2026-12-30T21:30:00-08:00",
-      "venue": "Herbst Theatre, 401 Van Ness Ave",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://sfwarmemorial.org/calendar/",
-      "source": "San Francisco War Memorial",
-      "description": "Mozart's Jupiter Symphony headlines a year-end program that also features Lili Boulanger's D'un matin de printemps and 14-year-old pianist Isabel Feng in Mendelssohn's First Piano Concerto.",
-      "image": ""
-    },
-    {
       "id": "cur-cf548fb63906fa",
       "title": "A Baroque New Year's Eve at the Opera",
       "start": "2026-12-31T16:00:00-08:00",
@@ -2170,21 +2125,6 @@
       "url": "https://sfperformances.org/performances/2627/pivot-2.html",
       "source": "San Francisco Performances",
       "description": "Night two of PIVOT: countertenor Anthony Roth Costanzo, one of Glass's leading interpreters, joins pianist Timo Andres.",
-      "image": ""
-    },
-    {
-      "id": "cur-c8f458c73d2041",
-      "title": "ILLENIUM (Night 1)",
-      "start": "2026-12-30T20:00:00-08:00",
-      "end": "2026-12-30T23:59:00-08:00",
-      "venue": "Bill Graham Civic Auditorium, 99 Grove St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://billgrahamcivic.com/events/illenium-261230",
-      "source": "Bill Graham Civic Auditorium",
-      "description": "First of three year-end shows by the Grammy-nominated electronic artist known for big, emotional festival anthems. 18+; listed as sold out.",
       "image": ""
     },
     {
@@ -2568,21 +2508,6 @@
       "url": "https://www.jcccnc.org/events/2026-japantown-oshogatsu-matsuri-new-years-festival-103/",
       "source": "Japanese Cultural and Community Center of Northern California",
       "description": "Free Japanese New Year celebration welcoming the Year of the Sheep: mochitsuki rice-pounding demo, shikishi art, children's art contest, food for sale, and free Year of the Sheep silkscreen prints for the first 200 people who bring a plain light-colored T-shirt.",
-      "image": ""
-    },
-    {
-      "id": "cur-fa92aa169a0f18",
-      "title": "Ranger Program: River Otter Talk & Hike",
-      "start": "2026-12-30T12:00:00-08:00",
-      "end": "2026-12-30T13:00:00-08:00",
-      "venue": "Sycamore Grove Park (Wetmore Rd entrance), 1501 Wetmore Rd",
-      "city": "Livermore",
-      "category": "Family",
-      "price": "Free",
-      "isFree": true,
-      "url": "https://www.larpd.org/2026-12-30-ranger-program-river-otter-talk-hike",
-      "source": "Livermore Area Recreation and Park District",
-      "description": "A short ranger talk on river otters, then a hike through otter habitat along the Arroyo (sightings not guaranteed). Free, all ages; held in light rain.",
       "image": ""
     },
     {
@@ -3501,21 +3426,6 @@
       "url": "https://www.thechapelsf.com/music/",
       "source": "The Chapel",
       "description": "An evening with an eight-piece Pink Floyd tribute band. All ages; doors 8 p.m.",
-      "image": ""
-    },
-    {
-      "id": "cur-8e841faec9b72d",
-      "title": "Thievery Corporation (Dec 30 show)",
-      "start": "2026-12-30T21:00:00-08:00",
-      "end": null,
-      "venue": "The Independent, 628 Divisadero St",
-      "city": "San Francisco",
-      "category": "Music",
-      "price": null,
-      "isFree": false,
-      "url": "https://www.theindependentsf.com/tm-event/thievery-corporation-2/",
-      "source": "The Independent",
-      "description": "A second night added for the DC downtempo duo the night before their New Year's Eve show. 21+; doors 8:30 p.m.",
       "image": ""
     },
     {
@@ -5518,21 +5428,6 @@
       "image": ""
     },
     {
-      "id": "cur-55d1ca522f1bf929",
-      "title": "Winter Wonderland Indoor Ice Skating at Thrive City",
-      "start": "2026-12-12T12:00:00-08:00",
-      "end": "2026-12-30T19:00:00-08:00",
-      "venue": "Thrive City, 7 Warriors Way, Suite 100 (at Terry A. Francois Blvd)",
-      "city": "San Francisco",
-      "category": "Family",
-      "price": null,
-      "isFree": true,
-      "url": "https://chasecenter.com/news/thrive-city-announces-2026-winter-wonderland-holiday-programming/",
-      "source": "Chase Center / Thrive City",
-      "description": "A free, decorated indoor synthetic-ice rink beside Chase Center, open on select days through Dec 30 from noon to 7 p.m., rain or shine. Sessions run 20-30 minutes, first come, first served, with a free Eventbrite RSVP. Skate rentals are offered for a suggested $5 donation to the Golden State Community Foundation.",
-      "image": ""
-    },
-    {
       "id": "cur-f78d2685f34b2114",
       "title": "Noon Year's Eve Celebration at Thrive City",
       "start": "2026-12-31T09:30:00-08:00",
@@ -7025,25 +6920,6 @@
       "url": "https://birdbeckett.com/event/glen-park-history-project-with-evelyn-rose/",
       "source": "Bird & Beckett Books & Records",
       "description": "Glen Park historian Evelyn Rose and the Gum Tree Girls explore local neighborhood histories through archival audiovisual and cinematic works. Free, donations welcome.",
-      "image": ""
-    },
-    {
-      "id": "cur-16286700269c96",
-      "title": "The Last Laugh: End-of-Year Comedy Night at McGrail",
-      "start": "2026-12-30T19:00:00-08:00",
-      "end": "2026-12-30T21:30:00-08:00",
-      "venue": "McGrail Vineyards and Winery, 5600 Greenville Rd",
-      "city": "Livermore",
-      "category": "Comedy",
-      "price": {
-        "min": 35,
-        "max": 35,
-        "currency": "USD"
-      },
-      "isFree": false,
-      "url": "https://www.lvwine.org/events/2026/12/December.html",
-      "source": "Livermore Valley Wine Community",
-      "description": "Stand-up comedy night at McGrail Vineyards hosted by Bay Area comedian and writer Brian 'Skip' Everett, creator of Adulted, paired with the winery's wines. $35.",
       "image": ""
     },
     {
@@ -8743,6 +8619,164 @@
       "url": "https://ccclib.bibliocommons.com/v2/events/6aac8982607483003827c02b",
       "source": "Contra Costa County Library",
       "description": "Young readers can pick up a Valentine's activity bag containing crafts, activity sheets and small surprises. Available starting February 11 while supplies last, two per family.",
+      "image": ""
+    },
+    {
+      "id": "cur-1898da585ba494",
+      "title": "Saturday Evening Spiritual Program at ISKCON Tri-Central Valley",
+      "start": "2027-01-02T18:30:00-08:00",
+      "end": "2027-01-02T20:30:00-08:00",
+      "venue": "ISKCON Tri-Central Valley (Yogapeeth Center), 6711 Sierra Ct, Suite B",
+      "city": "Dublin",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.iskcontricentralvalley.com/events-1/saturday-evening-spiritual-program-2027-01-02-18-30",
+      "source": "ISKCON Tri-Central Valley",
+      "description": "An evening of kirtan, japa and Bhagavad-gita wisdom, with free prasadam. HG Ananda Vrindavan Devi Dasi speaks on Bhagavad-gita 10.31–35.",
+      "image": ""
+    },
+    {
+      "id": "cur-6c2bd3b6c5c874",
+      "title": "GOPIKA Meetup: Women's Spiritual Gathering at ISKCON Tri-Central Valley",
+      "start": "2027-01-09T06:00:00-08:00",
+      "end": "2027-01-09T08:00:00-08:00",
+      "venue": "ISKCON Tri-Central Valley (Yogapeeth Center), 6711 Sierra Ct, Suite B",
+      "city": "Dublin",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.iskcontricentralvalley.com/events-1/gopika-meetup-womens-spiritual-gathering-2027-01-09-06-00",
+      "source": "ISKCON Tri-Central Valley",
+      "description": "A monthly morning gathering for women featuring yoga, mantra meditation, a wisdom talk, open discussion and breakfast.",
+      "image": ""
+    },
+    {
+      "id": "cur-a416b97a283ffd",
+      "title": "Family Storytelling at the Asian Art Museum",
+      "start": "2026-12-31T11:00:00-08:00",
+      "end": null,
+      "venue": "Asian Art Museum, Bowes Court, 200 Larkin St",
+      "city": "San Francisco",
+      "category": "Family",
+      "price": null,
+      "isFree": false,
+      "url": "https://calendar.asianart.org/event/family-storytelling-dec-31/",
+      "source": "Asian Art Museum",
+      "description": "An all-ages storytelling tour featuring myths and tales from Asia in the galleries. Meet at the ground-floor Information Desk to join.",
+      "image": ""
+    },
+    {
+      "id": "cur-97a03a3d03d782",
+      "title": "Sundays at the Asian Art Museum (January 17)",
+      "start": "2027-01-17T10:30:00-08:00",
+      "end": "2027-01-17T16:00:00-08:00",
+      "venue": "Asian Art Museum, 200 Larkin St",
+      "city": "San Francisco",
+      "category": "Family",
+      "price": null,
+      "isFree": false,
+      "url": "https://calendar.asianart.org/event/sundays-at-the-asian-art-museum-january-17/",
+      "source": "Asian Art Museum",
+      "description": "A family Sunday with drop-in art making, mahjong lessons and docent-led gallery tours of the Ha Chong-Hyun retrospective. Included with general admission.",
+      "image": ""
+    },
+    {
+      "id": "cur-32398b1ca0658a",
+      "title": "Sundays at the Asian Art Museum (January 24)",
+      "start": "2027-01-24T10:30:00-08:00",
+      "end": "2027-01-24T16:00:00-08:00",
+      "venue": "Asian Art Museum, 200 Larkin St",
+      "city": "San Francisco",
+      "category": "Family",
+      "price": null,
+      "isFree": false,
+      "url": "https://calendar.asianart.org/event/sundays-at-the-asian-art-museum-january-24/",
+      "source": "Asian Art Museum",
+      "description": "A family Sunday with drop-in art making, mahjong lessons, a Miao batik workshop and docent-led gallery tours. Included with general admission.",
+      "image": ""
+    },
+    {
+      "id": "cur-9c43572f949946",
+      "title": "The Life and Wisdom of Swami Turiyananda",
+      "start": "2027-01-24T11:00:00-08:00",
+      "end": null,
+      "venue": "Vedanta Society New Temple Auditorium, 2323 Vallejo St",
+      "city": "San Francisco",
+      "category": "Talks",
+      "price": null,
+      "isFree": false,
+      "url": "https://sfvedanta.org/wp-content/uploads/2026/12/January-2027-Bulletin-of-the-San-Francisco-Vedanta-Society-compressed.pdf",
+      "source": "Vedanta Society of Northern California",
+      "description": "Brahmachari Niranjana Chaitanya gives a Sunday lecture on the life and wisdom of Swami Turiyananda, followed by a Q&A in Vivekananda Hall. All are welcome.",
+      "image": ""
+    },
+    {
+      "id": "cur-97c495c76caa45",
+      "title": "Blonde Ambition – The Madonna Tribute",
+      "start": "2027-03-05T19:30:00-08:00",
+      "end": null,
+      "venue": "Firehouse Arts Center, 4444 Railroad Ave.",
+      "city": "Pleasanton",
+      "category": "Music",
+      "price": {
+        "min": 31,
+        "max": 41,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.firehousearts.org/calendar-event/blonde-ambition/",
+      "source": "Firehouse Arts Center",
+      "description": "A tribute concert celebrating Madonna's music across the years.",
+      "image": ""
+    },
+    {
+      "id": "cur-3583aa50fe374b",
+      "title": "Ronstadt Revolution featuring Natalie Amaya",
+      "start": "2027-03-06T19:00:00-08:00",
+      "end": "2027-03-06T21:15:00-08:00",
+      "venue": "Firehouse Arts Center, 4444 Railroad Ave.",
+      "city": "Pleasanton",
+      "category": "Music",
+      "price": null,
+      "isFree": false,
+      "url": "https://www.firehousearts.org/calendar-event/ronstadt-revolution-natalie-amaya/",
+      "source": "Firehouse Arts Center",
+      "description": "An eight-piece band celebrates four decades of Linda Ronstadt's music.",
+      "image": ""
+    },
+    {
+      "id": "cur-eefc78e118225a",
+      "title": "CaliCeltic 2027",
+      "start": "2027-03-12T19:00:00-08:00",
+      "end": null,
+      "venue": "Firehouse Arts Center, 4444 Railroad Ave.",
+      "city": "Pleasanton",
+      "category": "Music",
+      "price": {
+        "min": 27,
+        "max": 30,
+        "currency": "USD"
+      },
+      "isFree": false,
+      "url": "https://www.firehousearts.org/calendar-event/caliceltic-2027/",
+      "source": "Firehouse Arts Center",
+      "description": "A lively blend of traditional Irish pub music and laid-back California rock.",
+      "image": ""
+    },
+    {
+      "id": "cur-e5767a25113d1f",
+      "title": "New Year's Day Puja at the Livermore Temple",
+      "start": "2027-01-01T07:30:00-08:00",
+      "end": null,
+      "venue": "Shiva-Vishnu Temple, 1232 Arrowhead Ave",
+      "city": "Livermore",
+      "category": "Community",
+      "price": null,
+      "isFree": false,
+      "url": "https://livermoretemple.org/cms/wp-content/uploads/2026/12/new-year-day-puja-schedule.pdf",
+      "source": "Shiva-Vishnu Temple, Livermore",
+      "description": "New Year's Day worship begins with Maha Ganapati Homam at 7:30 a.m. Darshan and theertha prasadam run from 9 a.m. to 7 p.m., with hourly archanas from 10 a.m., and Balaji Ekanta Seva at 7:30 p.m.",
       "image": ""
     }
   ]
